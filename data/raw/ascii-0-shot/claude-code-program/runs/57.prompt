@@ -1,0 +1,70 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+                              GOF
+                              | \
+                              |   \
+                  YLD         ZQB   KIR
+                  | \       /     /
+                  |   \   /     /
+                  CVH   PUW   PHL
+                    \           \
+                      \           \
+                        HGI   XHL---XYG
+                      /     /
+                    /     /
+            VWO---ZXZ   PZY   GFF
+              \         |   / |
+                \       | /   |
+            IOA---IUJ   FTF   GUP
+            |                   \
+            |                     \
+            QKM         CLB   KXP---MLF
+              \         | \ /
+                \       | / \
+                  LSO   EGY   IIW---FQJ   JRI
+                    \               |   / |
+                      \             | /   |
+                        WVA---RVK   KZD   YJY
+                                \         |
+                                  \       |
+                              KRP   YEP   OYA
+                            / |       \     \
+                          /   |         \     \
+                        ECP   OUU   AFI   KKF   UME
+                        |     |   /   \ /     /
+                        |     | /     / \   /
+                        KWY   AZH   XVF   PWY
+                          \           \
+                            \           \
+                              NPC         MYO
+                            /           /
+                          /           /
+OOB---FAB---ELS         QNW         OVK
+              \           \         |
+                \           \       |
+      BZS---GYO   DTN   ZDJ---NBD   XHD
+        \     \ /         \
+          \   / \           \
+            QVI   MEC         SKA---BDD
+                    \               |
+                      \             |
+                        FMX   PZS---FXI
+                          \     \
+                            \     \
+                              GTT---QVJ
+```
+In which direction is the label OOB from the label XHD?

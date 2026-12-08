@@ -1,0 +1,58 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+                  IJA
+                /
+              /
+            YWP
+          /
+        /
+      FNB
+      |
+      |
+      QOK
+      |
+      |
+      CSQ
+    /
+  /
+GZY---ZEC                                                                                                         HAY---NBZ
+        \                                                                                                         |       \
+          \                                                                                                       |         \
+            LOA---VJV---QOB                                                                                       FSO   AKI---OIE
+                        |                                                                                         |     |
+                        |                                                                                         |     |
+                        OGL         LWZ---WZH                                                                     TRG   AMF   SNC   OEL
+                          \         |       \                                                                       \ /     /   \ /
+                            \       |         \                                                                     / \   /     / \
+            VCB---UCY---SGG---RKD   LQG         RHF                                                   EXM---WHD   GLC   VIE   HTJ---HOC
+              \                   /             |                                                       \ /     /
+                \               /               |                                                       / \   /
+                  CSE         FDA---RIV         NDK                                             UMF   BMH   SKH
+                  |                   \         |                                               | \   |
+                  |                     \       |                                               |   \ |
+                  MHM   PFJ---BZD         HRY   RHA                                 CPD   TRW   NJY   UYK
+                    \     \     \       /     /                                   /   \   | \     \
+                      \     \     \   /     /                                   /       \ |   \     \
+                        QUK---UMJ   FQS   YQI---ZSN---GTX                     EVA         WKG   TUT---RYM
+                                                        \                   /
+                                                          \               /
+                                                            FKB         WVH
+                                                          /           /
+                                                        /           /
+                                                      CBA---AAT---BVD
+```
+In which direction is the label IJA from the label OEL?

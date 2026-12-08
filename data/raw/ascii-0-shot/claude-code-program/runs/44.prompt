@@ -1,0 +1,61 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+                                                      XQZ---GDF
+                                                            |
+                                                            |
+                                                            VGE---PUE
+                                                                  |
+                                                                  |
+                                                                  HZQ   UZP---SNW
+                                                                  |   /       |
+                                                                  | /         |
+                                                                  TGQ   DZJ   LRS
+                                                                      / |   /
+                                                                    /   | /
+                                                                  GTI   VOX
+                                                                /
+                                                              /
+                              ZKQ---EJY---MJP               EBN
+                              |             \             /
+                              |               \         /
+                              BZH               EXJ---MZE
+                            /
+                          /
+                  YZD---HZS
+                  |
+                  |
+XZX---TCB         SPY
+  \     \       /
+    \     \   /
+      CNS   QWO
+        \
+          \
+      MDV   KOG
+      | \   |
+      |   \ |
+      HOI   URV
+      |
+      |
+      IOE
+      |
+      |
+      SHK
+      |
+      |
+      YXT
+```
+In which direction is the label XQZ from the label YXT?

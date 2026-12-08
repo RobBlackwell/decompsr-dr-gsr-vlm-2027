@@ -1,0 +1,82 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+JWZ
+  \
+    \
+      OPT
+      |
+      |
+      YVM---CHJ---XHM                                 NTT         TPD
+                    \                               /   \         | \
+                      \                           /       \       |   \
+                        NLG                     EBF---DQK   TGK   PJU   FFZ---HEU
+                      /                             /     /       |             \
+                    /                             /     /         |               \
+                  EUO                     MYW---IGT   MWQ         YRB   RMU---PTQ   HCE
+                /                       /           /           /         \     \ /
+              /                       /           /           /             \   / \
+            KFK                     UBN   DBZ---LYW   RLT---UKK               KJQ   HUO   YGG
+              \                   /     /           /                                 \   | \
+                \               /     /           /                                     \ |   \
+                  LJZ   GDD---EAZ   BVK         QOH                                       AEH   QFO
+                  |     |             \         |                                             /
+                  |     |               \       |                                           /
+                  MTF---NRY               RWK---MPK                                 EBO---VQJ
+                                                                                      \
+                                                                                        \
+                                                                                          XNE         RWF               ZRK
+                                                                                          |         /   \               | \
+                                                                                          |       /       \             |   \
+                                                                                          DPM   BRL   UMR   QII---QCM   ASD   BUO
+                                                                                          |   /     /   \         |   /       |
+                                                                                          | /     /       \       | /         |
+                                                                                    EON   RYN   CBT   JDY---VKU   EXF   SYU   FNB---BDU
+                                                                                    | \       /       |                 | \       /
+                                                                                    |   \   /         |                 |   \   /
+                                                                                    LUW   DTE         IKI         RMY---UDE   ZFD
+                                                                                    |                   \         |
+                                                                                    |                     \       |
+                                                                                    QHU         YSL---JFL---YIR   DFA   URY   XDJ
+                                                                                      \           \             /     /   \   | \
+                                                                                        \           \         /     /       \ |   \
+                                                                                          TCM         SQZ   NMC   OTX         AVZ   CJW
+                                                                                        /             |       \     \                 \
+                                                                                      /               |         \     \                 \
+                                                                                    KKD---XRP---CEN   ZHR---RMK   HGH---PJX   TDB   RBW---WVD
+                                                                                              /           /                   | \ /
+                                                                                            /           /                     | / \
+                                                                                    AUA---WAC         JOJ         YHM   TFL   MZR   OPS---YUY
+                                                                                      \                 \         | \ /   \             /
+                                                                                        \                 \       | / \     \         /
+                                                                                          JBG               LHH   DDT   CCG   ELY---TKB
+                                                                                            \                 \         |
+                                                                                              \                 \       |
+                                                                                          ETE---GHI               RLJ   WTH
+                                                                                          |                       |       \
+                                                                                          |                       |         \
+                                                                                          XYO                     DDH         NVW
+                                                                                        /                         |             \
+                                                                                      /                           |               \
+                                                                        LHU---TXH   NEU                           QNV---CNH---WFU   HED---IOU
+                                                                        |     |     |                                           \       /
+                                                                        |     |     |                                             \   /
+                                                                  IDL---YJT   NGY   TIH                                             CDS
+                                                                    \           \   |
+                                                                      \           \ |
+                                                                        BVN---MZI   UKV
+```
+In which direction is the label JWZ from the label MZI?

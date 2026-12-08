@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="1060" viewBox="0 0 1460 1060">
+  <rect width="1460" height="1060" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="180" y1="980" x2="180" y2="880"/>
+    <line x1="1380" y1="180" x2="1380" y2="80"/>
+    <line x1="180" y1="780" x2="80" y2="680"/>
+    <line x1="80" y1="680" x2="180" y2="680"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="MDV">
+      <circle cx="180" cy="880" r="30"/>
+      <text x="180" y="880" fill="#000000">MDV</text>
+    </g>
+    <g id="HOI">
+      <circle cx="180" cy="980" r="30"/>
+      <text x="180" y="980" fill="#000000">HOI</text>
+    </g>
+    <g id="SNW">
+      <circle cx="1380" cy="80" r="30"/>
+      <text x="1380" y="80" fill="#000000">SNW</text>
+    </g>
+    <g id="LRS">
+      <circle cx="1380" cy="180" r="30"/>
+      <text x="1380" y="180" fill="#000000">LRS</text>
+    </g>
+    <g id="XZX">
+      <circle cx="80" cy="680" r="30"/>
+      <text x="80" y="680" fill="#000000">XZX</text>
+    </g>
+    <g id="CNS">
+      <circle cx="180" cy="780" r="30"/>
+      <text x="180" y="780" fill="#000000">CNS</text>
+    </g>
+    <g id="TCB">
+      <circle cx="180" cy="680" r="30"/>
+      <text x="180" y="680" fill="#000000">TCB</text>
+    </g>
+  </g>
+</svg>

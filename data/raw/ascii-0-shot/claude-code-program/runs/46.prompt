@@ -1,0 +1,37 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+                                                                              JWZ         SHV
+                                                                              | \       /   \
+                                                                              |   \   /       \
+            FGH---BEL         AQR---OJO                                       AEW   SNY         FMN
+          /         \       /       |                                         |                 |
+        /             \   /         |                                         |                 |
+      NTZ               FSU         GQD                                       NLX         QLS---XWL
+    /                             /                                                     /
+  /                             /                                                     /
+JYD---SPA                     DQT                                       QZJ---OUD---TJJ
+                                \                                     /
+                                  \                                 /
+                                    YGQ               VEZ         VUO   ZPY
+                                      \             /   \           \ /   \
+                                        \         /       \         / \     \
+                                          SDA---PCH         YJZ---RHS   VLL   PRY
+                                                                      /     /
+                                                                    /     /
+                                                                  GAD---ABB
+```
+In which direction is the label NLX from the label SPA?

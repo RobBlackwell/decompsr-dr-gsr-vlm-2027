@@ -1,0 +1,70 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+FXP is positioned up and to the right of ZNC.
+GNP is diagonally above CSS to the left at a 45 degree angle.
+ZNC and AKW are horizontal and ZNC is to the left of AKW.
+HPX is placed at the lower right of ODE.
+CJK is above and to the right of GNP.
+If QTH is the center of a clock face, GDG is located between 7 and 8.
+The object DIT and PWV are there. The object DIT is below and slightly to the right of the object PWV.
+PSQ is at a 45 degree angle to ZGS, in the upper lefthand corner.
+ZZB is on the right and ZFL is on the left.
+If RQY is the center of a clock face, WAJ is located between 4 and 5.
+YPR is on the left side of and below ZUQ.
+CCX is over there and OOS is on the left of it.
+RYT is positioned above and to the left of JSA.
+QKU is at LXG's 12 o'clock.
+XGO is positioned right to NOK.
+WNN is on the right side and below OXK.
+IDM is on the top and YPR is at the bottom.
+OLZ is to the top-right of UGH.
+TWC is on the left side and above ESS.
+HFM and PJR are in a horizontal line with PJR on the right.
+UGH presents upper right to PFH.
+PFH is sitting in the left direction of ZWP.
+ZKC is on the same vertical plane directly below VTK.
+DUN and CSS are in a horizontal line with CSS on the right.
+RYM and RNS are parallel, and RYM is on top of RNS.
+NOK and VXL are parallel, and NOK is under VXL.
+MFM is positioned above and to the left of XWH.
+ODE is positioned in the lower left corner of BMD.
+AKW is to the bottom left of YHM.
+ZFL is to the right of ZKC and is on the same horizontal plane.
+LXG is on the right side and top of MFM.
+If PSQ is the center of a clock face, ESS is located between 7 and 8.
+VXL is lower right of DIT.
+ZUQ is directly above QNB.
+TWC and QTH are in a horizontal line with QTH on the right.
+RYM is there and TNJ is at the 2 position of a clock face.
+RCK is sitting in the right direction of PLU.
+RQY and SLP are side by side with RQY to the left and SLP to the right.
+WAJ and XGO are side by side with WAJ on the top and XGO at the bottom.
+The object ZFM is upper and slightly to the left of the object PTZ.
+XWH and ZKA are in a horizontal line with XWH on the left.
+ZWP is to the left of OOS and below OOS at approximately a 45 degree angle.
+HFM is over FXP.
+PWV and PUI are parallel, and PWV is on top of PUI.
+BKQ presents upper right to IDM.
+CCX is at DDT’s 9 o'clock.
+RNS is on the top and QKU is at the bottom.
+PUI is diagonally above PJR to the right at a 45 degree.
+PLU is to the right and above OLZ at an angle of about 45 degrees.
+OXK is positioned right to TNJ.
+JSA and HPX are both there with the object JSA above the object HPX.
+YHM is to the bottom left of ZFM.
+ZKA is sitting at the lower right position to CJK.
+Object MDG is below object HEZ and to the right of it, too.
+If ZZB is the center of a clock face, BMD is located between 7 and 8.
+WNN is there and QNB is at the 2 position of a clock face.
+KSS is to the right of MDG.
+ZGS is above SWO and to the left of SWO.
+SWO presents left to RYT.
+NFQ and PTZ are side by side with NFQ to the left and PTZ to the right.
+HEZ is positioned in the top right corner of BKQ.
+DUN is diagonally to the upper left of SLP.
+NFQ and RCK are both there with the object NFQ above the object RCK.
+DDT is to the bottom-left of GDG.
+
+In which direction is the label KSS from the label VTK?

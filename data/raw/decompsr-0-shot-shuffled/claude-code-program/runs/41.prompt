@@ -1,0 +1,38 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+HGM is sitting at the upper right position to ISI.
+If AMM is the center of a clock face, BBC is located between 10 and 11.
+PII is diagonally below BOA to the right at a 45 degree angle.
+BBC is at the 9 o'clock position relative to DQR.
+JYX is at PII's 3 o'clock.
+YRV is to the top-left of DTE.
+GWO is sitting at the lower right position to KAO.
+AMM and OCN are side by side with AMM to the right and OCN to the left.
+TMJ and LVF are parallel, and TMJ on the left of LVF.
+HMI is lower right of WSW.
+WSW is positioned above XXR and to the right.
+PNA is at a 45 degree angle to GWJ, in the lower righthand corner.
+HGM and GWJ are next to each other with HGM on the left and GWJ on the right.
+OFX and GDE are next to each other with OFX on the left and GDE on the right.
+The object RKR is upper and slightly to the left of the object OCN.
+MZV is over there with DNE below.
+OVE is on the same horizontal plane directly left to PNA.
+PXM is over there and DTE is on the left.
+IKI and ISI are parallel, and ISI is to the right of IKI.
+EXF is on the same vertical plane directly above HMI.
+OVE is there and FES is at the 8 position of a clock face.
+GWO and BOA are both there with the object BOA is to the right of object GWO.
+IKI is at a 45 degree angle to YRV, in the upper righthand corner.
+PXM is positioned in the top left corner of YHY.
+Object DQR is above object DLJ and to the left of it, too.
+DNE is on the same vertical plane directly above TMJ.
+GDE and KAO are parallel, and KAO is below GDE.
+XXR is over RKR.
+YYG is to the bottom right of FES.
+DLJ is sitting at the upper right position to MZV.
+OFX is placed on the top of YYG.
+The object YHY is positioned above and to the left of object EXF.
+
+In which direction is the label JYX from the label LVF?

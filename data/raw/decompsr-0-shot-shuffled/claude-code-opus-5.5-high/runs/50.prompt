@@ -1,0 +1,38 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+JBJ is placed in the right direction of EVZ.
+BDI is at CRT's 12 o'clock.
+NIB and QPP are both there with the object NIB above the object QPP.
+KMY is above BDI and to the right of BDI.
+KTW is south east of EQA.
+ZQD is over there with XZE above.
+VLK is on the same vertical plane directly below ZQD.
+EVZ is at XWN's 12 o'clock.
+PAK is above and to the left of RNC.
+TJT is below KTW and to the right of KTW.
+FPZ is to the right of LRC.
+LAW is above FEC and to the right of FEC.
+TLB and PAK are vertical and TLB is above PAK.
+GSB is diagonally below GSS to the left at a 45 degree angle.
+BRT and XZE are parallel, and XZE is below BRT.
+KMY is over there and BRT is on the right of it.
+TLB is over there and LRC is on the right.
+PPA is to the top right of TGJ.
+EQA is positioned left to IJQ.
+The object TGJ is positioned below and to the right of the object LAW.
+The object JZW is positioned above and to the left of object FPZ.
+VJK is above GSB and to the left of GSB.
+CRT presents lower right to CER.
+PPA and XWN are in a horizontal line with XWN on the right.
+Object OVA is above object JZW and to the right of it, too.
+FSU is to the right and below NIB at an angle of about 45 degrees.
+CER and JBJ are vertical and CER is below JBJ.
+Object DHZ is below object OVA and to the right of it, too.
+RNC is to the bottom-left of VJK.
+Object QPP is above object VLK and to the right of it, too.
+The object FEC is positioned below and to the right of the object DHZ.
+The object IJQ is upper and slightly to the right of the object FSU.
+
+In which direction is the label TJT from the label GSS?

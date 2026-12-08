@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="760" viewBox="0 0 1360 760">
+  <rect width="1360" height="760" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="380" y1="280" x2="480" y2="380"/>
+    <line x1="1180" y1="180" x2="1280" y2="80"/>
+    <line x1="280" y1="180" x2="280" y2="280"/>
+    <line x1="880" y1="580" x2="980" y2="680"/>
+    <line x1="380" y1="380" x2="480" y2="280"/>
+    <line x1="80" y1="280" x2="180" y2="380"/>
+    <line x1="1180" y1="280" x2="1080" y2="380"/>
+    <line x1="180" y1="180" x2="80" y2="280"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="EKA">
+      <circle cx="480" cy="380" r="30"/>
+      <text x="480" y="380" fill="#000000">EKA</text>
+    </g>
+    <g id="AXC">
+      <circle cx="380" cy="280" r="30"/>
+      <text x="380" y="280" fill="#000000">AXC</text>
+    </g>
+    <g id="IIW">
+      <circle cx="1280" cy="80" r="30"/>
+      <text x="1280" y="80" fill="#000000">IIW</text>
+    </g>
+    <g id="AWX">
+      <circle cx="1180" cy="180" r="30"/>
+      <text x="1180" y="180" fill="#000000">AWX</text>
+    </g>
+    <g id="TMV">
+      <circle cx="280" cy="180" r="30"/>
+      <text x="280" y="180" fill="#000000">TMV</text>
+    </g>
+    <g id="NQV">
+      <circle cx="280" cy="280" r="30"/>
+      <text x="280" y="280" fill="#000000">NQV</text>
+    </g>
+    <g id="NET">
+      <circle cx="980" cy="680" r="30"/>
+      <text x="980" y="680" fill="#000000">NET</text>
+    </g>
+    <g id="WNG">
+      <circle cx="880" cy="580" r="30"/>
+      <text x="880" y="580" fill="#000000">WNG</text>
+    </g>
+    <g id="RWG">
+      <circle cx="480" cy="280" r="30"/>
+      <text x="480" y="280" fill="#000000">RWG</text>
+    </g>
+    <g id="BTR">
+      <circle cx="380" cy="380" r="30"/>
+      <text x="380" y="380" fill="#000000">BTR</text>
+    </g>
+    <g id="HXK">
+      <circle cx="180" cy="380" r="30"/>
+      <text x="180" y="380" fill="#000000">HXK</text>
+    </g>
+    <g id="GUW">
+      <circle cx="80" cy="280" r="30"/>
+      <text x="80" y="280" fill="#000000">GUW</text>
+    </g>
+    <g id="UDH">
+      <circle cx="1080" cy="380" r="30"/>
+      <text x="1080" y="380" fill="#000000">UDH</text>
+    </g>
+    <g id="HAJ">
+      <circle cx="1180" cy="280" r="30"/>
+      <text x="1180" y="280" fill="#000000">HAJ</text>
+    </g>
+    <g id="VNU">
+      <circle cx="180" cy="180" r="30"/>
+      <text x="180" y="180" fill="#000000">VNU</text>
+    </g>
+  </g>
+</svg>

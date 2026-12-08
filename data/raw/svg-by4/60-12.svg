@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="1160" viewBox="0 0 960 1160">
+  <rect width="960" height="1160" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="80" y1="380" x2="180" y2="480"/>
+    <line x1="680" y1="80" x2="680" y2="180"/>
+    <line x1="680" y1="980" x2="580" y2="1080"/>
+    <line x1="880" y1="280" x2="780" y2="280"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="XWW">
+      <circle cx="180" cy="480" r="30"/>
+      <text x="180" y="480" fill="#000000">XWW</text>
+    </g>
+    <g id="RXT">
+      <circle cx="80" cy="380" r="30"/>
+      <text x="80" y="380" fill="#000000">RXT</text>
+    </g>
+    <g id="IWP">
+      <circle cx="680" cy="180" r="30"/>
+      <text x="680" y="180" fill="#000000">IWP</text>
+    </g>
+    <g id="DQA">
+      <circle cx="680" cy="80" r="30"/>
+      <text x="680" y="80" fill="#000000">DQA</text>
+    </g>
+    <g id="IRR">
+      <circle cx="580" cy="1080" r="30"/>
+      <text x="580" y="1080" fill="#000000">IRR</text>
+    </g>
+    <g id="HSG">
+      <circle cx="680" cy="980" r="30"/>
+      <text x="680" y="980" fill="#000000">HSG</text>
+    </g>
+    <g id="YIS">
+      <circle cx="780" cy="280" r="30"/>
+      <text x="780" y="280" fill="#000000">YIS</text>
+    </g>
+    <g id="SHE">
+      <circle cx="880" cy="280" r="30"/>
+      <text x="880" y="280" fill="#000000">SHE</text>
+    </g>
+  </g>
+</svg>

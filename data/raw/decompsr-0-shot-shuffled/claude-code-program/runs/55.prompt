@@ -1,0 +1,70 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+SVP is at QID's 3 o'clock.
+LCX is sitting at the upper left position to HGO.
+NGX is positioned below UKH and to the right.
+UAK is diagonally to the upper right of NXX.
+NGX is over there and VAJ is directly below it.
+UPU and TMN are in a vertical line with UPU on top.
+The object FAD is positioned below and to the right of the object BGY.
+JZU is on the top and GHE is at the bottom.
+XLQ is directly north west of FQV.
+JCF is directly below TJA.
+TJA is to the right and below EUS at an angle of about 45 degrees.
+UKL is slightly off center to the top left and RWG is slightly off center to the bottom right.
+HOG is to the bottom-left of MHD.
+XGR is placed at the lower left of HOG.
+GEF is to the right of RVM with a small gap between them.
+YXN is on the same horizontal plane directly right to MNB.
+WNG is positioned above NAW.
+NAW is diagonally to the bottom right of SPF.
+REU is over XLQ.
+DDF is above ELE.
+QHI is positioned right to VAJ.
+BTR is upper right to UOP.
+NXX is at the bottom and GEF is on the top.
+RVM is positioned below and to the right of MPZ.
+XOG and QHI are parallel, and XOG is over QHI.
+FQV and WCX are parallel, and FQV on the left of WCX.
+KLO and XVH are side by side with KLO to the left and XVH to the right.
+UKH is on the right and NYB is on the left.
+HAJ is placed on the top of REU.
+MHD and FAD are parallel, and MHD is to the left of FAD.
+HGO is to the left of JZU.
+XOG is there and KLO is at the 5 position of a clock face.
+GHE is sitting at the lower left position to DDF.
+IIW is there and MPZ is at the 2 position of a clock face.
+EJM is south east of EKA.
+The object AWX is upper and slightly to the right of the object HEW.
+WCX presents over SVP.
+EJM is over there and AGB is on the right.
+ADU is positioned in the lower right corner of JCF.
+MGN and AMC are parallel, and AMC is below MGN.
+The object EKA is positioned below and to the right of the object AXC.
+IIW is positioned in the top right corner of AWX.
+TMV and NQV are both there with the object NQV below the object TMV.
+NET is positioned below and to the right of WNG.
+RWG is sitting at the upper right position to BTR.
+HXK is on the right side and below GUW.
+The object UDH is lower and slightly to the left of the object HAJ.
+The object GUW is lower and slightly to the left of the object VNU.
+BGY is diagonally to the upper right of LCX.
+NYB is on the top and YXN is at the bottom.
+HEW is on the same vertical plane directly above UDH.
+EUS is over there with XGR above.
+SPF is to the bottom-right of AGB.
+XIT is sitting at the lower right position to SBQ.
+EIJ is on the left side to ADU.
+NQV is over there and AXC is on the right.
+The object UOP is positioned above and to the right of the object AMC.
+ELE is below and to the left of UPU.
+MGN is at the 6 o'clock position relative to HXK.
+MNB is slightly off center to the top left and UAK is slightly off center to the bottom right.
+TMN is placed at the upper right of XVH.
+TMV and UKL are parallel, and TMV on the left of UKL.
+QID is diagonally above XIT to the right at a 45 degree.
+SBQ is sitting in the right direction of NET.
+
+In which direction is the label EIJ from the label VNU?

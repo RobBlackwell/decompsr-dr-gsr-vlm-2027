@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="960" viewBox="0 0 860 960">
+  <rect width="860" height="960" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="80" y1="380" x2="180" y2="380"/>
+    <line x1="480" y1="780" x2="480" y2="880"/>
+    <line x1="180" y1="680" x2="280" y2="680"/>
+    <line x1="780" y1="80" x2="780" y2="180"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="NCS">
+      <circle cx="80" cy="380" r="30"/>
+      <text x="80" y="380" fill="#000000">NCS</text>
+    </g>
+    <g id="LYM">
+      <circle cx="180" cy="380" r="30"/>
+      <text x="180" y="380" fill="#000000">LYM</text>
+    </g>
+    <g id="CVQ">
+      <circle cx="480" cy="880" r="30"/>
+      <text x="480" y="880" fill="#000000">CVQ</text>
+    </g>
+    <g id="TTW">
+      <circle cx="480" cy="780" r="30"/>
+      <text x="480" y="780" fill="#000000">TTW</text>
+    </g>
+    <g id="GIC">
+      <circle cx="180" cy="680" r="30"/>
+      <text x="180" y="680" fill="#000000">GIC</text>
+    </g>
+    <g id="MLA">
+      <circle cx="280" cy="680" r="30"/>
+      <text x="280" y="680" fill="#000000">MLA</text>
+    </g>
+    <g id="NZS">
+      <circle cx="780" cy="180" r="30"/>
+      <text x="780" y="180" fill="#000000">NZS</text>
+    </g>
+    <g id="UFB">
+      <circle cx="780" cy="80" r="30"/>
+      <text x="780" y="80" fill="#000000">UFB</text>
+    </g>
+  </g>
+</svg>

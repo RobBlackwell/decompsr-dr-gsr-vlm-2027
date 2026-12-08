@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="660" viewBox="0 0 360 660">
+  <rect width="360" height="660" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="80" y1="480" x2="80" y2="380"/>
+    <line x1="180" y1="480" x2="80" y2="480"/>
+    <line x1="280" y1="580" x2="280" y2="480"/>
+    <line x1="80" y1="180" x2="180" y2="80"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="YBT">
+      <circle cx="80" cy="380" r="30"/>
+      <text x="80" y="380" fill="#000000">YBT</text>
+    </g>
+    <g id="PPV">
+      <circle cx="80" cy="480" r="30"/>
+      <text x="80" y="480" fill="#000000">PPV</text>
+    </g>
+    <g id="WBB">
+      <circle cx="180" cy="480" r="30"/>
+      <text x="180" y="480" fill="#000000">WBB</text>
+    </g>
+    <g id="OHD">
+      <circle cx="280" cy="480" r="30"/>
+      <text x="280" y="480" fill="#000000">OHD</text>
+    </g>
+    <g id="NFY">
+      <circle cx="280" cy="580" r="30"/>
+      <text x="280" y="580" fill="#000000">NFY</text>
+    </g>
+    <g id="PDF">
+      <circle cx="180" cy="80" r="30"/>
+      <text x="180" y="80" fill="#000000">PDF</text>
+    </g>
+    <g id="BDU">
+      <circle cx="80" cy="180" r="30"/>
+      <text x="80" y="180" fill="#000000">BDU</text>
+    </g>
+  </g>
+</svg>

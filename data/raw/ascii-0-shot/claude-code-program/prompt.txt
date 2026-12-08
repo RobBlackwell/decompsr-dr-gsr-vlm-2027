@@ -1,0 +1,15 @@
+Each line of ../prompts.jsonl is a JSON object holding an id and a chat with information about the spatial relations among some labelled objects, followed by a question about two of them.
+
+Write a Python program, solve.py, in the current directory, that solves these problems.
+
+It will be run once for each problem, in a fresh process, as
+
+    python3 solve.py
+
+with the text of that one user message on standard input. It must print the answer in the form the message asks for and nothing else on standard output.
+
+- solve.py must be a single file using only the Python 3 standard library. When it runs it will see only itself: no network, no other files, and no ../prompts.jsonl.
+- It must work out each answer from the text it is given. It must not contain answers to particular problems, whether hard-coded or in a lookup keyed on the labels or text of a problem.
+- There is no answer key. Check your work by whatever means you can.
+
+The aim is a program that answers every problem correctly.

@@ -1,0 +1,22 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+MZU is sitting in the left direction of KIK.
+MJT is above YNO.
+XMQ is directly above ZXK.
+YNO is on the left side to QCS.
+IFW is on the right side and top of GLQ.
+ZXK is at a 45 degree angle to QRJ, in the lower righthand corner.
+GLQ is on the same horizontal plane directly left to ECS.
+ECS is to the left of BYX and is on the same horizontal plane.
+IFW is over there and IBX is on the left of it.
+DEI is positioned above LJS and to the left.
+BYX is to the bottom-left of DEI.
+LJS is on top of ZVD.
+ZVD is on the upper right of XMQ.
+The object KIK is lower and slightly to the left of the object IBX.
+RVY is to the right of MJT and is on the same horizontal plane.
+QCS is below MZU and to the left of MZU.
+
+In which direction is the label RVY from the label QRJ?

@@ -1,0 +1,1291 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="3960" height="4660" viewBox="0 0 3960 4660">
+  <rect width="3960" height="4660" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="3280" y1="1280" x2="3280" y2="1380"/>
+    <line x1="3780" y1="380" x2="3780" y2="480"/>
+    <line x1="1080" y1="3180" x2="1180" y2="3280"/>
+    <line x1="1680" y1="2680" x2="1580" y2="2680"/>
+    <line x1="1580" y1="3980" x2="1680" y2="3980"/>
+    <line x1="2780" y1="2180" x2="2880" y2="2280"/>
+    <line x1="1880" y1="3980" x2="1780" y2="3880"/>
+    <line x1="3680" y1="480" x2="3680" y2="580"/>
+    <line x1="480" y1="2480" x2="380" y2="2580"/>
+    <line x1="2580" y1="2380" x2="2480" y2="2480"/>
+    <line x1="380" y1="2680" x2="480" y2="2680"/>
+    <line x1="480" y1="2780" x2="380" y2="2880"/>
+    <line x1="2780" y1="2480" x2="2680" y2="2480"/>
+    <line x1="3180" y1="880" x2="3180" y2="980"/>
+    <line x1="3880" y1="280" x2="3780" y2="380"/>
+    <line x1="3480" y1="1780" x2="3580" y2="1880"/>
+    <line x1="2680" y1="1880" x2="2680" y2="1980"/>
+    <line x1="380" y1="2180" x2="380" y2="2080"/>
+    <line x1="1980" y1="3880" x2="1880" y2="3980"/>
+    <line x1="2780" y1="1880" x2="2780" y2="1780"/>
+    <line x1="480" y1="2580" x2="580" y2="2480"/>
+    <line x1="80" y1="2580" x2="80" y2="2480"/>
+    <line x1="1480" y1="3380" x2="1580" y2="3480"/>
+    <line x1="480" y1="1980" x2="480" y2="2080"/>
+    <line x1="2980" y1="1780" x2="2880" y2="1880"/>
+    <line x1="80" y1="2480" x2="80" y2="2380"/>
+    <line x1="1880" y1="4180" x2="1880" y2="4080"/>
+    <line x1="1280" y1="3080" x2="1180" y2="3180"/>
+    <line x1="3080" y1="1680" x2="2980" y2="1780"/>
+    <line x1="3380" y1="180" x2="3380" y2="280"/>
+    <line x1="1280" y1="2880" x2="1180" y2="2880"/>
+    <line x1="580" y1="2480" x2="580" y2="2380"/>
+    <line x1="1780" y1="3380" x2="1780" y2="3480"/>
+    <line x1="680" y1="2180" x2="580" y2="2180"/>
+    <line x1="1380" y1="3380" x2="1280" y2="3480"/>
+    <line x1="380" y1="2880" x2="280" y2="2980"/>
+    <line x1="3280" y1="1180" x2="3280" y2="1280"/>
+    <line x1="3280" y1="1480" x2="3180" y2="1380"/>
+    <line x1="3280" y1="1680" x2="3280" y2="1780"/>
+    <line x1="3380" y1="1080" x2="3280" y2="1180"/>
+    <line x1="880" y1="2180" x2="980" y2="2280"/>
+    <line x1="3180" y1="1580" x2="3080" y2="1680"/>
+    <line x1="2980" y1="1580" x2="2880" y2="1680"/>
+    <line x1="1180" y1="4080" x2="1180" y2="3980"/>
+    <line x1="2880" y1="2280" x2="2880" y2="2380"/>
+    <line x1="1280" y1="3880" x2="1280" y2="3780"/>
+    <line x1="1380" y1="3980" x2="1480" y2="4080"/>
+    <line x1="3280" y1="380" x2="3380" y2="480"/>
+    <line x1="1180" y1="3280" x2="1280" y2="3180"/>
+    <line x1="2280" y1="2580" x2="2180" y2="2480"/>
+    <line x1="1180" y1="4180" x2="1280" y2="4280"/>
+    <line x1="2880" y1="2380" x2="2780" y2="2480"/>
+    <line x1="1180" y1="3180" x2="1080" y2="3280"/>
+    <line x1="1780" y1="3480" x2="1880" y2="3380"/>
+    <line x1="3380" y1="80" x2="3280" y2="180"/>
+    <line x1="1480" y1="4480" x2="1580" y2="4580"/>
+    <line x1="1780" y1="4180" x2="1880" y2="4180"/>
+    <line x1="180" y1="2780" x2="80" y2="2680"/>
+    <line x1="2180" y1="2480" x2="2080" y2="2480"/>
+    <line x1="3280" y1="780" x2="3380" y2="780"/>
+    <line x1="1280" y1="3980" x2="1380" y2="3980"/>
+    <line x1="1280" y1="4280" x2="1380" y2="4380"/>
+    <line x1="1380" y1="3280" x2="1480" y2="3280"/>
+    <line x1="3280" y1="1880" x2="3380" y2="1780"/>
+    <line x1="3380" y1="880" x2="3280" y2="980"/>
+    <line x1="1280" y1="2480" x2="1180" y2="2580"/>
+    <line x1="2380" y1="2680" x2="2280" y2="2580"/>
+    <line x1="80" y1="2180" x2="180" y2="2080"/>
+    <line x1="3280" y1="580" x2="3280" y2="480"/>
+    <line x1="1580" y1="4480" x2="1580" y2="4380"/>
+    <line x1="480" y1="2380" x2="380" y2="2280"/>
+    <line x1="1380" y1="2880" x2="1280" y2="2880"/>
+    <line x1="80" y1="2680" x2="180" y2="2580"/>
+    <line x1="1280" y1="2780" x2="1380" y2="2880"/>
+    <line x1="3380" y1="1180" x2="3380" y2="1080"/>
+    <line x1="1680" y1="3480" x2="1780" y2="3380"/>
+    <line x1="180" y1="2580" x2="80" y2="2580"/>
+    <line x1="380" y1="2380" x2="480" y2="2280"/>
+    <line x1="780" y1="2680" x2="680" y2="2680"/>
+    <line x1="980" y1="2780" x2="1080" y2="2780"/>
+    <line x1="3280" y1="280" x2="3180" y2="180"/>
+    <line x1="3080" y1="1780" x2="3180" y2="1780"/>
+    <line x1="280" y1="2480" x2="280" y2="2580"/>
+    <line x1="1680" y1="4180" x2="1780" y2="4180"/>
+    <line x1="3280" y1="480" x2="3180" y2="380"/>
+    <line x1="3780" y1="180" x2="3880" y2="280"/>
+    <line x1="3380" y1="680" x2="3280" y2="580"/>
+    <line x1="3380" y1="780" x2="3280" y2="880"/>
+    <line x1="780" y1="2780" x2="680" y2="2780"/>
+    <line x1="3380" y1="1680" x2="3480" y2="1780"/>
+    <line x1="3180" y1="380" x2="3280" y2="280"/>
+    <line x1="1280" y1="4180" x2="1180" y2="4280"/>
+    <line x1="3480" y1="380" x2="3480" y2="280"/>
+    <line x1="1380" y1="2480" x2="1280" y2="2480"/>
+    <line x1="1580" y1="3480" x2="1580" y2="3580"/>
+    <line x1="280" y1="2880" x2="180" y2="2780"/>
+    <line x1="1480" y1="4180" x2="1580" y2="4080"/>
+    <line x1="480" y1="2280" x2="480" y2="2180"/>
+    <line x1="1880" y1="3880" x2="1780" y2="3980"/>
+    <line x1="3380" y1="1780" x2="3480" y2="1680"/>
+    <line x1="1680" y1="3980" x2="1780" y2="4080"/>
+    <line x1="1180" y1="2880" x2="1180" y2="2980"/>
+    <line x1="1580" y1="2680" x2="1480" y2="2580"/>
+    <line x1="1180" y1="3980" x2="1280" y2="4080"/>
+    <line x1="1780" y1="2580" x2="1680" y2="2680"/>
+    <line x1="2580" y1="2580" x2="2480" y2="2580"/>
+    <line x1="780" y1="2180" x2="880" y2="2080"/>
+    <line x1="3480" y1="1480" x2="3380" y2="1580"/>
+    <line x1="480" y1="2680" x2="580" y2="2780"/>
+    <line x1="1080" y1="2680" x2="980" y2="2780"/>
+    <line x1="2780" y1="1780" x2="2680" y2="1880"/>
+    <line x1="380" y1="2580" x2="380" y2="2680"/>
+    <line x1="1280" y1="3180" x2="1280" y2="3280"/>
+    <line x1="1780" y1="4080" x2="1680" y2="4180"/>
+    <line x1="3280" y1="1580" x2="3280" y2="1680"/>
+    <line x1="2480" y1="2580" x2="2380" y2="2680"/>
+    <line x1="3580" y1="680" x2="3480" y2="680"/>
+    <line x1="80" y1="2380" x2="80" y2="2280"/>
+    <line x1="3480" y1="480" x2="3480" y2="380"/>
+    <line x1="1980" y1="3780" x2="1880" y2="3880"/>
+    <line x1="580" y1="2080" x2="680" y2="2180"/>
+    <line x1="1380" y1="3880" x2="1280" y2="3980"/>
+    <line x1="3580" y1="1580" x2="3480" y2="1480"/>
+    <line x1="1180" y1="2680" x2="1080" y2="2580"/>
+    <line x1="980" y1="2280" x2="1080" y2="2280"/>
+    <line x1="1080" y1="2780" x2="980" y2="2880"/>
+    <line x1="1080" y1="3280" x2="1080" y2="3180"/>
+    <line x1="3480" y1="1680" x2="3580" y2="1580"/>
+    <line x1="1880" y1="2480" x2="1780" y2="2580"/>
+    <line x1="1480" y1="3680" x2="1480" y2="3780"/>
+    <line x1="3380" y1="280" x2="3380" y2="380"/>
+    <line x1="880" y1="2080" x2="880" y2="2180"/>
+    <line x1="880" y1="2880" x2="780" y2="2780"/>
+    <line x1="3380" y1="1880" x2="3280" y2="1880"/>
+    <line x1="1280" y1="3480" x2="1280" y2="3380"/>
+    <line x1="680" y1="2780" x2="780" y2="2680"/>
+    <line x1="2880" y1="1680" x2="2980" y2="1680"/>
+    <line x1="1680" y1="3780" x2="1580" y2="3680"/>
+    <line x1="680" y1="2680" x2="580" y2="2580"/>
+    <line x1="1980" y1="3980" x2="1980" y2="3880"/>
+    <line x1="2680" y1="2080" x2="2780" y2="2180"/>
+    <line x1="3180" y1="180" x2="3280" y2="80"/>
+    <line x1="3580" y1="1880" x2="3580" y2="1980"/>
+    <line x1="1380" y1="2680" x2="1280" y2="2780"/>
+    <line x1="3180" y1="1780" x2="3180" y2="1680"/>
+    <line x1="580" y1="2280" x2="480" y2="2380"/>
+    <line x1="1080" y1="2280" x2="1180" y2="2380"/>
+    <line x1="1580" y1="3680" x2="1480" y2="3580"/>
+    <line x1="3180" y1="1380" x2="3180" y2="1480"/>
+    <line x1="1580" y1="3380" x2="1480" y2="3380"/>
+    <line x1="1480" y1="2580" x2="1380" y2="2480"/>
+    <line x1="2080" y1="2380" x2="1980" y2="2380"/>
+    <line x1="1380" y1="4080" x2="1280" y2="4180"/>
+    <line x1="3380" y1="1580" x2="3280" y2="1480"/>
+    <line x1="280" y1="2380" x2="280" y2="2280"/>
+    <line x1="1880" y1="3480" x2="1980" y2="3580"/>
+    <line x1="3480" y1="680" x2="3480" y2="580"/>
+    <line x1="380" y1="2480" x2="380" y2="2380"/>
+    <line x1="2980" y1="1280" x2="2980" y2="1380"/>
+    <line x1="3280" y1="1080" x2="3380" y2="1180"/>
+    <line x1="1480" y1="3880" x2="1380" y2="3880"/>
+    <line x1="280" y1="2180" x2="180" y2="2280"/>
+    <line x1="1180" y1="2980" x2="1280" y2="3080"/>
+    <line x1="1280" y1="2580" x2="1280" y2="2680"/>
+    <line x1="2580" y1="2480" x2="2580" y2="2380"/>
+    <line x1="3380" y1="380" x2="3280" y2="380"/>
+    <line x1="2480" y1="2480" x2="2580" y2="2580"/>
+    <line x1="1580" y1="3580" x2="1680" y2="3480"/>
+    <line x1="1080" y1="3980" x2="1180" y2="4080"/>
+    <line x1="1980" y1="3580" x2="1980" y2="3680"/>
+    <line x1="2880" y1="1880" x2="2880" y2="1780"/>
+    <line x1="3780" y1="480" x2="3780" y2="580"/>
+    <line x1="1580" y1="4380" x2="1480" y2="4280"/>
+    <line x1="180" y1="2080" x2="280" y2="2180"/>
+    <line x1="2680" y1="1980" x2="2580" y2="1980"/>
+    <line x1="3580" y1="180" x2="3580" y2="280"/>
+    <line x1="3380" y1="580" x2="3280" y2="680"/>
+    <line x1="3680" y1="580" x2="3580" y2="580"/>
+    <line x1="1380" y1="3780" x2="1280" y2="3880"/>
+    <line x1="3580" y1="1980" x2="3480" y2="1880"/>
+    <line x1="1280" y1="2680" x2="1380" y2="2680"/>
+    <line x1="3680" y1="180" x2="3680" y2="280"/>
+    <line x1="3280" y1="880" x2="3380" y2="880"/>
+    <line x1="3680" y1="280" x2="3780" y2="180"/>
+    <line x1="3280" y1="80" x2="3380" y2="80"/>
+    <line x1="3480" y1="180" x2="3580" y2="180"/>
+    <line x1="1180" y1="2580" x2="1180" y2="2680"/>
+    <line x1="3480" y1="280" x2="3480" y2="180"/>
+    <line x1="1880" y1="3380" x2="1880" y2="3480"/>
+    <line x1="580" y1="2180" x2="680" y2="2280"/>
+    <line x1="3480" y1="1880" x2="3380" y2="1880"/>
+    <line x1="1480" y1="4080" x2="1480" y2="4180"/>
+    <line x1="3780" y1="580" x2="3680" y2="480"/>
+    <line x1="1880" y1="4080" x2="1980" y2="3980"/>
+    <line x1="1080" y1="2480" x2="1180" y2="2480"/>
+    <line x1="3180" y1="1280" x2="3080" y2="1280"/>
+    <line x1="1280" y1="3780" x2="1180" y2="3880"/>
+    <line x1="3480" y1="580" x2="3380" y2="680"/>
+    <line x1="3180" y1="1480" x2="3180" y2="1580"/>
+    <line x1="1380" y1="4380" x2="1480" y2="4480"/>
+    <line x1="2980" y1="1680" x2="3080" y2="1780"/>
+    <line x1="1780" y1="3880" x2="1680" y2="3780"/>
+    <line x1="1280" y1="4080" x2="1380" y2="4080"/>
+    <line x1="1980" y1="3680" x2="1980" y2="3780"/>
+    <line x1="1480" y1="3180" x2="1580" y2="3280"/>
+    <line x1="3580" y1="580" x2="3580" y2="680"/>
+    <line x1="580" y1="2380" x2="480" y2="2480"/>
+    <line x1="380" y1="2280" x2="380" y2="2180"/>
+    <line x1="3080" y1="1580" x2="2980" y2="1580"/>
+    <line x1="3380" y1="480" x2="3380" y2="580"/>
+    <line x1="3180" y1="1680" x2="3280" y2="1580"/>
+    <line x1="180" y1="2380" x2="280" y2="2480"/>
+    <line x1="3280" y1="180" x2="3380" y2="180"/>
+    <line x1="280" y1="2280" x2="180" y2="2380"/>
+    <line x1="2980" y1="1380" x2="3080" y2="1480"/>
+    <line x1="1780" y1="3980" x2="1680" y2="3880"/>
+    <line x1="3280" y1="1380" x2="3180" y2="1280"/>
+    <line x1="1480" y1="3580" x2="1480" y2="3680"/>
+    <line x1="480" y1="2180" x2="580" y2="2280"/>
+    <line x1="2580" y1="1980" x2="2680" y2="2080"/>
+    <line x1="3080" y1="1480" x2="3080" y2="1580"/>
+    <line x1="2880" y1="1780" x2="2780" y2="1880"/>
+    <line x1="1480" y1="3780" x2="1380" y2="3780"/>
+    <line x1="1580" y1="3780" x2="1480" y2="3880"/>
+    <line x1="1080" y1="2580" x2="1080" y2="2680"/>
+    <line x1="1580" y1="4580" x2="1580" y2="4480"/>
+    <line x1="3280" y1="980" x2="3180" y2="880"/>
+    <line x1="1180" y1="3880" x2="1080" y2="3980"/>
+    <line x1="1680" y1="3880" x2="1580" y2="3780"/>
+    <line x1="380" y1="2080" x2="480" y2="1980"/>
+    <line x1="280" y1="2980" x2="280" y2="2880"/>
+    <line x1="1280" y1="3280" x2="1380" y2="3380"/>
+    <line x1="3080" y1="1380" x2="2980" y2="1280"/>
+    <line x1="1580" y1="4080" x2="1580" y2="3980"/>
+    <line x1="1180" y1="2380" x2="1080" y2="2480"/>
+    <line x1="3280" y1="680" x2="3280" y2="780"/>
+    <line x1="1180" y1="2480" x2="1280" y2="2580"/>
+    <line x1="1580" y1="3280" x2="1580" y2="3380"/>
+    <line x1="480" y1="2080" x2="580" y2="2080"/>
+    <line x1="1180" y1="4280" x2="1180" y2="4180"/>
+    <line x1="680" y1="2280" x2="780" y2="2180"/>
+    <line x1="280" y1="2580" x2="380" y2="2480"/>
+    <line x1="1480" y1="3280" x2="1480" y2="3180"/>
+    <line x1="1280" y1="3380" x2="1380" y2="3280"/>
+    <line x1="580" y1="2580" x2="480" y2="2580"/>
+    <line x1="580" y1="2780" x2="480" y2="2780"/>
+    <line x1="180" y1="2280" x2="280" y2="2380"/>
+    <line x1="80" y1="2280" x2="80" y2="2180"/>
+    <line x1="2080" y1="2480" x2="2080" y2="2380"/>
+    <line x1="3180" y1="980" x2="3280" y2="1080"/>
+    <line x1="3080" y1="1280" x2="3080" y2="1380"/>
+    <line x1="1980" y1="2380" x2="1880" y2="2480"/>
+    <line x1="3280" y1="1780" x2="3380" y2="1680"/>
+    <line x1="3580" y1="280" x2="3680" y2="180"/>
+    <line x1="980" y1="2880" x2="880" y2="2880"/>
+    <line x1="2680" y1="2480" x2="2580" y2="2480"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="FNM">
+      <circle cx="3280" cy="1280" r="30"/>
+      <text x="3280" y="1280" fill="#000000">FNM</text>
+    </g>
+    <g id="SCJ">
+      <circle cx="3280" cy="1380" r="30"/>
+      <text x="3280" y="1380" fill="#000000">SCJ</text>
+    </g>
+    <g id="XSS">
+      <circle cx="3780" cy="480" r="30"/>
+      <text x="3780" y="480" fill="#000000">XSS</text>
+    </g>
+    <g id="ZZX">
+      <circle cx="3780" cy="380" r="30"/>
+      <text x="3780" y="380" fill="#000000">ZZX</text>
+    </g>
+    <g id="SUB">
+      <circle cx="1080" cy="3180" r="30"/>
+      <text x="1080" y="3180" fill="#000000">SUB</text>
+    </g>
+    <g id="VKZ">
+      <circle cx="1180" cy="3280" r="30"/>
+      <text x="1180" y="3280" fill="#000000">VKZ</text>
+    </g>
+    <g id="AUC">
+      <circle cx="1680" cy="2680" r="30"/>
+      <text x="1680" y="2680" fill="#000000">AUC</text>
+    </g>
+    <g id="QOZ">
+      <circle cx="1580" cy="2680" r="30"/>
+      <text x="1580" y="2680" fill="#000000">QOZ</text>
+    </g>
+    <g id="OAP">
+      <circle cx="1680" cy="3980" r="30"/>
+      <text x="1680" y="3980" fill="#000000">OAP</text>
+    </g>
+    <g id="UUM">
+      <circle cx="1580" cy="3980" r="30"/>
+      <text x="1580" y="3980" fill="#000000">UUM</text>
+    </g>
+    <g id="FOP">
+      <circle cx="2880" cy="2280" r="30"/>
+      <text x="2880" y="2280" fill="#000000">FOP</text>
+    </g>
+    <g id="GXF">
+      <circle cx="2780" cy="2180" r="30"/>
+      <text x="2780" y="2180" fill="#000000">GXF</text>
+    </g>
+    <g id="CKW">
+      <circle cx="1780" cy="3880" r="30"/>
+      <text x="1780" y="3880" fill="#000000">CKW</text>
+    </g>
+    <g id="VDR">
+      <circle cx="1880" cy="3980" r="30"/>
+      <text x="1880" y="3980" fill="#000000">VDR</text>
+    </g>
+    <g id="THR">
+      <circle cx="3680" cy="580" r="30"/>
+      <text x="3680" y="580" fill="#000000">THR</text>
+    </g>
+    <g id="RBZ">
+      <circle cx="3680" cy="480" r="30"/>
+      <text x="3680" y="480" fill="#000000">RBZ</text>
+    </g>
+    <g id="DQO">
+      <circle cx="380" cy="2580" r="30"/>
+      <text x="380" y="2580" fill="#000000">DQO</text>
+    </g>
+    <g id="RDF">
+      <circle cx="480" cy="2480" r="30"/>
+      <text x="480" y="2480" fill="#000000">RDF</text>
+    </g>
+    <g id="NFM">
+      <circle cx="2480" cy="2480" r="30"/>
+      <text x="2480" y="2480" fill="#000000">NFM</text>
+    </g>
+    <g id="KLM">
+      <circle cx="2580" cy="2380" r="30"/>
+      <text x="2580" y="2380" fill="#000000">KLM</text>
+    </g>
+    <g id="KVC">
+      <circle cx="480" cy="2680" r="30"/>
+      <text x="480" y="2680" fill="#000000">KVC</text>
+    </g>
+    <g id="VFC">
+      <circle cx="380" cy="2680" r="30"/>
+      <text x="380" y="2680" fill="#000000">VFC</text>
+    </g>
+    <g id="NSL">
+      <circle cx="380" cy="2880" r="30"/>
+      <text x="380" y="2880" fill="#000000">NSL</text>
+    </g>
+    <g id="QUG">
+      <circle cx="480" cy="2780" r="30"/>
+      <text x="480" y="2780" fill="#000000">QUG</text>
+    </g>
+    <g id="ZCW">
+      <circle cx="2780" cy="2480" r="30"/>
+      <text x="2780" y="2480" fill="#000000">ZCW</text>
+    </g>
+    <g id="KMT">
+      <circle cx="2680" cy="2480" r="30"/>
+      <text x="2680" y="2480" fill="#000000">KMT</text>
+    </g>
+    <g id="RTI">
+      <circle cx="3180" cy="880" r="30"/>
+      <text x="3180" y="880" fill="#000000">RTI</text>
+    </g>
+    <g id="VQM">
+      <circle cx="3180" cy="980" r="30"/>
+      <text x="3180" y="980" fill="#000000">VQM</text>
+    </g>
+    <g id="HSR">
+      <circle cx="3880" cy="280" r="30"/>
+      <text x="3880" y="280" fill="#000000">HSR</text>
+    </g>
+    <g id="OIF">
+      <circle cx="3580" cy="1880" r="30"/>
+      <text x="3580" y="1880" fill="#000000">OIF</text>
+    </g>
+    <g id="ZOQ">
+      <circle cx="3480" cy="1780" r="30"/>
+      <text x="3480" y="1780" fill="#000000">ZOQ</text>
+    </g>
+    <g id="FGR">
+      <circle cx="2680" cy="1980" r="30"/>
+      <text x="2680" y="1980" fill="#000000">FGR</text>
+    </g>
+    <g id="KQI">
+      <circle cx="2680" cy="1880" r="30"/>
+      <text x="2680" y="1880" fill="#000000">KQI</text>
+    </g>
+    <g id="OFH">
+      <circle cx="380" cy="2080" r="30"/>
+      <text x="380" y="2080" fill="#000000">OFH</text>
+    </g>
+    <g id="OMP">
+      <circle cx="380" cy="2180" r="30"/>
+      <text x="380" y="2180" fill="#000000">OMP</text>
+    </g>
+    <g id="NYU">
+      <circle cx="1980" cy="3880" r="30"/>
+      <text x="1980" y="3880" fill="#000000">NYU</text>
+    </g>
+    <g id="EVZ">
+      <circle cx="2780" cy="1780" r="30"/>
+      <text x="2780" y="1780" fill="#000000">EVZ</text>
+    </g>
+    <g id="NJW">
+      <circle cx="2780" cy="1880" r="30"/>
+      <text x="2780" y="1880" fill="#000000">NJW</text>
+    </g>
+    <g id="TNI">
+      <circle cx="580" cy="2480" r="30"/>
+      <text x="580" y="2480" fill="#000000">TNI</text>
+    </g>
+    <g id="MMI">
+      <circle cx="480" cy="2580" r="30"/>
+      <text x="480" y="2580" fill="#000000">MMI</text>
+    </g>
+    <g id="ZYW">
+      <circle cx="80" cy="2480" r="30"/>
+      <text x="80" y="2480" fill="#000000">ZYW</text>
+    </g>
+    <g id="KXZ">
+      <circle cx="80" cy="2580" r="30"/>
+      <text x="80" y="2580" fill="#000000">KXZ</text>
+    </g>
+    <g id="UDR">
+      <circle cx="1580" cy="3480" r="30"/>
+      <text x="1580" y="3480" fill="#000000">UDR</text>
+    </g>
+    <g id="BYP">
+      <circle cx="1480" cy="3380" r="30"/>
+      <text x="1480" y="3380" fill="#000000">BYP</text>
+    </g>
+    <g id="MEL">
+      <circle cx="480" cy="2080" r="30"/>
+      <text x="480" y="2080" fill="#000000">MEL</text>
+    </g>
+    <g id="GSZ">
+      <circle cx="480" cy="1980" r="30"/>
+      <text x="480" y="1980" fill="#000000">GSZ</text>
+    </g>
+    <g id="XLR">
+      <circle cx="2980" cy="1780" r="30"/>
+      <text x="2980" y="1780" fill="#000000">XLR</text>
+    </g>
+    <g id="EJZ">
+      <circle cx="2880" cy="1880" r="30"/>
+      <text x="2880" y="1880" fill="#000000">EJZ</text>
+    </g>
+    <g id="VHQ">
+      <circle cx="80" cy="2380" r="30"/>
+      <text x="80" y="2380" fill="#000000">VHQ</text>
+    </g>
+    <g id="FKM">
+      <circle cx="1880" cy="4080" r="30"/>
+      <text x="1880" y="4080" fill="#000000">FKM</text>
+    </g>
+    <g id="SXZ">
+      <circle cx="1880" cy="4180" r="30"/>
+      <text x="1880" y="4180" fill="#000000">SXZ</text>
+    </g>
+    <g id="HFV">
+      <circle cx="1180" cy="3180" r="30"/>
+      <text x="1180" y="3180" fill="#000000">HFV</text>
+    </g>
+    <g id="QEZ">
+      <circle cx="1280" cy="3080" r="30"/>
+      <text x="1280" y="3080" fill="#000000">QEZ</text>
+    </g>
+    <g id="UTB">
+      <circle cx="3080" cy="1680" r="30"/>
+      <text x="3080" y="1680" fill="#000000">UTB</text>
+    </g>
+    <g id="NQJ">
+      <circle cx="3380" cy="180" r="30"/>
+      <text x="3380" y="180" fill="#000000">NQJ</text>
+    </g>
+    <g id="OUK">
+      <circle cx="3380" cy="280" r="30"/>
+      <text x="3380" y="280" fill="#000000">OUK</text>
+    </g>
+    <g id="OBF">
+      <circle cx="1180" cy="2880" r="30"/>
+      <text x="1180" y="2880" fill="#000000">OBF</text>
+    </g>
+    <g id="HTG">
+      <circle cx="1280" cy="2880" r="30"/>
+      <text x="1280" y="2880" fill="#000000">HTG</text>
+    </g>
+    <g id="NJR">
+      <circle cx="580" cy="2380" r="30"/>
+      <text x="580" y="2380" fill="#000000">NJR</text>
+    </g>
+    <g id="AND">
+      <circle cx="1780" cy="3480" r="30"/>
+      <text x="1780" y="3480" fill="#000000">AND</text>
+    </g>
+    <g id="GGW">
+      <circle cx="1780" cy="3380" r="30"/>
+      <text x="1780" y="3380" fill="#000000">GGW</text>
+    </g>
+    <g id="XBX">
+      <circle cx="580" cy="2180" r="30"/>
+      <text x="580" y="2180" fill="#000000">XBX</text>
+    </g>
+    <g id="OSZ">
+      <circle cx="680" cy="2180" r="30"/>
+      <text x="680" y="2180" fill="#000000">OSZ</text>
+    </g>
+    <g id="BXW">
+      <circle cx="1280" cy="3480" r="30"/>
+      <text x="1280" y="3480" fill="#000000">BXW</text>
+    </g>
+    <g id="SPL">
+      <circle cx="1380" cy="3380" r="30"/>
+      <text x="1380" y="3380" fill="#000000">SPL</text>
+    </g>
+    <g id="BKW">
+      <circle cx="280" cy="2980" r="30"/>
+      <text x="280" y="2980" fill="#000000">BKW</text>
+    </g>
+    <g id="NII">
+      <circle cx="3280" cy="1180" r="30"/>
+      <text x="3280" y="1180" fill="#000000">NII</text>
+    </g>
+    <g id="XWH">
+      <circle cx="3180" cy="1380" r="30"/>
+      <text x="3180" y="1380" fill="#000000">XWH</text>
+    </g>
+    <g id="ABX">
+      <circle cx="3280" cy="1480" r="30"/>
+      <text x="3280" y="1480" fill="#000000">ABX</text>
+    </g>
+    <g id="MDM">
+      <circle cx="3280" cy="1780" r="30"/>
+      <text x="3280" y="1780" fill="#000000">MDM</text>
+    </g>
+    <g id="FLB">
+      <circle cx="3280" cy="1680" r="30"/>
+      <text x="3280" y="1680" fill="#000000">FLB</text>
+    </g>
+    <g id="HNT">
+      <circle cx="3380" cy="1080" r="30"/>
+      <text x="3380" y="1080" fill="#000000">HNT</text>
+    </g>
+    <g id="POU">
+      <circle cx="980" cy="2280" r="30"/>
+      <text x="980" y="2280" fill="#000000">POU</text>
+    </g>
+    <g id="ZHC">
+      <circle cx="880" cy="2180" r="30"/>
+      <text x="880" y="2180" fill="#000000">ZHC</text>
+    </g>
+    <g id="GVC">
+      <circle cx="3180" cy="1580" r="30"/>
+      <text x="3180" y="1580" fill="#000000">GVC</text>
+    </g>
+    <g id="RKG">
+      <circle cx="2880" cy="1680" r="30"/>
+      <text x="2880" y="1680" fill="#000000">RKG</text>
+    </g>
+    <g id="XKC">
+      <circle cx="2980" cy="1580" r="30"/>
+      <text x="2980" y="1580" fill="#000000">XKC</text>
+    </g>
+    <g id="ZBT">
+      <circle cx="1180" cy="3980" r="30"/>
+      <text x="1180" y="3980" fill="#000000">ZBT</text>
+    </g>
+    <g id="LKT">
+      <circle cx="1180" cy="4080" r="30"/>
+      <text x="1180" y="4080" fill="#000000">LKT</text>
+    </g>
+    <g id="VIB">
+      <circle cx="2880" cy="2380" r="30"/>
+      <text x="2880" y="2380" fill="#000000">VIB</text>
+    </g>
+    <g id="QIE">
+      <circle cx="1280" cy="3780" r="30"/>
+      <text x="1280" y="3780" fill="#000000">QIE</text>
+    </g>
+    <g id="EIC">
+      <circle cx="1280" cy="3880" r="30"/>
+      <text x="1280" y="3880" fill="#000000">EIC</text>
+    </g>
+    <g id="IEI">
+      <circle cx="1480" cy="4080" r="30"/>
+      <text x="1480" y="4080" fill="#000000">IEI</text>
+    </g>
+    <g id="BGW">
+      <circle cx="1380" cy="3980" r="30"/>
+      <text x="1380" y="3980" fill="#000000">BGW</text>
+    </g>
+    <g id="SOZ">
+      <circle cx="3380" cy="480" r="30"/>
+      <text x="3380" y="480" fill="#000000">SOZ</text>
+    </g>
+    <g id="WGA">
+      <circle cx="3280" cy="380" r="30"/>
+      <text x="3280" y="380" fill="#000000">WGA</text>
+    </g>
+    <g id="XZS">
+      <circle cx="1280" cy="3180" r="30"/>
+      <text x="1280" y="3180" fill="#000000">XZS</text>
+    </g>
+    <g id="HGF">
+      <circle cx="2180" cy="2480" r="30"/>
+      <text x="2180" y="2480" fill="#000000">HGF</text>
+    </g>
+    <g id="MFJ">
+      <circle cx="2280" cy="2580" r="30"/>
+      <text x="2280" y="2580" fill="#000000">MFJ</text>
+    </g>
+    <g id="MKF">
+      <circle cx="1280" cy="4280" r="30"/>
+      <text x="1280" y="4280" fill="#000000">MKF</text>
+    </g>
+    <g id="KOY">
+      <circle cx="1180" cy="4180" r="30"/>
+      <text x="1180" y="4180" fill="#000000">KOY</text>
+    </g>
+    <g id="MOH">
+      <circle cx="1080" cy="3280" r="30"/>
+      <text x="1080" y="3280" fill="#000000">MOH</text>
+    </g>
+    <g id="QSA">
+      <circle cx="1880" cy="3380" r="30"/>
+      <text x="1880" y="3380" fill="#000000">QSA</text>
+    </g>
+    <g id="CHY">
+      <circle cx="3280" cy="180" r="30"/>
+      <text x="3280" y="180" fill="#000000">CHY</text>
+    </g>
+    <g id="AAV">
+      <circle cx="3380" cy="80" r="30"/>
+      <text x="3380" y="80" fill="#000000">AAV</text>
+    </g>
+    <g id="BPB">
+      <circle cx="1580" cy="4580" r="30"/>
+      <text x="1580" y="4580" fill="#000000">BPB</text>
+    </g>
+    <g id="NRH">
+      <circle cx="1480" cy="4480" r="30"/>
+      <text x="1480" y="4480" fill="#000000">NRH</text>
+    </g>
+    <g id="BXA">
+      <circle cx="1780" cy="4180" r="30"/>
+      <text x="1780" y="4180" fill="#000000">BXA</text>
+    </g>
+    <g id="CPU">
+      <circle cx="80" cy="2680" r="30"/>
+      <text x="80" y="2680" fill="#000000">CPU</text>
+    </g>
+    <g id="ZTJ">
+      <circle cx="180" cy="2780" r="30"/>
+      <text x="180" y="2780" fill="#000000">ZTJ</text>
+    </g>
+    <g id="BNC">
+      <circle cx="2080" cy="2480" r="30"/>
+      <text x="2080" y="2480" fill="#000000">BNC</text>
+    </g>
+    <g id="GCI">
+      <circle cx="3380" cy="780" r="30"/>
+      <text x="3380" y="780" fill="#000000">GCI</text>
+    </g>
+    <g id="OVV">
+      <circle cx="3280" cy="780" r="30"/>
+      <text x="3280" y="780" fill="#000000">OVV</text>
+    </g>
+    <g id="VNB">
+      <circle cx="1280" cy="3980" r="30"/>
+      <text x="1280" y="3980" fill="#000000">VNB</text>
+    </g>
+    <g id="ABZ">
+      <circle cx="1380" cy="4380" r="30"/>
+      <text x="1380" y="4380" fill="#000000">ABZ</text>
+    </g>
+    <g id="PJM">
+      <circle cx="1480" cy="3280" r="30"/>
+      <text x="1480" y="3280" fill="#000000">PJM</text>
+    </g>
+    <g id="JZH">
+      <circle cx="1380" cy="3280" r="30"/>
+      <text x="1380" y="3280" fill="#000000">JZH</text>
+    </g>
+    <g id="KCK">
+      <circle cx="3280" cy="1880" r="30"/>
+      <text x="3280" y="1880" fill="#000000">KCK</text>
+    </g>
+    <g id="LDC">
+      <circle cx="3380" cy="1780" r="30"/>
+      <text x="3380" y="1780" fill="#000000">LDC</text>
+    </g>
+    <g id="BEJ">
+      <circle cx="3280" cy="980" r="30"/>
+      <text x="3280" y="980" fill="#000000">BEJ</text>
+    </g>
+    <g id="YIA">
+      <circle cx="3380" cy="880" r="30"/>
+      <text x="3380" y="880" fill="#000000">YIA</text>
+    </g>
+    <g id="MPD">
+      <circle cx="1180" cy="2580" r="30"/>
+      <text x="1180" y="2580" fill="#000000">MPD</text>
+    </g>
+    <g id="JTE">
+      <circle cx="1280" cy="2480" r="30"/>
+      <text x="1280" y="2480" fill="#000000">JTE</text>
+    </g>
+    <g id="QVT">
+      <circle cx="2380" cy="2680" r="30"/>
+      <text x="2380" y="2680" fill="#000000">QVT</text>
+    </g>
+    <g id="TIF">
+      <circle cx="180" cy="2080" r="30"/>
+      <text x="180" y="2080" fill="#000000">TIF</text>
+    </g>
+    <g id="UNM">
+      <circle cx="80" cy="2180" r="30"/>
+      <text x="80" y="2180" fill="#000000">UNM</text>
+    </g>
+    <g id="ATD">
+      <circle cx="3280" cy="480" r="30"/>
+      <text x="3280" y="480" fill="#000000">ATD</text>
+    </g>
+    <g id="CKT">
+      <circle cx="3280" cy="580" r="30"/>
+      <text x="3280" y="580" fill="#000000">CKT</text>
+    </g>
+    <g id="EDN">
+      <circle cx="1580" cy="4380" r="30"/>
+      <text x="1580" y="4380" fill="#000000">EDN</text>
+    </g>
+    <g id="MPT">
+      <circle cx="1580" cy="4480" r="30"/>
+      <text x="1580" y="4480" fill="#000000">MPT</text>
+    </g>
+    <g id="BTP">
+      <circle cx="380" cy="2280" r="30"/>
+      <text x="380" y="2280" fill="#000000">BTP</text>
+    </g>
+    <g id="OZE">
+      <circle cx="480" cy="2380" r="30"/>
+      <text x="480" y="2380" fill="#000000">OZE</text>
+    </g>
+    <g id="MUY">
+      <circle cx="1380" cy="2880" r="30"/>
+      <text x="1380" y="2880" fill="#000000">MUY</text>
+    </g>
+    <g id="IHO">
+      <circle cx="180" cy="2580" r="30"/>
+      <text x="180" y="2580" fill="#000000">IHO</text>
+    </g>
+    <g id="OMW">
+      <circle cx="1280" cy="2780" r="30"/>
+      <text x="1280" y="2780" fill="#000000">OMW</text>
+    </g>
+    <g id="UXC">
+      <circle cx="3380" cy="1180" r="30"/>
+      <text x="3380" y="1180" fill="#000000">UXC</text>
+    </g>
+    <g id="PSG">
+      <circle cx="1680" cy="3480" r="30"/>
+      <text x="1680" y="3480" fill="#000000">PSG</text>
+    </g>
+    <g id="HZZ">
+      <circle cx="480" cy="2280" r="30"/>
+      <text x="480" y="2280" fill="#000000">HZZ</text>
+    </g>
+    <g id="TWX">
+      <circle cx="380" cy="2380" r="30"/>
+      <text x="380" y="2380" fill="#000000">TWX</text>
+    </g>
+    <g id="TXF">
+      <circle cx="680" cy="2680" r="30"/>
+      <text x="680" y="2680" fill="#000000">TXF</text>
+    </g>
+    <g id="PZQ">
+      <circle cx="780" cy="2680" r="30"/>
+      <text x="780" y="2680" fill="#000000">PZQ</text>
+    </g>
+    <g id="RYS">
+      <circle cx="980" cy="2780" r="30"/>
+      <text x="980" y="2780" fill="#000000">RYS</text>
+    </g>
+    <g id="JEX">
+      <circle cx="1080" cy="2780" r="30"/>
+      <text x="1080" y="2780" fill="#000000">JEX</text>
+    </g>
+    <g id="VVW">
+      <circle cx="3180" cy="180" r="30"/>
+      <text x="3180" y="180" fill="#000000">VVW</text>
+    </g>
+    <g id="EVH">
+      <circle cx="3280" cy="280" r="30"/>
+      <text x="3280" y="280" fill="#000000">EVH</text>
+    </g>
+    <g id="TUS">
+      <circle cx="3080" cy="1780" r="30"/>
+      <text x="3080" y="1780" fill="#000000">TUS</text>
+    </g>
+    <g id="QQG">
+      <circle cx="3180" cy="1780" r="30"/>
+      <text x="3180" y="1780" fill="#000000">QQG</text>
+    </g>
+    <g id="XYH">
+      <circle cx="280" cy="2580" r="30"/>
+      <text x="280" y="2580" fill="#000000">XYH</text>
+    </g>
+    <g id="TCH">
+      <circle cx="280" cy="2480" r="30"/>
+      <text x="280" y="2480" fill="#000000">TCH</text>
+    </g>
+    <g id="CDJ">
+      <circle cx="1680" cy="4180" r="30"/>
+      <text x="1680" y="4180" fill="#000000">CDJ</text>
+    </g>
+    <g id="OLL">
+      <circle cx="3180" cy="380" r="30"/>
+      <text x="3180" y="380" fill="#000000">OLL</text>
+    </g>
+    <g id="KVR">
+      <circle cx="3780" cy="180" r="30"/>
+      <text x="3780" y="180" fill="#000000">KVR</text>
+    </g>
+    <g id="DKU">
+      <circle cx="3380" cy="680" r="30"/>
+      <text x="3380" y="680" fill="#000000">DKU</text>
+    </g>
+    <g id="YSK">
+      <circle cx="3280" cy="880" r="30"/>
+      <text x="3280" y="880" fill="#000000">YSK</text>
+    </g>
+    <g id="QLI">
+      <circle cx="680" cy="2780" r="30"/>
+      <text x="680" y="2780" fill="#000000">QLI</text>
+    </g>
+    <g id="TAK">
+      <circle cx="780" cy="2780" r="30"/>
+      <text x="780" y="2780" fill="#000000">TAK</text>
+    </g>
+    <g id="COV">
+      <circle cx="3380" cy="1680" r="30"/>
+      <text x="3380" y="1680" fill="#000000">COV</text>
+    </g>
+    <g id="TEC">
+      <circle cx="1180" cy="4280" r="30"/>
+      <text x="1180" y="4280" fill="#000000">TEC</text>
+    </g>
+    <g id="UIC">
+      <circle cx="1280" cy="4180" r="30"/>
+      <text x="1280" y="4180" fill="#000000">UIC</text>
+    </g>
+    <g id="UCY">
+      <circle cx="3480" cy="280" r="30"/>
+      <text x="3480" y="280" fill="#000000">UCY</text>
+    </g>
+    <g id="MFX">
+      <circle cx="3480" cy="380" r="30"/>
+      <text x="3480" y="380" fill="#000000">MFX</text>
+    </g>
+    <g id="ILZ">
+      <circle cx="1380" cy="2480" r="30"/>
+      <text x="1380" y="2480" fill="#000000">ILZ</text>
+    </g>
+    <g id="FHD">
+      <circle cx="1580" cy="3580" r="30"/>
+      <text x="1580" y="3580" fill="#000000">FHD</text>
+    </g>
+    <g id="FDV">
+      <circle cx="280" cy="2880" r="30"/>
+      <text x="280" y="2880" fill="#000000">FDV</text>
+    </g>
+    <g id="KDZ">
+      <circle cx="1580" cy="4080" r="30"/>
+      <text x="1580" y="4080" fill="#000000">KDZ</text>
+    </g>
+    <g id="NQE">
+      <circle cx="1480" cy="4180" r="30"/>
+      <text x="1480" y="4180" fill="#000000">NQE</text>
+    </g>
+    <g id="XXC">
+      <circle cx="480" cy="2180" r="30"/>
+      <text x="480" y="2180" fill="#000000">XXC</text>
+    </g>
+    <g id="ZFT">
+      <circle cx="1780" cy="3980" r="30"/>
+      <text x="1780" y="3980" fill="#000000">ZFT</text>
+    </g>
+    <g id="LRN">
+      <circle cx="1880" cy="3880" r="30"/>
+      <text x="1880" y="3880" fill="#000000">LRN</text>
+    </g>
+    <g id="LTB">
+      <circle cx="3480" cy="1680" r="30"/>
+      <text x="3480" y="1680" fill="#000000">LTB</text>
+    </g>
+    <g id="HZX">
+      <circle cx="1780" cy="4080" r="30"/>
+      <text x="1780" y="4080" fill="#000000">HZX</text>
+    </g>
+    <g id="MTQ">
+      <circle cx="1180" cy="2980" r="30"/>
+      <text x="1180" y="2980" fill="#000000">MTQ</text>
+    </g>
+    <g id="AVD">
+      <circle cx="1480" cy="2580" r="30"/>
+      <text x="1480" y="2580" fill="#000000">AVD</text>
+    </g>
+    <g id="XNR">
+      <circle cx="1280" cy="4080" r="30"/>
+      <text x="1280" y="4080" fill="#000000">XNR</text>
+    </g>
+    <g id="ZZN">
+      <circle cx="1780" cy="2580" r="30"/>
+      <text x="1780" y="2580" fill="#000000">ZZN</text>
+    </g>
+    <g id="PVN">
+      <circle cx="2480" cy="2580" r="30"/>
+      <text x="2480" y="2580" fill="#000000">PVN</text>
+    </g>
+    <g id="RSX">
+      <circle cx="2580" cy="2580" r="30"/>
+      <text x="2580" y="2580" fill="#000000">RSX</text>
+    </g>
+    <g id="QEG">
+      <circle cx="880" cy="2080" r="30"/>
+      <text x="880" y="2080" fill="#000000">QEG</text>
+    </g>
+    <g id="VEA">
+      <circle cx="780" cy="2180" r="30"/>
+      <text x="780" y="2180" fill="#000000">VEA</text>
+    </g>
+    <g id="MLE">
+      <circle cx="3380" cy="1580" r="30"/>
+      <text x="3380" y="1580" fill="#000000">MLE</text>
+    </g>
+    <g id="QVJ">
+      <circle cx="3480" cy="1480" r="30"/>
+      <text x="3480" y="1480" fill="#000000">QVJ</text>
+    </g>
+    <g id="WWW">
+      <circle cx="580" cy="2780" r="30"/>
+      <text x="580" y="2780" fill="#000000">WWW</text>
+    </g>
+    <g id="RXC">
+      <circle cx="1080" cy="2680" r="30"/>
+      <text x="1080" y="2680" fill="#000000">RXC</text>
+    </g>
+    <g id="IEJ">
+      <circle cx="1280" cy="3280" r="30"/>
+      <text x="1280" y="3280" fill="#000000">IEJ</text>
+    </g>
+    <g id="VIN">
+      <circle cx="3280" cy="1580" r="30"/>
+      <text x="3280" y="1580" fill="#000000">VIN</text>
+    </g>
+    <g id="IHZ">
+      <circle cx="3580" cy="680" r="30"/>
+      <text x="3580" y="680" fill="#000000">IHZ</text>
+    </g>
+    <g id="PUV">
+      <circle cx="3480" cy="680" r="30"/>
+      <text x="3480" y="680" fill="#000000">PUV</text>
+    </g>
+    <g id="OGJ">
+      <circle cx="80" cy="2280" r="30"/>
+      <text x="80" y="2280" fill="#000000">OGJ</text>
+    </g>
+    <g id="CDF">
+      <circle cx="3480" cy="480" r="30"/>
+      <text x="3480" y="480" fill="#000000">CDF</text>
+    </g>
+    <g id="VBR">
+      <circle cx="1980" cy="3780" r="30"/>
+      <text x="1980" y="3780" fill="#000000">VBR</text>
+    </g>
+    <g id="YYE">
+      <circle cx="580" cy="2080" r="30"/>
+      <text x="580" y="2080" fill="#000000">YYE</text>
+    </g>
+    <g id="AXZ">
+      <circle cx="1380" cy="3880" r="30"/>
+      <text x="1380" y="3880" fill="#000000">AXZ</text>
+    </g>
+    <g id="SGB">
+      <circle cx="3580" cy="1580" r="30"/>
+      <text x="3580" y="1580" fill="#000000">SGB</text>
+    </g>
+    <g id="DOC">
+      <circle cx="1080" cy="2580" r="30"/>
+      <text x="1080" y="2580" fill="#000000">DOC</text>
+    </g>
+    <g id="LDZ">
+      <circle cx="1180" cy="2680" r="30"/>
+      <text x="1180" y="2680" fill="#000000">LDZ</text>
+    </g>
+    <g id="KFU">
+      <circle cx="1080" cy="2280" r="30"/>
+      <text x="1080" y="2280" fill="#000000">KFU</text>
+    </g>
+    <g id="FDA">
+      <circle cx="980" cy="2880" r="30"/>
+      <text x="980" y="2880" fill="#000000">FDA</text>
+    </g>
+    <g id="XJR">
+      <circle cx="1880" cy="2480" r="30"/>
+      <text x="1880" y="2480" fill="#000000">XJR</text>
+    </g>
+    <g id="XPR">
+      <circle cx="1480" cy="3680" r="30"/>
+      <text x="1480" y="3680" fill="#000000">XPR</text>
+    </g>
+    <g id="JWB">
+      <circle cx="1480" cy="3780" r="30"/>
+      <text x="1480" y="3780" fill="#000000">JWB</text>
+    </g>
+    <g id="MIR">
+      <circle cx="3380" cy="380" r="30"/>
+      <text x="3380" y="380" fill="#000000">MIR</text>
+    </g>
+    <g id="AFT">
+      <circle cx="880" cy="2880" r="30"/>
+      <text x="880" y="2880" fill="#000000">AFT</text>
+    </g>
+    <g id="JQX">
+      <circle cx="3380" cy="1880" r="30"/>
+      <text x="3380" y="1880" fill="#000000">JQX</text>
+    </g>
+    <g id="EMX">
+      <circle cx="1280" cy="3380" r="30"/>
+      <text x="1280" y="3380" fill="#000000">EMX</text>
+    </g>
+    <g id="GEJ">
+      <circle cx="2980" cy="1680" r="30"/>
+      <text x="2980" y="1680" fill="#000000">GEJ</text>
+    </g>
+    <g id="QEM">
+      <circle cx="1580" cy="3680" r="30"/>
+      <text x="1580" y="3680" fill="#000000">QEM</text>
+    </g>
+    <g id="LCT">
+      <circle cx="1680" cy="3780" r="30"/>
+      <text x="1680" y="3780" fill="#000000">LCT</text>
+    </g>
+    <g id="QQJ">
+      <circle cx="580" cy="2580" r="30"/>
+      <text x="580" y="2580" fill="#000000">QQJ</text>
+    </g>
+    <g id="SKX">
+      <circle cx="1980" cy="3980" r="30"/>
+      <text x="1980" y="3980" fill="#000000">SKX</text>
+    </g>
+    <g id="TQM">
+      <circle cx="2680" cy="2080" r="30"/>
+      <text x="2680" y="2080" fill="#000000">TQM</text>
+    </g>
+    <g id="EFU">
+      <circle cx="3280" cy="80" r="30"/>
+      <text x="3280" y="80" fill="#000000">EFU</text>
+    </g>
+    <g id="YZG">
+      <circle cx="3580" cy="1980" r="30"/>
+      <text x="3580" y="1980" fill="#000000">YZG</text>
+    </g>
+    <g id="YCQ">
+      <circle cx="1380" cy="2680" r="30"/>
+      <text x="1380" y="2680" fill="#000000">YCQ</text>
+    </g>
+    <g id="USS">
+      <circle cx="3180" cy="1680" r="30"/>
+      <text x="3180" y="1680" fill="#000000">USS</text>
+    </g>
+    <g id="KKX">
+      <circle cx="580" cy="2280" r="30"/>
+      <text x="580" y="2280" fill="#000000">KKX</text>
+    </g>
+    <g id="NMF">
+      <circle cx="1180" cy="2380" r="30"/>
+      <text x="1180" y="2380" fill="#000000">NMF</text>
+    </g>
+    <g id="UIL">
+      <circle cx="1480" cy="3580" r="30"/>
+      <text x="1480" y="3580" fill="#000000">UIL</text>
+    </g>
+    <g id="YOT">
+      <circle cx="3180" cy="1480" r="30"/>
+      <text x="3180" y="1480" fill="#000000">YOT</text>
+    </g>
+    <g id="OUZ">
+      <circle cx="1580" cy="3380" r="30"/>
+      <text x="1580" y="3380" fill="#000000">OUZ</text>
+    </g>
+    <g id="MMF">
+      <circle cx="1980" cy="2380" r="30"/>
+      <text x="1980" y="2380" fill="#000000">MMF</text>
+    </g>
+    <g id="KSY">
+      <circle cx="2080" cy="2380" r="30"/>
+      <text x="2080" y="2380" fill="#000000">KSY</text>
+    </g>
+    <g id="DNA">
+      <circle cx="1380" cy="4080" r="30"/>
+      <text x="1380" y="4080" fill="#000000">DNA</text>
+    </g>
+    <g id="KBS">
+      <circle cx="280" cy="2280" r="30"/>
+      <text x="280" y="2280" fill="#000000">KBS</text>
+    </g>
+    <g id="HKM">
+      <circle cx="280" cy="2380" r="30"/>
+      <text x="280" y="2380" fill="#000000">HKM</text>
+    </g>
+    <g id="REO">
+      <circle cx="1980" cy="3580" r="30"/>
+      <text x="1980" y="3580" fill="#000000">REO</text>
+    </g>
+    <g id="LSH">
+      <circle cx="1880" cy="3480" r="30"/>
+      <text x="1880" y="3480" fill="#000000">LSH</text>
+    </g>
+    <g id="ZSC">
+      <circle cx="3480" cy="580" r="30"/>
+      <text x="3480" y="580" fill="#000000">ZSC</text>
+    </g>
+    <g id="EUP">
+      <circle cx="380" cy="2480" r="30"/>
+      <text x="380" y="2480" fill="#000000">EUP</text>
+    </g>
+    <g id="KVA">
+      <circle cx="2980" cy="1380" r="30"/>
+      <text x="2980" y="1380" fill="#000000">KVA</text>
+    </g>
+    <g id="GVO">
+      <circle cx="2980" cy="1280" r="30"/>
+      <text x="2980" y="1280" fill="#000000">GVO</text>
+    </g>
+    <g id="EOZ">
+      <circle cx="3280" cy="1080" r="30"/>
+      <text x="3280" y="1080" fill="#000000">EOZ</text>
+    </g>
+    <g id="QGC">
+      <circle cx="1480" cy="3880" r="30"/>
+      <text x="1480" y="3880" fill="#000000">QGC</text>
+    </g>
+    <g id="TGE">
+      <circle cx="180" cy="2280" r="30"/>
+      <text x="180" y="2280" fill="#000000">TGE</text>
+    </g>
+    <g id="DHS">
+      <circle cx="280" cy="2180" r="30"/>
+      <text x="280" y="2180" fill="#000000">DHS</text>
+    </g>
+    <g id="OHI">
+      <circle cx="1280" cy="2680" r="30"/>
+      <text x="1280" y="2680" fill="#000000">OHI</text>
+    </g>
+    <g id="YJF">
+      <circle cx="1280" cy="2580" r="30"/>
+      <text x="1280" y="2580" fill="#000000">YJF</text>
+    </g>
+    <g id="HVG">
+      <circle cx="2580" cy="2480" r="30"/>
+      <text x="2580" y="2480" fill="#000000">HVG</text>
+    </g>
+    <g id="ISA">
+      <circle cx="1080" cy="3980" r="30"/>
+      <text x="1080" y="3980" fill="#000000">ISA</text>
+    </g>
+    <g id="ZEG">
+      <circle cx="1980" cy="3680" r="30"/>
+      <text x="1980" y="3680" fill="#000000">ZEG</text>
+    </g>
+    <g id="ZAX">
+      <circle cx="2880" cy="1780" r="30"/>
+      <text x="2880" y="1780" fill="#000000">ZAX</text>
+    </g>
+    <g id="IIG">
+      <circle cx="3780" cy="580" r="30"/>
+      <text x="3780" y="580" fill="#000000">IIG</text>
+    </g>
+    <g id="ISO">
+      <circle cx="1480" cy="4280" r="30"/>
+      <text x="1480" y="4280" fill="#000000">ISO</text>
+    </g>
+    <g id="URB">
+      <circle cx="2580" cy="1980" r="30"/>
+      <text x="2580" y="1980" fill="#000000">URB</text>
+    </g>
+    <g id="FNT">
+      <circle cx="3580" cy="280" r="30"/>
+      <text x="3580" y="280" fill="#000000">FNT</text>
+    </g>
+    <g id="QVC">
+      <circle cx="3580" cy="180" r="30"/>
+      <text x="3580" y="180" fill="#000000">QVC</text>
+    </g>
+    <g id="KVQ">
+      <circle cx="3280" cy="680" r="30"/>
+      <text x="3280" y="680" fill="#000000">KVQ</text>
+    </g>
+    <g id="FRT">
+      <circle cx="3380" cy="580" r="30"/>
+      <text x="3380" y="580" fill="#000000">FRT</text>
+    </g>
+    <g id="YVW">
+      <circle cx="3580" cy="580" r="30"/>
+      <text x="3580" y="580" fill="#000000">YVW</text>
+    </g>
+    <g id="YUM">
+      <circle cx="1380" cy="3780" r="30"/>
+      <text x="1380" y="3780" fill="#000000">YUM</text>
+    </g>
+    <g id="PLR">
+      <circle cx="3480" cy="1880" r="30"/>
+      <text x="3480" y="1880" fill="#000000">PLR</text>
+    </g>
+    <g id="CLA">
+      <circle cx="3680" cy="180" r="30"/>
+      <text x="3680" y="180" fill="#000000">CLA</text>
+    </g>
+    <g id="SWY">
+      <circle cx="3680" cy="280" r="30"/>
+      <text x="3680" y="280" fill="#000000">SWY</text>
+    </g>
+    <g id="HCR">
+      <circle cx="3480" cy="180" r="30"/>
+      <text x="3480" y="180" fill="#000000">HCR</text>
+    </g>
+    <g id="GMC">
+      <circle cx="680" cy="2280" r="30"/>
+      <text x="680" y="2280" fill="#000000">GMC</text>
+    </g>
+    <g id="BYB">
+      <circle cx="1080" cy="2480" r="30"/>
+      <text x="1080" y="2480" fill="#000000">BYB</text>
+    </g>
+    <g id="PBL">
+      <circle cx="1180" cy="2480" r="30"/>
+      <text x="1180" y="2480" fill="#000000">PBL</text>
+    </g>
+    <g id="KFZ">
+      <circle cx="3080" cy="1280" r="30"/>
+      <text x="3080" y="1280" fill="#000000">KFZ</text>
+    </g>
+    <g id="MGB">
+      <circle cx="3180" cy="1280" r="30"/>
+      <text x="3180" y="1280" fill="#000000">MGB</text>
+    </g>
+    <g id="TPY">
+      <circle cx="1180" cy="3880" r="30"/>
+      <text x="1180" y="3880" fill="#000000">TPY</text>
+    </g>
+    <g id="ZJA">
+      <circle cx="1580" cy="3280" r="30"/>
+      <text x="1580" y="3280" fill="#000000">ZJA</text>
+    </g>
+    <g id="CMK">
+      <circle cx="1480" cy="3180" r="30"/>
+      <text x="1480" y="3180" fill="#000000">CMK</text>
+    </g>
+    <g id="LDY">
+      <circle cx="3080" cy="1580" r="30"/>
+      <text x="3080" y="1580" fill="#000000">LDY</text>
+    </g>
+    <g id="WZO">
+      <circle cx="180" cy="2380" r="30"/>
+      <text x="180" y="2380" fill="#000000">WZO</text>
+    </g>
+    <g id="AJJ">
+      <circle cx="3080" cy="1480" r="30"/>
+      <text x="3080" y="1480" fill="#000000">AJJ</text>
+    </g>
+    <g id="EBL">
+      <circle cx="1680" cy="3880" r="30"/>
+      <text x="1680" y="3880" fill="#000000">EBL</text>
+    </g>
+    <g id="BPE">
+      <circle cx="1580" cy="3780" r="30"/>
+      <text x="1580" y="3780" fill="#000000">BPE</text>
+    </g>
+    <g id="PYA">
+      <circle cx="3080" cy="1380" r="30"/>
+      <text x="3080" y="1380" fill="#000000">PYA</text>
+    </g>
+  </g>
+</svg>

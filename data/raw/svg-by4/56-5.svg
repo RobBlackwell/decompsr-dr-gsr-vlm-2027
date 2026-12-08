@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="2160" viewBox="0 0 1260 2160">
+  <rect width="1260" height="2160" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="1180" y1="180" x2="1080" y2="80"/>
+    <line x1="680" y1="1980" x2="780" y2="2080"/>
+    <line x1="180" y1="1280" x2="80" y2="1380"/>
+    <line x1="680" y1="580" x2="680" y2="680"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="TBK">
+      <circle cx="1080" cy="80" r="30"/>
+      <text x="1080" y="80" fill="#000000">TBK</text>
+    </g>
+    <g id="YDP">
+      <circle cx="1180" cy="180" r="30"/>
+      <text x="1180" y="180" fill="#000000">YDP</text>
+    </g>
+    <g id="NCM">
+      <circle cx="780" cy="2080" r="30"/>
+      <text x="780" y="2080" fill="#000000">NCM</text>
+    </g>
+    <g id="UBN">
+      <circle cx="680" cy="1980" r="30"/>
+      <text x="680" y="1980" fill="#000000">UBN</text>
+    </g>
+    <g id="NIA">
+      <circle cx="80" cy="1380" r="30"/>
+      <text x="80" y="1380" fill="#000000">NIA</text>
+    </g>
+    <g id="YQG">
+      <circle cx="180" cy="1280" r="30"/>
+      <text x="180" y="1280" fill="#000000">YQG</text>
+    </g>
+    <g id="ICQ">
+      <circle cx="680" cy="680" r="30"/>
+      <text x="680" y="680" fill="#000000">ICQ</text>
+    </g>
+    <g id="JTO">
+      <circle cx="680" cy="580" r="30"/>
+      <text x="680" y="580" fill="#000000">JTO</text>
+    </g>
+  </g>
+</svg>

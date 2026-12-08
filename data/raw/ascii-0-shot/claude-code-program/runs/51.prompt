@@ -1,0 +1,97 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+                  JHX
+                /   \
+              /       \
+            VSA         NNZ---GIG
+            |               /
+            |             /
+      PZR---SXD   CXW   YFS
+    /           / |       \
+  /           /   |         \
+MZS   LUJ---LXI   IMX   JFP---BIV
+|   /                 /
+| /                 /
+MPM               EKT
+                  |
+                  |
+                  UZC
+                    \
+                      \
+                        FSA
+                        |
+                        |
+                        NGV
+                        |
+                        |
+                        CBY---GGM               BSS
+                                \             /   \
+                                  \         /       \
+                                    ZLO---CYR         ASF
+                                                        \
+                                                          \
+                                                            OSJ---WLJ
+                                                                  |
+                                                                  |
+                                                            MII   DWF
+                                                          /   \   |
+                                                        /       \ |
+                                                      SKH         GHV
+                                                      |
+                                                      |
+                                                      CTZ---HAZ
+                                                          /
+                                                        /
+                                                      SUC---ATD---BMK---HJX
+                                                                      /
+                                                                    /
+                                                            JMW   HTT
+                                                          / |   /
+                                                        /   | /
+                                                      NXZ   TKA
+                                                      |
+                                                      |
+                                                      SOW   XHL         DVJ---CGG
+                                                        \   | \           \ /
+                                                          \ |   \         / \
+                                                            PMT   AGP---ATL   KJN---FJV
+                                                                                  /
+                                                                                /
+                                                                        QAB---YBN
+                                                                          \
+                                                                            \
+                                                                              MNA
+                                                                                \
+                                                                                  \
+                                                                                    VXH
+                                                                                      \
+                                                                                        \
+                                                                                    SXA---KHB
+                                                                                    |
+                                                                                    |
+                                                                                    WKZ
+                                                                                    |
+                                                                                    |
+                                                                              LLC---NTM
+                                                                              |
+                                                                              |
+                                                                        LHY   LGA   SIG
+                                                                        |       \ / |
+                                                                        |       / \ |
+                                                                        XZW---VUX   IEM
+```
+In which direction is the label IMX from the label LHY?

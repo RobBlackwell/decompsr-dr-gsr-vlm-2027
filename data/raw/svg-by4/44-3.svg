@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="1360" viewBox="0 0 1160 1360">
+  <rect width="1160" height="1360" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="1080" y1="180" x2="1080" y2="80"/>
+    <line x1="480" y1="580" x2="480" y2="480"/>
+    <line x1="80" y1="1280" x2="80" y2="1180"/>
+    <line x1="480" y1="480" x2="580" y2="480"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="PUE">
+      <circle cx="1080" cy="80" r="30"/>
+      <text x="1080" y="80" fill="#000000">PUE</text>
+    </g>
+    <g id="HZQ">
+      <circle cx="1080" cy="180" r="30"/>
+      <text x="1080" y="180" fill="#000000">HZQ</text>
+    </g>
+    <g id="ZKQ">
+      <circle cx="480" cy="480" r="30"/>
+      <text x="480" y="480" fill="#000000">ZKQ</text>
+    </g>
+    <g id="BZH">
+      <circle cx="480" cy="580" r="30"/>
+      <text x="480" y="580" fill="#000000">BZH</text>
+    </g>
+    <g id="IOE">
+      <circle cx="80" cy="1180" r="30"/>
+      <text x="80" y="1180" fill="#000000">IOE</text>
+    </g>
+    <g id="SHK">
+      <circle cx="80" cy="1280" r="30"/>
+      <text x="80" y="1280" fill="#000000">SHK</text>
+    </g>
+    <g id="EJY">
+      <circle cx="580" cy="480" r="30"/>
+      <text x="580" y="480" fill="#000000">EJY</text>
+    </g>
+  </g>
+</svg>

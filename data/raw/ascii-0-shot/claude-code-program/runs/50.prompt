@@ -1,0 +1,31 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+            OVA                                 EVZ---JBJ         KMY---BRT
+          /   \                                 |     |         /       |
+        /       \                               |     |       /         |
+      JZW         DHZ         LAW         PPA---XWN   CER   BDI         XZE   NIB   EQA---IJQ
+        \           \       /   \       /               \   |           |     | \     \ /
+          \           \   /       \   /                   \ |           |     |   \   / \
+TLB---LRC---FPZ         FEC         TGJ                     CRT         ZQD   QPP   FSU   KTW
+|                                                                       |   /               \
+|                                                                       | /                   \
+PAK         VJK         GSS                                             VLK                     TJT
+  \       /   \       /
+    \   /       \   /
+      RNC         GSB
+```
+In which direction is the label TJT from the label GSS?

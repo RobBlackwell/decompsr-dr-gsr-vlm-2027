@@ -1,0 +1,54 @@
+{#- A question per story: the prompt below, filled in with the story's
+    clauses and the labels of its end points, and paired with the answer
+    the story was told with, and the length the story was walked at. The
+    id is a sequential number, counting the questions from 1 in the order
+    the stories are read.
+
+    The clauses are told in a random order rather than the order they
+    were walked in, so that a story cannot be read off as a chain. The
+    seed below fixes that order: every rendering shuffles a story the
+    same way. -#}
+{% set seed = 20260907 -%}
+{% for story in jsonl("../cardinal-stories/stories.jsonl") -%}
+{% set question -%}
+
+Consider a 2D grid consisting of labelled squares. I will ask a question concerning the relative direction between two of the squares, x and y.
+
+There are eight directions - all are pairwise disjoint binary spatial relations:
+
+x is north of y means that x lies along the column that extends due north of y.
+
+x is south of y means that x lies along the column that extends due south of y.
+
+x is east of y means that x lies along the row that extends due east of y.
+
+x is west of y means that x lies along the row that extends due west of y.
+
+x is north-east of y means that x lies to the east of the column that extends due north of y, and to the north the row that extends due east of y.
+
+x is south-east of y means that x lies to the east of the column that extends due south of y, and to the south the row that extends due east of y.
+
+x is north-west of y means that x lies to the west of the column that extends due north of y, and to the north the row that extends due west of y.
+
+x is south-west of y means that x lies to the west of the column that extends due south of y, and to the south of the row that extends due west of y.
+
+Your answer should be one of "north", "north-east", "east", "south-east", "south", "south-west", "west" or "north-west".
+
+{{ story.story | shuffle(seed=seed) | join("\n") }}
+
+In which direction is the square labelled {{ story.end.label }} from the square labelled {{ story.start.label }}?
+
+First draw a diagram in SVG format illustrating the grid and labelled squares. Then use the diagram to answer the question. Your reply should be a JSON object with the following format:
+
+{
+"diagram" : "...",
+"answer" : "..."
+}
+{%- endset -%}
+{{ {
+     "id": loop.index,
+     "length": story.length,
+     "question": question | trim,
+     "answer": story.answer,
+   } | json }}
+{% endfor -%}

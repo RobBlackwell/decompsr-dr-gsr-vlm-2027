@@ -1,0 +1,29 @@
+{#- A question per story: the prompt below, filled in with the story's
+    clauses and the labels of its end points, and paired with the answer
+    the story was told with, and the length the story was walked at. The
+    id is a sequential number, counting the questions from 1 in the order
+    the stories are read.
+
+    The clauses are told in a random order rather than the order they
+    were walked in, so that a story cannot be read off as a chain. The
+    seed below fixes that order: every rendering shuffles a story the
+    same way. -#}
+{% set seed = 20260907 -%}
+{% for story in jsonl("../decompsr-stories/stories.jsonl") -%}
+{% set question -%}
+
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+{{ story.story | shuffle(seed=seed) | join("\n") }}
+
+In which direction is the label {{ story.end.label }} from the label {{ story.start.label }}?
+{%- endset -%}
+{{ {
+     "id": loop.index,
+     "length": story.length,
+     "question": question | trim,
+     "answer": story.answer,
+   } | json }}
+{% endfor -%}

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="460" viewBox="0 0 1760 460">
+  <rect width="1760" height="460" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="1580" y1="80" x2="1480" y2="180"/>
+    <line x1="1480" y1="180" x2="1380" y2="80"/>
+    <line x1="1680" y1="280" x2="1680" y2="180"/>
+    <line x1="180" y1="380" x2="80" y2="380"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="SNY">
+      <circle cx="1480" cy="180" r="30"/>
+      <text x="1480" y="180" fill="#000000">SNY</text>
+    </g>
+    <g id="SHV">
+      <circle cx="1580" cy="80" r="30"/>
+      <text x="1580" y="80" fill="#000000">SHV</text>
+    </g>
+    <g id="JWZ">
+      <circle cx="1380" cy="80" r="30"/>
+      <text x="1380" y="80" fill="#000000">JWZ</text>
+    </g>
+    <g id="FMN">
+      <circle cx="1680" cy="180" r="30"/>
+      <text x="1680" y="180" fill="#000000">FMN</text>
+    </g>
+    <g id="XWL">
+      <circle cx="1680" cy="280" r="30"/>
+      <text x="1680" y="280" fill="#000000">XWL</text>
+    </g>
+    <g id="JYD">
+      <circle cx="80" cy="380" r="30"/>
+      <text x="80" y="380" fill="#000000">JYD</text>
+    </g>
+    <g id="SPA">
+      <circle cx="180" cy="380" r="30"/>
+      <text x="180" y="380" fill="#000000">SPA</text>
+    </g>
+  </g>
+</svg>

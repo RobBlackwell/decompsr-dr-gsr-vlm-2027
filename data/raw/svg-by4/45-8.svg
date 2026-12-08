@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1060" viewBox="0 0 760 1060">
+  <rect width="760" height="1060" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="480" y1="580" x2="580" y2="680"/>
+    <line x1="180" y1="80" x2="80" y2="180"/>
+    <line x1="680" y1="880" x2="680" y2="980"/>
+    <line x1="580" y1="680" x2="480" y2="780"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="JSQ">
+      <circle cx="580" cy="680" r="30"/>
+      <text x="580" y="680" fill="#000000">JSQ</text>
+    </g>
+    <g id="HFB">
+      <circle cx="480" cy="580" r="30"/>
+      <text x="480" y="580" fill="#000000">HFB</text>
+    </g>
+    <g id="MAV">
+      <circle cx="80" cy="180" r="30"/>
+      <text x="80" y="180" fill="#000000">MAV</text>
+    </g>
+    <g id="NLY">
+      <circle cx="180" cy="80" r="30"/>
+      <text x="180" y="80" fill="#000000">NLY</text>
+    </g>
+    <g id="IDS">
+      <circle cx="680" cy="980" r="30"/>
+      <text x="680" y="980" fill="#000000">IDS</text>
+    </g>
+    <g id="VQP">
+      <circle cx="680" cy="880" r="30"/>
+      <text x="680" y="880" fill="#000000">VQP</text>
+    </g>
+    <g id="NGJ">
+      <circle cx="480" cy="780" r="30"/>
+      <text x="480" y="780" fill="#000000">NGJ</text>
+    </g>
+  </g>
+</svg>

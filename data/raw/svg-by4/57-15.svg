@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="1660" viewBox="0 0 460 1660">
+  <rect width="460" height="1660" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="380" y1="1080" x2="280" y2="980"/>
+    <line x1="80" y1="480" x2="180" y2="580"/>
+    <line x1="180" y1="80" x2="280" y2="180"/>
+    <line x1="280" y1="1580" x2="180" y2="1580"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="MYO">
+      <circle cx="380" cy="1080" r="30"/>
+      <text x="380" y="1080" fill="#000000">MYO</text>
+    </g>
+    <g id="XVF">
+      <circle cx="280" cy="980" r="30"/>
+      <text x="280" y="980" fill="#000000">XVF</text>
+    </g>
+    <g id="IIW">
+      <circle cx="180" cy="580" r="30"/>
+      <text x="180" y="580" fill="#000000">IIW</text>
+    </g>
+    <g id="CLB">
+      <circle cx="80" cy="480" r="30"/>
+      <text x="80" y="480" fill="#000000">CLB</text>
+    </g>
+    <g id="XYG">
+      <circle cx="280" cy="180" r="30"/>
+      <text x="280" y="180" fill="#000000">XYG</text>
+    </g>
+    <g id="PHL">
+      <circle cx="180" cy="80" r="30"/>
+      <text x="180" y="80" fill="#000000">PHL</text>
+    </g>
+    <g id="GTT">
+      <circle cx="180" cy="1580" r="30"/>
+      <text x="180" y="1580" fill="#000000">GTT</text>
+    </g>
+    <g id="QVJ">
+      <circle cx="280" cy="1580" r="30"/>
+      <text x="280" y="1580" fill="#000000">QVJ</text>
+    </g>
+  </g>
+</svg>

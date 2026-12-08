@@ -1,0 +1,40 @@
+{#- A question per walk: where its end lies from its start, asked of the
+    diagram the walk was drawn as, and paired with the answer, and the
+    length the walk was walked at. The id is a sequential number, counting
+    the walks from 1 in the order they are read, which is also how the
+    diagrams are numbered: the n-th walk's are n-<i>.png, one per run of
+    four steps. Walks of length 4 or less are skipped, as they would have
+    at most one diagram, of the whole walk, and those longer than 64 left
+    out, but both still counted, so the ids stay the walks' numbers.
+
+    The answer is read off the walk's end points, y growing upwards: the
+    vertical and horizontal parts of the direction, joined when there are
+    both, as in "upper-right", and named on their own when there is one,
+    as "above" or "right" are. -#}
+{% for walk in jsonl("../labelled-walks/walks.jsonl") -%}
+{% set dx = walk.end.x - walk.start.x -%}
+{% set dy = walk.end.y - walk.start.y -%}
+{% if dx and dy -%}
+{% set answer = ("upper" if dy > 0 else "lower") ~ "-"
+              ~ ("right" if dx > 0 else "left") -%}
+{% elif dy -%}
+{% set answer = "above" if dy > 0 else "below" -%}
+{% else -%}
+{% set answer = "right" if dx > 0 else "left" -%}
+{% endif -%}
+{% set n = loop.index -%}
+{% if 4 < walk.length <= 64 -%}
+{% set images = [] -%}
+{% for run in range(1, walk.length // 4 + 1) -%}
+{% set _ = images.append(n ~ "-" ~ run ~ ".png") -%}
+{% endfor -%}
+{{ {
+     "id": n,
+     "length": walk.length,
+     "images": images,
+     "question": "In which direction is the label " ~ walk.end.label
+                 ~ " from the label " ~ walk.start.label ~ "?",
+     "answer": answer,
+   } | json }}
+{% endif -%}
+{% endfor -%}

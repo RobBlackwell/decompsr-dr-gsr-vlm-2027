@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1860" height="660" viewBox="0 0 1860 660">
+  <rect width="1860" height="660" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="1680" y1="180" x2="1780" y2="180"/>
+    <line x1="80" y1="580" x2="180" y2="480"/>
+    <line x1="1380" y1="180" x2="1380" y2="280"/>
+    <line x1="1180" y1="80" x2="1280" y2="180"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="QHI">
+      <circle cx="1780" cy="180" r="30"/>
+      <text x="1780" y="180" fill="#000000">QHI</text>
+    </g>
+    <g id="VAJ">
+      <circle cx="1680" cy="180" r="30"/>
+      <text x="1680" y="180" fill="#000000">VAJ</text>
+    </g>
+    <g id="BTR">
+      <circle cx="180" cy="480" r="30"/>
+      <text x="180" y="480" fill="#000000">BTR</text>
+    </g>
+    <g id="UOP">
+      <circle cx="80" cy="580" r="30"/>
+      <text x="80" y="580" fill="#000000">UOP</text>
+    </g>
+    <g id="NXX">
+      <circle cx="1380" cy="280" r="30"/>
+      <text x="1380" y="280" fill="#000000">NXX</text>
+    </g>
+    <g id="GEF">
+      <circle cx="1380" cy="180" r="30"/>
+      <text x="1380" y="180" fill="#000000">GEF</text>
+    </g>
+    <g id="RVM">
+      <circle cx="1280" cy="180" r="30"/>
+      <text x="1280" y="180" fill="#000000">RVM</text>
+    </g>
+    <g id="MPZ">
+      <circle cx="1180" cy="80" r="30"/>
+      <text x="1180" y="80" fill="#000000">MPZ</text>
+    </g>
+  </g>
+</svg>

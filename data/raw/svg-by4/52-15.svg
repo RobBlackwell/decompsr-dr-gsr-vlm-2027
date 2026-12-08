@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1360" viewBox="0 0 760 1360">
+  <rect width="760" height="1360" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="180" y1="1080" x2="80" y2="980"/>
+    <line x1="580" y1="80" x2="480" y2="80"/>
+    <line x1="480" y1="1280" x2="580" y2="1280"/>
+    <line x1="680" y1="1180" x2="580" y2="1180"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="SYX">
+      <circle cx="80" cy="980" r="30"/>
+      <text x="80" y="980" fill="#000000">SYX</text>
+    </g>
+    <g id="YRX">
+      <circle cx="180" cy="1080" r="30"/>
+      <text x="180" y="1080" fill="#000000">YRX</text>
+    </g>
+    <g id="QYQ">
+      <circle cx="580" cy="80" r="30"/>
+      <text x="580" y="80" fill="#000000">QYQ</text>
+    </g>
+    <g id="UUA">
+      <circle cx="480" cy="80" r="30"/>
+      <text x="480" y="80" fill="#000000">UUA</text>
+    </g>
+    <g id="MQY">
+      <circle cx="480" cy="1280" r="30"/>
+      <text x="480" y="1280" fill="#000000">MQY</text>
+    </g>
+    <g id="PET">
+      <circle cx="580" cy="1280" r="30"/>
+      <text x="580" y="1280" fill="#000000">PET</text>
+    </g>
+    <g id="CVH">
+      <circle cx="580" cy="1180" r="30"/>
+      <text x="580" y="1180" fill="#000000">CVH</text>
+    </g>
+    <g id="SQG">
+      <circle cx="680" cy="1180" r="30"/>
+      <text x="680" y="1180" fill="#000000">SQG</text>
+    </g>
+  </g>
+</svg>

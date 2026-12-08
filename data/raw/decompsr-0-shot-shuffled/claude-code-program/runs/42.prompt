@@ -1,0 +1,38 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+Object LZR is below object CJF and to the left of it, too.
+OMT is there and UZG is at the 10 position of a clock face.
+UFD is to the bottom right of BET.
+GBS is upper left of GSH.
+DAO and AXV are next to each other with DAO on the top and AXV at the bottom.
+The object HQZ is upper and slightly to the right of the object UZG.
+IIZ is at TLM's 12 o'clock.
+EIM is on the lower right of IIZ.
+GSH is on the top and RFI is at the bottom.
+VHU and VZI are side by side with VZI at the bottom and VHU on the top.
+OMT is positioned above IQN.
+DDE and MGI are parallel, and DDE is to the left of MGI.
+QKV is south west of TES.
+The objects MDJ and UWD are over there. The object MDJ is above and slightly to the right of the object UWD.
+BET is sitting at the 12:00 position to XOG.
+NKZ is positioned left to MOO.
+MGI is lower left to LZR.
+XOG and MND are next to each other with XOG on the top and MND at the bottom.
+ANS is on the lower right of VZI.
+CJF is placed in the left direction of HQZ.
+THJ and NKZ are next to each other with THJ on the top and NKZ at the bottom.
+GSO and MOO are side by side with GSO to the right and MOO to the left.
+VQZ is below and to the left of DDE.
+TLM is on the top of THJ and is on the same vertical plane.
+If UFD is the center of a clock face, AXV is located between 1 and 2.
+TES is to the bottom right of ANS.
+VHU is directly north west of MDJ.
+The object IIE is positioned below and to the right of the object QKV.
+The objects GSO and GBS are over there. The object GSO is above and slightly to the right of the object GBS.
+UWD is to the left and above VQZ at an angle of about 45 degrees.
+MND is on the right and IIE is on the left.
+If DAO is the center of a clock face, RFI is located between 7 and 8.
+
+In which direction is the label EIM from the label IQN?

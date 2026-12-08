@@ -1,0 +1,38 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+PEL is to the upper left of LOL.
+KXQ is positioned above XFM and to the right.
+NIW is on the right side to QIR.
+FZI is placed in the left direction of EDC.
+The object labeled DME is positioned to the right of the object labeled CIT.
+IPU is sitting at the lower right position to AJL.
+CIT is positioned below KQP and to the right.
+XFM is north west of XZY.
+OMM is north east of PCZ.
+Object KYM is above object VGK and to the right of it, too.
+XZY and PEL are both there with the object XZY is to the left of object PEL.
+PCZ is on the right side and below JWX.
+ONO is below OMM and to the right of OMM.
+XON is placed at the upper left of LII.
+RWR is on the left and YUX is on the right.
+PJV is under ZQI.
+AJL is above XON with a small gap between them.
+EDC is on the lower right of WNT.
+VGK is on the upper right of YHH.
+IAE and SAJ are in a vertical line with IAE on top.
+TZO is on the right side to KXQ.
+YUX presents below DME.
+JWX is positioned in the lower right corner of YUV.
+LOL and KYM are side by side with LOL on the top and KYM at the bottom.
+SAJ is sitting at the lower left position to ONO.
+KQP and NIW are vertical and KQP is above NIW.
+HSZ is below RWR at 4 o'clock.
+YUV is on the same vertical plane directly below HSZ.
+The object WNT is lower and slightly to the left of the object IAE.
+ZQI is diagonally right and above IPU.
+QIR is upper left of TZO.
+YHH is upper left of PJV.
+
+In which direction is the label FZI from the label LII?

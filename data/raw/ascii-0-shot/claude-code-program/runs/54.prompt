@@ -1,0 +1,67 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+                                    OQM---GJA
+                                  /         \
+                                /             \
+                              VYI               YOD
+                              |
+                              |
+                              OXW
+                            /
+                          /
+                        TUP
+                          \
+                            \
+                              ZCR         ZML---NSB
+                                \       /       |
+                                  \   /         |
+                                    TYN         PHS---YVX
+                                                    /
+                                                  /
+                                                ORL
+                                                  \
+                                                    \
+                                                      FVH
+                                                    /
+                                                  /
+                                    MWX         AGY
+                                  / |         /
+                                /   |       /
+                              EVB   FEU   ONH
+                              |       \     \
+                              |         \     \
+      GMD---FMC---IYQ---TYD---CLD         JXN   JFE
+                                        /         \
+                                      /             \
+            KNZ---DNT   ZNK---DGE---MRV   RUT---VXX   AIB
+          /       |   /                     \ /         \
+        /         | /                       / \           \
+      IKM   BBN   DUY         XYC---LKL---UQE   JDZ         WFU   BYO
+    /     /   \               |               /               \ / |
+  /     /       \             |             /                 / \ |
+YUQ---UYO         RVY---XPJ   JSO---KRE   XJR               UQJ   RBK
+                          \       /       |               /
+                            \   /         |             /
+                              NTP   JTU   DNQ   TOV---YSV
+                                  /   \ /         \
+                                /     / \           \
+                              TTI---MLI   AKL   SLV   DSH
+                                          |   / |     |
+                                          | /   |     |
+                                          ZUM   YYE---XPW
+```
+In which direction is the label YOD from the label GMD?

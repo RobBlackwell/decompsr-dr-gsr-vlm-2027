@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrrrrrrrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{above} & \multicolumn{2}{c}{upper-right} & \multicolumn{2}{c}{right} & \multicolumn{2}{c}{lower-right} & \multicolumn{2}{c}{below} & \multicolumn{2}{c}{lower-left} & \multicolumn{2}{c}{left} & \multicolumn{2}{c}{upper-left} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9} \cmidrule(lr){10-11} \cmidrule(lr){12-13} \cmidrule(lr){14-15} \cmidrule(lr){16-17}
+model & C & I & C & I & C & I & C & I & C & I & C & I & C & I & C & I \\
+\midrule
+gemini-3.1-pro-preview-high & \textcolor{gray}{1.5k} & -- & 5.7k & \textcolor{gray}{63k} & \textcolor{gray}{2.6k} & -- & 8.4k & \textcolor{gray}{63k} & 1.5k & -- & 19k & \textcolor{gray}{63k} & \textcolor{gray}{482} & -- & 8.6k & \textcolor{gray}{63k} \\
+claude-opus-5.5-high & \textcolor{gray}{388} & -- & 1.4k & -- & \textcolor{gray}{553} & -- & 2.5k & -- & 361 & -- & 7.4k & \textcolor{gray}{31k} & \textcolor{gray}{149} & -- & 2.2k & \textcolor{gray}{2.1k} \\
+qwen3.7-plus & \textcolor{gray}{1.0k} & -- & 4.5k & -- & \textcolor{gray}{2.2k} & -- & 4.4k & \textcolor{gray}{34k} & \textcolor{gray}{890} & \textcolor{gray}{17k} & 7.6k & \textcolor{gray}{44k} & \textcolor{gray}{700} & -- & 5.5k & \textcolor{gray}{14k} \\
+grok-4.7-high & \textcolor{gray}{1.4k} & -- & 5.0k & -- & \textcolor{gray}{2.0k} & -- & 14k & \textcolor{gray}{69k} & 1.5k & -- & 13k & \textcolor{gray}{28k} & \textcolor{gray}{1.1k} & -- & 11k & \textcolor{gray}{42k} \\
+mistral-large-4-0-high & \textcolor{gray}{1.3k} & -- & 5.4k & \textcolor{gray}{49k} & \textcolor{gray}{3.5k} & -- & 8.1k & \textcolor{gray}{61k} & 2.1k & -- & 32k & \textcolor{gray}{69k} & \textcolor{gray}{2.0k} & -- & 13k & \textcolor{gray}{93k} \\
+gemini-3.8-flash-high & \textcolor{gray}{1.3k} & -- & 5.8k & \textcolor{gray}{66k} & \textcolor{gray}{3.5k} & -- & 7.9k & -- & 1.6k & -- & 11k & \textcolor{gray}{63k} & \textcolor{gray}{632} & -- & 7.0k & -- \\
+gpt-6-luna-high & \textcolor{gray}{133} & -- & 761 & \textcolor{gray}{28k} & \textcolor{gray}{64} & \textcolor{gray}{939} & 657 & 24k & \textcolor{gray}{146} & \textcolor{gray}{15k} & 2.2k & \textcolor{gray}{17k} & \textcolor{gray}{62} & -- & 872 & 20k \\
+deepseek-v4-pro-0813-high & \textcolor{gray}{987} & -- & 4.1k & -- & \textcolor{gray}{1.6k} & -- & 7.8k & \textcolor{gray}{70k} & 598 & -- & 27k & \textcolor{gray}{25k} & \textcolor{gray}{363} & -- & 8.9k & -- \\
+fm & \textcolor{gray}{17} & \textcolor{gray}{11} & \textcolor{gray}{11} & 11 & -- & \textcolor{gray}{11} & \textcolor{gray}{11} & 11 & -- & 11 & 11 & 17 & -- & \textcolor{gray}{11} & 11 & 11 \\
+\bottomrule
+\end{tabular}
+\caption{Median output tokens, reasoning included, of each model's correct (C) and incorrect (I) answers, by the direction of the correct answer, in the Cardinal Directions experiment. Medians of fewer than 5 answers are grey; -- marks none.}
+\label{tab:token-medians-cardinal}
+\end{table*}

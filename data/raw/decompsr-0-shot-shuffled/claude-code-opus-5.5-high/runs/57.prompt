@@ -1,0 +1,70 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+JRI is positioned in the top right corner of KZD.
+QKM is over there and IOA is directly above it.
+CVH is directly north west of HGI.
+SKA and BDD are parallel, and BDD is to the right of SKA.
+FQJ is on the right and IIW is on the left.
+FAB and ELS are parallel, and FAB is to the left of ELS.
+The objects ECP and KRP are over there. The object ECP is lower and slightly to the left of the object KRP.
+GYO is diagonally above MEC to the left at a 45 degree angle.
+Object LSO is above object WVA and to the left of it, too.
+JRI and YJY are parallel, and YJY is below JRI.
+QKM is above LSO at 10 o'clock.
+IUJ is on the right and IOA is on the left.
+Object NPC is below object KWY and to the right of it, too.
+BZS is on the left side to GYO.
+GFF and GUP are side by side with GUP at the bottom and GFF on the top.
+DTN is sitting at the upper right position to QVI.
+GOF and ZQB are both there with the object GOF above the object ZQB.
+PWY is to the bottom-left of UME.
+KWY is placed at the bottom of ECP.
+SKA is positioned below and to the right of ZDJ.
+FQJ is over there and KZD is at the bottom of it.
+MEC is on the left side and above FMX.
+QNW presents lower left to NPC.
+PUW is to the bottom right of YLD.
+PZS is on the same horizontal plane directly left to FXI.
+Object KKF is above object XVF and to the right of it, too.
+PZY is on the left side of and below XHL.
+NBD presents lower right to QNW.
+QVJ is positioned below PZS and to the right.
+AZH is on the left side of and below AFI.
+The object ZQB is upper and slightly to the right of the object PUW.
+QVI is placed at the lower right of BZS.
+KIR is below GOF at 4 o'clock.
+KRP and OUU are in a vertical line with KRP on top.
+PZY is over there and FTF is at the bottom of it.
+MYO is above and to the right of OVK.
+BDD is over there and FXI is directly below it.
+FMX is positioned in the top left corner of GTT.
+CLB presents over EGY.
+YLD is directly above CVH.
+The object DTN and ELS are there. The object ELS is above and slightly to the left of the object DTN.
+KXP is positioned left to MLF.
+ZDJ is placed in the left direction of NBD.
+HGI is to the top-right of ZXZ.
+VWO and ZXZ are both there with the object ZXZ is to the right of object VWO.
+KXP is there and EGY is at the 8 position of a clock face.
+OOB and FAB are parallel, and OOB on the left of FAB.
+OVK is placed on the top of XHD.
+AFI is above and to the left of PWY.
+WVA is on the left side to RVK.
+VWO is above IUJ and to the left of IUJ.
+GFF is above FTF at 2 o'clock.
+YEP is placed at the upper left of KKF.
+YJY is over there and OYA is at the bottom of it.
+YEP is there and RVK is at the 10 position of a clock face.
+UME is positioned below OYA and to the right.
+The object MYO and XVF are there. The object XVF is above and slightly to the left of the object MYO.
+IIW is positioned below and to the right of CLB.
+XYG is below and to the right of PHL.
+GTT and QVJ are parallel, and GTT on the left of QVJ.
+OUU is on the top and AZH is at the bottom.
+XHL is sitting at the 9:00 position of XYG.
+The object PHL is positioned below and to the left of the object KIR.
+MLF is positioned in the lower right corner of GUP.
+
+In which direction is the label OOB from the label XHD?

@@ -1,0 +1,23 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrrrrrrrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{above} & \multicolumn{2}{c}{upper-right} & \multicolumn{2}{c}{right} & \multicolumn{2}{c}{lower-right} & \multicolumn{2}{c}{below} & \multicolumn{2}{c}{lower-left} & \multicolumn{2}{c}{left} & \multicolumn{2}{c}{upper-left} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9} \cmidrule(lr){10-11} \cmidrule(lr){12-13} \cmidrule(lr){14-15} \cmidrule(lr){16-17}
+model & C & I & C & I & C & I & C & I & C & I & C & I & C & I & C & I \\
+\midrule
+gemini-3.1-pro-preview-high & \textcolor{gray}{819} & -- & 591 & \textcolor{gray}{7.0k} & \textcolor{gray}{397} & \textcolor{gray}{4.0k} & 481 & \textcolor{gray}{3.2k} & \textcolor{gray}{1.2k} & \textcolor{gray}{2.1k} & 595 & -- & \textcolor{gray}{412} & -- & 654 & \textcolor{gray}{5.5k} \\
+claude-opus-5.5-high & \textcolor{gray}{104} & -- & 187 & \textcolor{gray}{371} & \textcolor{gray}{110} & -- & 176 & 232 & 140 & -- & 181 & 394 & \textcolor{gray}{112} & -- & 207 & \textcolor{gray}{212} \\
+qwen3.7-plus & \textcolor{gray}{2.2k} & -- & 878 & -- & \textcolor{gray}{2.6k} & -- & 804 & \textcolor{gray}{3.9k} & 3.5k & -- & 926 & \textcolor{gray}{6.2k} & \textcolor{gray}{1.3k} & -- & 847 & \textcolor{gray}{3.9k} \\
+grok-4.7-high & \textcolor{gray}{510} & \textcolor{gray}{6.6k} & 448 & \textcolor{gray}{20k} & \textcolor{gray}{1.9k} & \textcolor{gray}{423} & 424 & 7.5k & \textcolor{gray}{4.4k} & \textcolor{gray}{5.5k} & 546 & \textcolor{gray}{8.1k} & -- & \textcolor{gray}{1.4k} & 426 & 9.5k \\
+mistral-large-4-0-high & \textcolor{gray}{863} & \textcolor{gray}{4.3k} & 360 & \textcolor{gray}{10k} & \textcolor{gray}{3.4k} & \textcolor{gray}{863} & 334 & 9.3k & 5.2k & -- & 339 & 5.7k & \textcolor{gray}{236} & -- & 300 & 6.6k \\
+gemini-3.8-flash-high & \textcolor{gray}{2.1k} & -- & 969 & 37k & \textcolor{gray}{2.9k} & -- & 1.0k & 42k & 1.0k & -- & 1.4k & \textcolor{gray}{34k} & \textcolor{gray}{608} & -- & 1.8k & \textcolor{gray}{30k} \\
+gpt-6-luna-high & \textcolor{gray}{47} & -- & 58 & \textcolor{gray}{421} & \textcolor{gray}{49} & -- & 54 & -- & 47 & -- & 62 & \textcolor{gray}{758} & \textcolor{gray}{40} & -- & 58 & \textcolor{gray}{3.5k} \\
+fm & -- & \textcolor{gray}{23} & 23 & 19 & -- & \textcolor{gray}{21} & \textcolor{gray}{23} & 19 & \textcolor{gray}{19} & \textcolor{gray}{21} & 23 & 19 & \textcolor{gray}{19} & -- & 23 & 19 \\
+\bottomrule
+\end{tabular}
+\caption{Median output tokens, reasoning included, of each model's correct (C) and incorrect (I) answers, by the direction of the correct answer, in the PNG experiment. Medians of fewer than 5 answers are grey; -- marks none.}
+\label{tab:token-medians-png}
+\end{table*}

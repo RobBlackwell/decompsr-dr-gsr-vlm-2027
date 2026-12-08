@@ -1,0 +1,22 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+BZT is slightly off center to the top left and OWQ is slightly off center to the bottom right.
+EMA is placed at the lower left of EXF.
+PWL and BZT are parallel, and PWL is under BZT.
+OWQ is to the top of SYD vertically.
+The object QFJ is positioned above and to the right of the object LXV.
+AZR is to the left of KRM and is on the same horizontal plane.
+LAQ is to the upper left of QLC.
+EXF is above QFJ with a small gap between them.
+QLC is diagonally to the bottom left of EKB.
+LWX and KRM are side by side with LWX to the right and KRM to the left.
+PJE is to the right and below JBL at an angle of about 45 degrees.
+LXV is directly south east of ORQ.
+The object EMA and LWX are there. The object LWX is above and slightly to the left of the object EMA.
+ORQ is placed at the upper right of PJE.
+SYD is to the right of LAQ with a small gap between them.
+JBL presents upper right to PWL.
+
+In which direction is the label AZR from the label EKB?

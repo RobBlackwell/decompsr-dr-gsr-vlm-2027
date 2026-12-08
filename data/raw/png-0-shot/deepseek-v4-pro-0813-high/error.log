@@ -1,0 +1,1 @@
+2026-11-05T16:41:25.597496+00:00 FATAL: 404:{"error":{"message":"No endpoints found that support image input","code":404,"metadata":{"routing_funnel":[{"step":"Initial Endpoints","endpoint_count":26}],"failed_routing_step":"Filter by Image Support"}}}

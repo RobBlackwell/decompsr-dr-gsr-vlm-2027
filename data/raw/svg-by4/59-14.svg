@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1960" height="760" viewBox="0 0 1960 760">
+  <rect width="1960" height="760" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="180" y1="180" x2="80" y2="180"/>
+    <line x1="1880" y1="280" x2="1780" y2="380"/>
+    <line x1="1780" y1="80" x2="1880" y2="80"/>
+    <line x1="780" y1="680" x2="680" y2="680"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="VJV">
+      <circle cx="180" cy="180" r="30"/>
+      <text x="180" y="180" fill="#000000">VJV</text>
+    </g>
+    <g id="LOA">
+      <circle cx="80" cy="180" r="30"/>
+      <text x="80" y="180" fill="#000000">LOA</text>
+    </g>
+    <g id="GLC">
+      <circle cx="1780" cy="380" r="30"/>
+      <text x="1780" y="380" fill="#000000">GLC</text>
+    </g>
+    <g id="AMF">
+      <circle cx="1880" cy="280" r="30"/>
+      <text x="1880" y="280" fill="#000000">AMF</text>
+    </g>
+    <g id="HAY">
+      <circle cx="1780" cy="80" r="30"/>
+      <text x="1780" y="80" fill="#000000">HAY</text>
+    </g>
+    <g id="NBZ">
+      <circle cx="1880" cy="80" r="30"/>
+      <text x="1880" y="80" fill="#000000">NBZ</text>
+    </g>
+    <g id="GTX">
+      <circle cx="780" cy="680" r="30"/>
+      <text x="780" y="680" fill="#000000">GTX</text>
+    </g>
+    <g id="ZSN">
+      <circle cx="680" cy="680" r="30"/>
+      <text x="680" y="680" fill="#000000">ZSN</text>
+    </g>
+  </g>
+</svg>

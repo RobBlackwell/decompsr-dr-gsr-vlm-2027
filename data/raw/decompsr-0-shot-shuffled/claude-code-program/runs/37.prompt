@@ -1,0 +1,22 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+FPQ is to the left and above HWF at an angle of about 45 degrees.
+OGO is to the bottom left of SIT.
+Object HSI is above object LSG and to the right of it, too.
+If VWH is the center of a clock face, FPQ is located between 4 and 5.
+LQA is placed in the right direction of JCV.
+FPB and UBE are next to each other with UBE on the right and FPB on the left.
+UKP is placed at the upper right of LQA.
+HWF presents left to UKP.
+HSI and EZP are both there with the object EZP is to the right of object HSI.
+The object labeled JCV is positioned to the right of the object labeled BYL.
+VCJ is upper left of EZP.
+ICY is on the same horizontal plane directly left to VWH.
+BYL is placed at the lower right of FPB.
+MHJ presents lower right to OGO.
+LSG is to the left of ICY horizontally.
+SIT is diagonally to the upper left of VCJ.
+
+In which direction is the label MHJ from the label UBE?

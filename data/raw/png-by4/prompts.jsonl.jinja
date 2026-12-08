@@ -1,0 +1,39 @@
+{#- A prompt per question: the instructions, then the diagrams the
+    question's walk was drawn across, one per run of four steps, then the question
+    itself, as the parts of the one user message of a chat. The id is kept
+    so an answer can be matched back to the question it was asked from.
+
+    The diagrams are read in from the PNGs the question names, in this
+    directory, base64-encoded, which is what a data URL wants, and go in
+    the message as images between the instructions and the question, in
+    the order the walk was walked. -#}
+{% set instructions -%}
+Given one or more diagrams showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+{% endset -%}
+{% for question in jsonl("questions.jsonl") -%}
+{% set content = [{"type": "text", "text": instructions}] -%}
+{% for image in question.images -%}
+{% set _ = content.append({
+     "type": "image_url",
+     "image_url": {"url": "data:image/png;base64," ~ base64(image)},
+   }) -%}
+{% endfor -%}
+{% set _ = content.append({"type": "text", "text": question.question}) -%}
+{{ {
+     "id": question.id,
+     "messages": [{"role": "user", "content": content}],
+   } | json }}
+{% endfor -%}

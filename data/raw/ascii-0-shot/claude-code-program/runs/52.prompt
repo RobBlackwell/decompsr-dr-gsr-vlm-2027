@@ -1,0 +1,64 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+                        UUA---QYQ
+                        |
+                        |
+                        ZIC
+                      /
+                    /
+                  CYQ
+                    \
+                      \
+                  UAB---RDE
+                  |
+                  |
+                  JRG---UON
+                          \
+                            \
+                              DKI
+                            /
+                          /
+      GHM               MYQ   MFB   ERS
+      |                 |   / |   /   \
+      |                 | /   | /       \
+      FBY               DNC   IPU         HII
+      |                                 /
+      |                               /
+      XIK         EKZ---COO   JWH---CVZ
+    /             |     |     |
+  /               |     |     |
+SYX               YWI   CEP---UTO
+  \               |
+    \             |
+      YRX         WTH---YHO   BYO---GDP         BPV   GFO
+      |               /     /         \       /   \ / |
+      |             /     /             \   /     / \ |
+      QKV         RYQ   PEC   CVH---SQG   ZTV   TEB   VMT
+        \         |   /     /       |         /
+          \       | /     /         |       /
+            QAA   EVD   MQY---PET   BRC   VQF---BFA---ZLB
+            |                 |       \                 \
+            |                 |         \                 \
+            JYW---YJP         GHW         OQK               NCH
+                /               \           \                 \
+              /                   \           \                 \
+            LXG   EOO---OSV---FRQ   MQB         EED         MDC---EJX
+              \   |           |   /               \       /
+                \ |           | /                   \   /
+                  UPK         SLD                     PUD
+```
+In which direction is the label GHM from the label QYQ?

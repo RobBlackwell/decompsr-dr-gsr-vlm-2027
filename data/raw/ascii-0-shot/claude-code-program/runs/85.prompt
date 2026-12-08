@@ -1,0 +1,160 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+                                                                                          IMQ---PXA
+                                                                                            \     \
+                                                                                              \     \
+                                                                                    ZNS         KLX   GUO                                                         DPJ
+                                                                                    | \         |       \                                                       /   \
+                                                                                    |   \       |         \                                                   /       \
+                                                                              JGQ---TTZ   DDV   CWM         IJH                                 DWN---XJN---WMT         IHG
+                                                                                \         |     |           |                                 /                         |
+                                                                                  \       |     |           |                               /                           |
+                                                                                    JZW   ISJ   ARJ         TPF         ADN---QDT         KLG                           ZEC
+                                                                                    |       \ /               \       /         \         |                             |
+                                                                                    |       / \                 \   /             \       |                             |
+                                                                              YMY---MKD   HBG   MKG               ABM               YNR---BHQ   NPL---APN   JSL---ODD   AXE
+                                                                            /             |   /                                               /         \     \     \   |
+                                                                          /               | /                                               /             \     \     \ |
+                                                                        CBX               CEV                                             KBO   LKP   ZDU---FKK   IUK   UBU
+                                                                          \                                                               |   / |     |             \
+                                                                            \                                                             | /   |     |               \
+                                                                        IRC---PHX                                                         KMV   JQH   JSP         ETV---PMX
+                                                                        |                                                                         \     \         |
+                                                                        |                                                                           \     \       |
+                                                                        CQM                                                                           YED   OSH---OCX
+                                                                      /                                                                               |
+                                                                    /                                                                                 |
+                                                                  JGS                                                                                 PKG---TIX   FBW
+                                                                    \                                                                                       |   / |
+                                                                      \                                                                                     | /   |
+                                                                        WWQ---BVL                                                                           XJL   SAH         XBL
+                                                                              |                                                                                     \         | \
+                                                                              |                                                                                       \       |   \
+                                                                              FDB                                                                                       WOW---MFX   CXG
+                                                                                \                                                                                                   |
+                                                                                  \                                                                                                 |
+                                                                                    JOK                                                                                             AZK
+                                                                                      \                                                                                           /
+                                                                                        \                                                                                       /
+                                                                                          RBS                                                         ERE---TDI               QDB
+                                                                                        /                                                           /       |                 |
+                                                                                      /                                                           /         |                 |
+                                                                                    JFI   CTA                                                   LFT         CKD               XFB
+                                                                                      \ / |                                                     |           |               /
+                                                                                      / \ |                                                     |           |             /
+                                                                  KYJ---LKR---TSK   SUA   ABT                                             XGZ   COO         GCG---LYR---ANI
+                                                                  |             \     \                                                 /   \     \
+                                                                  |               \     \                                             /       \     \
+                                                                  YFX               VRH---DQO                                 OFE---ARG   TAI   JDG   ONW---RYG
+                                                                /                                                             |         /   \   |             \
+                                                              /                                                               |       /       \ |               \
+                                                            TPI   MKW                                                   MPF---MWP   ORN         AIO   CSI---XDU   EZJ---ERN
+                                                          /     /   \                                                 /           /                 /     /           /
+                                                        /     /       \                                             /           /                 /     /           /
+                              SXA                     TFH   MUG         YVG                                       DTE---SXZ   HXC               TZB   HOQ   HLF   NJK
+                              | \                       \   |             \                                           /         \               |       \   | \   |
+                              |   \                       \ |               \                                       /             \             |         \ |   \ |
+                  EVQ         JDY   LMG---GTI---RQN         HUS               XPT   PRV---TDK---KMO---WYG         CGS               MYZ         VIS---BLZ   LKQ   NPV
+                  | \         |               /                                 \   |                   \         |                   \             /
+                  |   \       |             /                                     \ |                     \       |                     \         /
+                  OYZ   ZWH---ZSV         GZI                                       OMU   UEM   GVO---XRA   JNI---BWJ                     KGA   APK   YJS   NYM---XRB   CQZ
+                    \                     |                                             /   \   |     |                                   |     |     | \   |       \ /   \
+                      \                   |                                           /       \ |     |                                   |     |     |   \ |       / \     \
+                        VIY---KAN         TOV---RRW                                 KLE   IIL   KEB   RUO---PQJ---ZSU                     VWJ   QBG   WLB   CXS   VLZ   XBO   QJC
+                            /                     \                                   \ /   \                     |                       |     |     |           |   /     /
+                          /                         \                                 / \     \                   |                       |     |     |           | /     /
+                        WAA         JOP---CBO         XJC---ADJ               BAX---ASN   FAP---DYF   EUN---OIF   PAD                     HXN   VBO   LGG         TAT   XIP   WPJ
+                          \           \     \                 \               |                     /         \     \                     |       \ /                   |   /   \
+                            \           \     \                 \             |                   /             \     \                   |       / \                   | /       \
+                              HJN   JNN---XUV   TJK---QSL         FGW         EAK---WAK   KSF---MHX   LUM   DTF---FWT   TEC   DHM         ORH---ENW   OLW               RBI         AFM
+                              |     |               /               \                 \ /             | \     \           \ /   \                   /                             /
+                              |     |             /                   \               / \             |   \     \         / \     \               /                             /
+                              CPN---HYD         XED                     WKK   RNO---IKR   ZPQ---DOO   IOG   FBY---SWI   HAP---PMO   LRF   VKC---CND                           TIT
+                                                  \                     |       \                 \ /                             /     /                                   /
+                                                    \                   |         \               / \                           /     /                                   /
+                                                      YOW               DRM---UFC   FEX         BKR   IZZ   YPH   BXZ         RPD   PLE                                 WQJ
+                                                    /                           \ /                 /     /   \   | \         |       \                                   \
+                                                  /                             / \               /     /       \ |   \       |         \                                   \
+                                                UDN                           VUT   IXD---IKK   RKO   SVJ   BLO   QAD   BHW   NPZ   BGD---UPR                                 YAX
+                                                  \                             \         |   /         \ / |             \     \   |                                           \
+                                                    \                             \       | /           / \ |               \     \ |                                             \
+                                                      KSY                           EVN   ZOP         UWR   EDT               YLF   IEL                                             LOA
+                                                        \                         /                   |                     /                                                     /
+                                                          \                     /                     |                   /                                                     /
+                                                            JLC               PQZ   ESU---SFY   SJO   XWO---IKY         ABC   TAD---PKH   WBS---JSC   WJG               KBM   QLO
+                                                              \             /         \     \ /   \         |           |       \     \   |     |   / |               / |   /
+                                                                \         /             \   / \     \       |           |         \     \ |     | /   |             /   | /
+                        KIE               SHG                     DXG   ZFN---DFN   MLC   SPN   QEQ   WYA   DJC   ZRX---VWN         QVR   CJP   FIH   HNX---SXC---SHE   PFN
+                        | \               | \                     |         /       | \           \ /     /       |                 |
+                        |   \             |   \                   |       /         |   \         / \   /         |                 |
+                  QEZ---CPO   RJK         TUA   LXE               ATR   VQT   WRO---WXM   SMP---WOF   ANF   ORL   IMU         LCX---MSL
+                /             |         /       |                 |     |       \                         /   \   |           |
+              /               |       /         |                 |     |         \                     /       \ |           |
+            FZT   YEY---NXF---IRH   BYI---JIN   ZEX---MMX         HOE   VBL---EFX   FLE         HNF   TSG---DTN   VYG   JXS   PJE
+              \ /                       /             |           |           |   /           /   \           \       / |     |
+              / \                     /               |           |           | /           /       \           \   /   |     |
+      RWN   ILE   RVS---BRJ---VCA   SBC               TVY   KLU---XZV         ZMP   XZL   MIZ   EYS   TQR         YOP   USF   JWW
+    /   \   |               /         \             /       |                     /   \   |     | \ /                   |       \
+  /       \ |             /             \         /         |                   /       \ |     | / \                   |         \
+RZZ---BMI   UNE         YGO         PPR---TRE   PAK         YCF---NAZ         GRM         KLC   IHO   ZQU---BMX         PKZ---XWG   PEQ
+                      /             |           |                 |           |                               \             /     /
+                    /               |           |                 |           |                                 \         /     /
+                  SCK---RTF         TWM         USU   YNM---FZS---TCB         QQZ---EZZ   UYK---PAF   SFL---ZNB   SZL---UVK   HTJ
+                      /           /           /     /                             /     /       |     |       \             /
+                    /           /           /     /                             /     /         |     |         \         /
+                  QYD   VXT---NKI   IEP---JQQ   DKC   FWP   PCE---BVO   XXD---HRJ   JXM---MAI   IZJ---FEN         ZLE   KPI---DGF
+                  |       \           \         |     | \     \     \ /                     \                     |         /
+                  |         \           \       |     |   \     \   / \                       \                   |       /
+                  UWH   INI---SZS         QVF---ETN   MFV   JVB   AYJ   ETA---NBF               BHG               ALG---JOJ
+                    \   |                               \ /                     \               |
+                      \ |                               / \                       \             |
+                        GGF                           CDU   HOZ---FGZ   ZKK         XXF         AZL
+                                                    /             |   / |             \           \
+                                                  /               | /   |               \           \
+                                                GQY   WBF---GSW   KJO   IZY   OHJ   MEW   HPZ   EEN   IAO
+                                                |     |     |         /     / |   / |   /       | \ /
+                                                |     |     |       /     /   | /   | /         | / \
+                                                ZGK   MCJ   SFZ   MHD---PSB   RBK   TYA         GGK   YTC   QCL
+                                              /       |       \                                     /       | \
+                                            /         |         \                                 /         |   \
+                                          VZO         DEX         IDW---AZX   CTW---BRB         AYC         OET   WRN
+                                        /           /                     \   |       \         |         /         \
+                                      /           /                         \ |         \       |       /             \
+                                    FPF         HWE         SHK   FUC---EGQ   EON   BEM   CRM   ZHU---QCV   KIZ---RSA   WGM
+                                  /               \         | \     \ /           /   \ /                   |     |   /
+                                /                   \       |   \   / \         /     / \                   |     | /
+                        LVB   LZL               XJV---KWB   VCQ   PBO   XFJ   MSS   YDT---WND         BZZ   SHP   DSR
+                      /   \ /                 /             |         /       |                       | \   |
+                    /     / \               /               |       /         |                       |   \ |
+                  KKA   IPX   XIJ---NQZ   YHY---YMV   ZOK   JOC   SML---NJQ---NTC               LKT---DEP   QCX
+                    \ /             |         /       | \ /                                     |
+                    / \             |       /         | / \                                     |
+                  UGI   PVK---UHT   NCA---ZDP         LKK   HLR                                 OSM---JNX
+                /             |                               \                                         \
+              /               |                                 \                                         \
+            ULO   PXQ---APT   CAY---LZF                           DIZ---OAM                                 FCA
+              \ /       |           |                                 /                                   /
+              / \       |           |                               /                                   /
+            BYK---IBA   POH---IGQ   RWI                           KAB   QYS               RBB         FAT
+                              |   /                               |   /   \               | \       /
+                              | /                                 | /       \             |   \   /
+                              HED                                 EXQ         NBI   KSS---RJD   HSV
+                                                                                \   |
+                                                                                  \ |
+                                                                                    GQL
+```
+In which direction is the label BMI from the label BKR?

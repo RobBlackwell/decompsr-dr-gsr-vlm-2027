@@ -1,0 +1,70 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+DNC is at the bottom of MYQ and is on the same vertical plane.
+CEP and UTO are horizontal and CEP is to the left of UTO.
+JRG and UON are parallel, and UON on the right of JRG.
+QKV is directly north west of QAA.
+MQY is on the left side of and below CVH.
+EED is directly north west of PUD.
+RDE is to the bottom right of CYQ.
+EKZ is to the left of COO and is on the same horizontal plane.
+MDC is to the left of EJX.
+YJP is positioned above LXG and to the right.
+EOO and OSV are horizontal and EOO is to the left of OSV.
+BFA is on the right side to VQF.
+UUA and ZIC are both there with the object ZIC below the object UUA.
+GHW is at the 6 o'clock position relative to PET.
+QAA is sitting at the 12:00 position to JYW.
+WTH and YHO are both there with the object YHO is to the right of object WTH.
+TEB is to the left of GFO and below GFO at approximately a 45 degree angle.
+Object RYQ is below object YHO and to the left of it, too.
+BPV is positioned above ZTV and to the right.
+BRC is slightly off center to the top left and OQK is slightly off center to the bottom right.
+BPV is there and VMT is at the 5 position of a clock face.
+GFO is placed on the top of VMT.
+LXG is to the upper left of UPK.
+EVD is at RYQ's 6 o'clock.
+GDP is at the 3 o'clock position relative to BYO.
+JWH is at the 9 o'clock position relative to CVZ.
+MQB is positioned below GHW and to the right.
+ERS is to the top right of IPU.
+MFB is above DNC and to the right of DNC.
+DKI is to the bottom-right of UON.
+FBY is on top of XIK.
+HII is to the bottom right of ERS.
+UPK is at the bottom of EOO.
+WTH is directly below YWI.
+VQF is to the bottom left of TEB.
+FRQ is on the top side to SLD.
+BYO is placed at the upper right of PEC.
+PUD is to the bottom left of MDC.
+NCH is slightly off center to the top left and EJX is slightly off center to the bottom right.
+CVZ is south west of HII.
+JYW and YJP are next to each other with YJP on the right and JYW on the left.
+CYQ is sitting at the lower left position to ZIC.
+If EVD is the center of a clock face, PEC is located between 1 and 2.
+XIK is at a 45 degree angle to SYX, in the upper righthand corner.
+NCH is diagonally to the bottom right of ZLB.
+SQG and BRC are in a vertical line with SQG on top.
+GHM is above FBY with a small gap between them.
+ZTV is to the bottom right of GDP.
+COO presents over CEP.
+SLD is placed at the lower left of MQB.
+FRQ is over there and OSV is on the left of it.
+BFA and ZLB are horizontal and ZLB is to the right of BFA.
+YRX and QKV are in a vertical line with YRX on top.
+OQK is directly north west of EED.
+YWI is on the same vertical plane directly below EKZ.
+UAB is to the left of RDE horizontally.
+The object SYX is positioned above and to the left of object YRX.
+QYQ is over there and UUA is on the left of it.
+MQY and PET are next to each other with MQY on the left and PET on the right.
+CVH is sitting at the 9:00 position of SQG.
+UTO is at JWH's 6 o'clock.
+The object IPU is positioned directly below the object MFB.
+The object MYQ is positioned below and to the left of the object DKI.
+UAB and JRG are in a vertical line with JRG below UAB.
+
+In which direction is the label GHM from the label QYQ?

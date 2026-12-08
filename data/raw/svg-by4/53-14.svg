@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1760" viewBox="0 0 760 1760">
+  <rect width="760" height="1760" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="80" y1="880" x2="180" y2="980"/>
+    <line x1="580" y1="80" x2="680" y2="180"/>
+    <line x1="580" y1="1580" x2="480" y2="1680"/>
+    <line x1="380" y1="480" x2="480" y2="380"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="ZKA">
+      <circle cx="180" cy="980" r="30"/>
+      <text x="180" y="980" fill="#000000">ZKA</text>
+    </g>
+    <g id="CJK">
+      <circle cx="80" cy="880" r="30"/>
+      <text x="80" y="880" fill="#000000">CJK</text>
+    </g>
+    <g id="MDG">
+      <circle cx="680" cy="180" r="30"/>
+      <text x="680" y="180" fill="#000000">MDG</text>
+    </g>
+    <g id="HEZ">
+      <circle cx="580" cy="80" r="30"/>
+      <text x="580" y="80" fill="#000000">HEZ</text>
+    </g>
+    <g id="ZZB">
+      <circle cx="580" cy="1580" r="30"/>
+      <text x="580" y="1580" fill="#000000">ZZB</text>
+    </g>
+    <g id="BMD">
+      <circle cx="480" cy="1680" r="30"/>
+      <text x="480" y="1680" fill="#000000">BMD</text>
+    </g>
+    <g id="WNN">
+      <circle cx="380" cy="480" r="30"/>
+      <text x="380" y="480" fill="#000000">WNN</text>
+    </g>
+    <g id="QNB">
+      <circle cx="480" cy="380" r="30"/>
+      <text x="480" y="380" fill="#000000">QNB</text>
+    </g>
+  </g>
+</svg>

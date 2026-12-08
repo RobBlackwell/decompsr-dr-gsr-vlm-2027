@@ -1,0 +1,109 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+      HYE---XOD---RPI         CKD
+    /               \       /   \
+  /                   \   /       \
+BAS---KCL---GMJ         IXV         RMD
+              \
+                \
+            JYQ   GXI
+          /   \   |
+        /       \ |
+      DPM---UZV   LCN
+            |
+            |
+            JMJ
+              \
+                \
+                  RGF
+                    \
+                      \
+                        YVV
+                          \
+                            \
+                        XAQ---IWM
+                        |
+                        |
+                        YUZ   UYP
+                        |   / |
+                        | /   |
+                        VHS   YRV
+                                \
+                                  \
+                        DRA---PCN---YTQ
+                          \
+                            \
+                              LBL---HWQ
+                                      \
+                                        \
+                                          GVN                                                                                                                                 MFH---BOR
+                                          |                                                                                                                                   |
+                                          |                                                                                                                                   |
+                                          MXX                                                                                                         XSS---LWD               JLN   QZA
+                                          |                                                                                                           |       \               |   / |
+                                          |                                                                                                           |         \             | /   |
+                                          YNX                                                                                                         QRE---IRD   URA---EIQ   PUO   RIF
+                                            \                                                                                                                 \           \           \
+                                              \                                                                                                                 \           \           \
+                                                RWX---KUT                                                                                                         FNM         STD---SOA---WAN
+                                                        \                                                                                                         |
+                                                          \                                                                                                       |
+                                                            GOS                     RLJ   TNW---PWF                           RFU                                 LQD         VEG
+                                                              \                   /   \   |       \                           | \                                   \       /   \
+                                                                \               /       \ |         \                         |   \                                   \   /       \
+                                                                  ESL   AIP   CKI         LVY   SFE   OTQ                     YKS   YPX                                 DNC   ZUV---NLA
+                                                                  |   /   \ /                 /   \     \                   /       |                                       /
+                                                                  | /     / \               /       \     \               /         |                                     /
+                                                                  JME   LGC---OCE         BPD   KEW   IYS   LZG         SEA         RTJ                                 OSX   RZA
+                                                                                          |   /   \     \ /           /               \                                 |   /   \
+                                                                                          | /       \   / \         /                   \                               | /       \
+                                                                                          NDK         DAQ   FVT---QPD                     RGR                           QGG   WDD---TVU
+                                                                                                                                        /                                       \
+                                                                                                                                      /                                           \
+                                                                                                                                    JHO                                 TFD         RRF
+                                                                                                                                  /                                   /   \         |
+                                                                                                                                /                                   /       \       |
+                                                                                                                        BSB---CHB                           YUI---WWA         PID---RBM
+                                                                                                                          \                                 |
+                                                                                                                            \                               |
+                                                                                                                              ZXT                           AVO---RYR---GEM
+                                                                                                                              |                                           \
+                                                                                                                              |                                             \
+                                                                                                                              XGK---JBK               HJW                     ORD
+                                                                                                                                  /                 / |                     /
+                                                                                                                                /                 /   |                   /
+                                                                                                                              DJF   MHZ   HVB---GOJ   WEV         OQW---IDT
+                                                                                                                              |     | \   |             \           \
+                                                                                                                              |     |   \ |               \           \
+                                                                                                                        HOJ---PIB   LKS   DWL               ICJ---HGK---GDT
+                                                                                                                        |             \
+                                                                                                                        |               \
+                                                                                                                  VUT---FFK               RGP
+                                                                                                                /                       /
+                                                                                                              /                       /
+                                                                                                            RDF---HMC---UTW         PHG
+                                                                                                                          \         |
+                                                                                                                            \       |
+                                                                                                                              DTJ   IIF
+                                                                                                                                \     \
+                                                                                                                                  \     \
+                                                                                                                                    PAJ   NLL
+                                                                                                                                    |   /
+                                                                                                                                    | /
+                                                                                                                                    WYF
+```
+In which direction is the label RMD from the label BOR?

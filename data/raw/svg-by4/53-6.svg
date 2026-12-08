@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="860" viewBox="0 0 1160 860">
+  <rect width="1160" height="860" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="80" y1="780" x2="180" y2="680"/>
+    <line x1="180" y1="780" x2="80" y2="780"/>
+    <line x1="1080" y1="480" x2="1080" y2="580"/>
+    <line x1="680" y1="80" x2="780" y2="80"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="UGH">
+      <circle cx="180" cy="680" r="30"/>
+      <text x="180" y="680" fill="#000000">UGH</text>
+    </g>
+    <g id="PFH">
+      <circle cx="80" cy="780" r="30"/>
+      <text x="80" y="780" fill="#000000">PFH</text>
+    </g>
+    <g id="ZWP">
+      <circle cx="180" cy="780" r="30"/>
+      <text x="180" y="780" fill="#000000">ZWP</text>
+    </g>
+    <g id="ZKC">
+      <circle cx="1080" cy="580" r="30"/>
+      <text x="1080" y="580" fill="#000000">ZKC</text>
+    </g>
+    <g id="VTK">
+      <circle cx="1080" cy="480" r="30"/>
+      <text x="1080" y="480" fill="#000000">VTK</text>
+    </g>
+    <g id="DUN">
+      <circle cx="680" cy="80" r="30"/>
+      <text x="680" y="80" fill="#000000">DUN</text>
+    </g>
+    <g id="CSS">
+      <circle cx="780" cy="80" r="30"/>
+      <text x="780" y="80" fill="#000000">CSS</text>
+    </g>
+  </g>
+</svg>

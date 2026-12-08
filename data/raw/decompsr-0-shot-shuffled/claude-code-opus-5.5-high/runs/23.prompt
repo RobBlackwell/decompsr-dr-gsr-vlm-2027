@@ -1,0 +1,14 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+The objects XNE and UBA are over there. The object XNE is above and slightly to the right of the object UBA.
+The object UCH is upper and slightly to the right of the object RHR.
+QUE is positioned right to UCH.
+RHR is sitting at the 6:00 position to XNE.
+JRW and RRR are parallel, and JRW is over RRR.
+ABZ is diagonally right and above QUE.
+UBA and YMC are both there with the object UBA above the object YMC.
+JRW and YMC are parallel, and YMC on the right of JRW.
+
+In which direction is the label ABZ from the label RRR?

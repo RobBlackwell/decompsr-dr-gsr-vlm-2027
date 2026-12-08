@@ -1,0 +1,70 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+IYQ and TYD are both there with the object TYD is to the right of object IYQ.
+Object YUQ is below object IKM and to the left of it, too.
+The object labeled PHS is positioned to the left of the object labeled YVX.
+XJR is on the lower left of JDZ.
+BBN is placed at the upper right of UYO.
+RBK is there and WFU is at the 10 position of a clock face.
+LKL is sitting in the right direction of XYC.
+KRE is over there and JSO is on the left.
+FEU presents below MWX.
+DNQ is at the lower side of XJR.
+SLV is on the upper right of ZUM.
+KNZ is on the left side to DNT.
+ZML is sitting at the 9:00 position of NSB.
+OQM is diagonally right and above VYI.
+UQJ is above YSV at 2 o'clock.
+XYC and JSO are next to each other with XYC on the top and JSO at the bottom.
+GJA is to the right of OQM horizontally.
+RUT and VXX are parallel, and RUT on the left of VXX.
+AIB is on the left side and above WFU.
+FVH is positioned up and to the right of AGY.
+UYO is to the right of YUQ.
+TYN is south west of ZML.
+ZCR is positioned above and to the left of TYN.
+TOV is to the upper left of DSH.
+UQE is positioned right to LKL.
+NTP is on the lower right of XPJ.
+RVY is diagonally right and below BBN.
+ZNK is positioned left to DGE.
+ZUM is at the bottom of AKL and is on the same vertical plane.
+VYI and OXW are in a vertical line with VYI on top.
+DNT is directly above DUY.
+The object JXN is positioned below and to the right of the object FEU.
+MLI is diagonally below DNQ to the left at a 45 degree angle.
+The object YOD and GJA are there. The object YOD is below and slightly to the right of the object GJA.
+ORL is slightly off center to the top left and FVH is slightly off center to the bottom right.
+IYQ is at the 3 o'clock position relative to FMC.
+DSH is on the same vertical plane directly above XPW.
+XPW is sitting in the right direction of YYE.
+VXX is positioned above UQE and to the right.
+EVB is over CLD.
+AKL is on the right side and below JTU.
+MRV is diagonally to the bottom left of JXN.
+DGE is placed in the left direction of MRV.
+YSV is to the right of TOV and is on the same horizontal plane.
+Object AGY is above object ONH and to the right of it, too.
+XPJ is to the right of RVY horizontally.
+DUY is placed at the lower left of ZNK.
+KRE is above NTP and to the right of NTP.
+TTI and MLI are both there with the object TTI is to the left of object MLI.
+YVX is on the upper right of ORL.
+MWX is north east of EVB.
+IKM is placed at the lower left of KNZ.
+RBK is positioned below BYO.
+JFE is to the left and above AIB at an angle of about 45 degrees.
+The objects OXW and TUP are over there. The object OXW is above and slightly to the right of the object TUP.
+JTU is diagonally to the upper right of TTI.
+YYE is over there with SLV above.
+ONH is diagonally left and above JFE.
+TUP is positioned above and to the left of ZCR.
+JDZ is lower right of RUT.
+CLD is at the 3 o'clock position relative to TYD.
+BYO is positioned in the top right corner of UQJ.
+PHS is over there and NSB is directly above it.
+GMD and FMC are parallel, and FMC is to the right of GMD.
+
+In which direction is the label YOD from the label GMD?

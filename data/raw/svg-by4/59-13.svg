@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="660" viewBox="0 0 1360 660">
+  <rect width="1360" height="660" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="1280" y1="580" x2="1180" y2="480"/>
+    <line x1="80" y1="280" x2="180" y2="280"/>
+    <line x1="180" y1="80" x2="80" y2="80"/>
+    <line x1="1180" y1="480" x2="1080" y2="580"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="CPD">
+      <circle cx="1180" cy="480" r="30"/>
+      <text x="1180" y="480" fill="#000000">CPD</text>
+    </g>
+    <g id="WKG">
+      <circle cx="1280" cy="580" r="30"/>
+      <text x="1280" y="580" fill="#000000">WKG</text>
+    </g>
+    <g id="SGG">
+      <circle cx="180" cy="280" r="30"/>
+      <text x="180" y="280" fill="#000000">SGG</text>
+    </g>
+    <g id="UCY">
+      <circle cx="80" cy="280" r="30"/>
+      <text x="80" y="280" fill="#000000">UCY</text>
+    </g>
+    <g id="VJV">
+      <circle cx="80" cy="80" r="30"/>
+      <text x="80" y="80" fill="#000000">VJV</text>
+    </g>
+    <g id="QOB">
+      <circle cx="180" cy="80" r="30"/>
+      <text x="180" y="80" fill="#000000">QOB</text>
+    </g>
+    <g id="EVA">
+      <circle cx="1080" cy="580" r="30"/>
+      <text x="1080" y="580" fill="#000000">EVA</text>
+    </g>
+  </g>
+</svg>

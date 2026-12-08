@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="1760" viewBox="0 0 660 1760">
+  <rect width="660" height="1760" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="480" y1="1580" x2="580" y2="1680"/>
+    <line x1="580" y1="980" x2="480" y2="1080"/>
+    <line x1="380" y1="180" x2="480" y2="80"/>
+    <line x1="80" y1="1380" x2="180" y2="1480"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="QVJ">
+      <circle cx="580" cy="1680" r="30"/>
+      <text x="580" y="1680" fill="#000000">QVJ</text>
+    </g>
+    <g id="PZS">
+      <circle cx="480" cy="1580" r="30"/>
+      <text x="480" y="1580" fill="#000000">PZS</text>
+    </g>
+    <g id="AZH">
+      <circle cx="480" cy="1080" r="30"/>
+      <text x="480" y="1080" fill="#000000">AZH</text>
+    </g>
+    <g id="AFI">
+      <circle cx="580" cy="980" r="30"/>
+      <text x="580" y="980" fill="#000000">AFI</text>
+    </g>
+    <g id="ZQB">
+      <circle cx="480" cy="80" r="30"/>
+      <text x="480" y="80" fill="#000000">ZQB</text>
+    </g>
+    <g id="PUW">
+      <circle cx="380" cy="180" r="30"/>
+      <text x="380" y="180" fill="#000000">PUW</text>
+    </g>
+    <g id="QVI">
+      <circle cx="180" cy="1480" r="30"/>
+      <text x="180" y="1480" fill="#000000">QVI</text>
+    </g>
+    <g id="BZS">
+      <circle cx="80" cy="1380" r="30"/>
+      <text x="80" y="1380" fill="#000000">BZS</text>
+    </g>
+  </g>
+</svg>

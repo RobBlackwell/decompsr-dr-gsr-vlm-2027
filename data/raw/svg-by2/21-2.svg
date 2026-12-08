@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="360" viewBox="0 0 260 360">
+  <rect width="260" height="360" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="80" y1="180" x2="80" y2="280"/>
+    <line x1="180" y1="80" x2="80" y2="80"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="YXN">
+      <circle cx="80" cy="180" r="30"/>
+      <text x="80" y="180" fill="#000000">YXN</text>
+    </g>
+    <g id="QRI">
+      <circle cx="80" cy="280" r="30"/>
+      <text x="80" y="280" fill="#000000">QRI</text>
+    </g>
+    <g id="TPT">
+      <circle cx="80" cy="80" r="30"/>
+      <text x="80" y="80" fill="#000000">TPT</text>
+    </g>
+    <g id="LGP">
+      <circle cx="180" cy="80" r="30"/>
+      <text x="180" y="80" fill="#000000">LGP</text>
+    </g>
+  </g>
+</svg>

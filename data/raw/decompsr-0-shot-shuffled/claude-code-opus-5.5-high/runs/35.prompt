@@ -1,0 +1,22 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+ODA is positioned above FNO.
+XSA is on the right side and below LKK.
+ODA and LKK are next to each other with ODA on the left and LKK on the right.
+DOG is diagonally below TSL to the left at a 45 degree angle.
+FBK is to the bottom-left of GOP.
+GBO is at the bottom and HDR is on the top.
+SLF is under DOG.
+POF is at the bottom of FBK and is on the same vertical plane.
+FNO is lower right of QMW.
+QNQ and GBO are vertical and QNQ is below GBO.
+TSL is to the upper left of BXI.
+FOO is on the right side and top of QNQ.
+XSA and GOP are horizontal and GOP is to the right of XSA.
+QMW is over QLB.
+HDR is to the left of SLF with a small gap between them.
+POF and BXI are both there with the object BXI below the object POF.
+
+In which direction is the label FOO from the label QLB?

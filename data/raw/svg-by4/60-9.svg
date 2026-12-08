@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="1260" viewBox="0 0 1360 1260">
+  <rect width="1360" height="1260" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="1080" y1="1080" x2="1080" y2="1180"/>
+    <line x1="1180" y1="1080" x2="1280" y2="1180"/>
+    <line x1="80" y1="80" x2="180" y2="80"/>
+    <line x1="780" y1="180" x2="680" y2="280"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="USR">
+      <circle cx="1080" cy="1180" r="30"/>
+      <text x="1080" y="1180" fill="#000000">USR</text>
+    </g>
+    <g id="KNI">
+      <circle cx="1080" cy="1080" r="30"/>
+      <text x="1080" y="1080" fill="#000000">KNI</text>
+    </g>
+    <g id="UNB">
+      <circle cx="1280" cy="1180" r="30"/>
+      <text x="1280" y="1180" fill="#000000">UNB</text>
+    </g>
+    <g id="MCK">
+      <circle cx="1180" cy="1080" r="30"/>
+      <text x="1180" y="1080" fill="#000000">MCK</text>
+    </g>
+    <g id="QNT">
+      <circle cx="80" cy="80" r="30"/>
+      <text x="80" y="80" fill="#000000">QNT</text>
+    </g>
+    <g id="FXC">
+      <circle cx="180" cy="80" r="30"/>
+      <text x="180" y="80" fill="#000000">FXC</text>
+    </g>
+    <g id="MBA">
+      <circle cx="680" cy="280" r="30"/>
+      <text x="680" y="280" fill="#000000">MBA</text>
+    </g>
+    <g id="EVQ">
+      <circle cx="780" cy="180" r="30"/>
+      <text x="780" y="180" fill="#000000">EVQ</text>
+    </g>
+  </g>
+</svg>

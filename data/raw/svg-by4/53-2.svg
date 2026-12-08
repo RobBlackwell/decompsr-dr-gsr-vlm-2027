@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="860" viewBox="0 0 560 860">
+  <rect width="560" height="860" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="280" y1="180" x2="380" y2="80"/>
+    <line x1="280" y1="680" x2="180" y2="780"/>
+    <line x1="80" y1="280" x2="180" y2="380"/>
+    <line x1="480" y1="780" x2="380" y2="680"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="CJK">
+      <circle cx="380" cy="80" r="30"/>
+      <text x="380" y="80" fill="#000000">CJK</text>
+    </g>
+    <g id="GNP">
+      <circle cx="280" cy="180" r="30"/>
+      <text x="280" y="180" fill="#000000">GNP</text>
+    </g>
+    <g id="QTH">
+      <circle cx="280" cy="680" r="30"/>
+      <text x="280" y="680" fill="#000000">QTH</text>
+    </g>
+    <g id="GDG">
+      <circle cx="180" cy="780" r="30"/>
+      <text x="180" y="780" fill="#000000">GDG</text>
+    </g>
+    <g id="DIT">
+      <circle cx="180" cy="380" r="30"/>
+      <text x="180" y="380" fill="#000000">DIT</text>
+    </g>
+    <g id="PWV">
+      <circle cx="80" cy="280" r="30"/>
+      <text x="80" y="280" fill="#000000">PWV</text>
+    </g>
+    <g id="PSQ">
+      <circle cx="380" cy="680" r="30"/>
+      <text x="380" y="680" fill="#000000">PSQ</text>
+    </g>
+    <g id="ZGS">
+      <circle cx="480" cy="780" r="30"/>
+      <text x="480" y="780" fill="#000000">ZGS</text>
+    </g>
+  </g>
+</svg>

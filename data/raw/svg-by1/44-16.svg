@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="160" viewBox="0 0 260 160">
+  <rect width="260" height="160" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="80" y1="80" x2="180" y2="80"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="HZS">
+      <circle cx="180" cy="80" r="30"/>
+      <text x="180" y="80" fill="#000000">HZS</text>
+    </g>
+    <g id="YZD">
+      <circle cx="80" cy="80" r="30"/>
+      <text x="80" y="80" fill="#000000">YZD</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+EWF is positioned in the lower right corner of PGI.
+The object DCX and PJY are there. The object PJY is above and slightly to the left of the object DCX.
+PEV is on the upper right of SZD.
+VUY and PNP are both there with the object VUY is to the left of object PNP.
+PKB is sitting at the 9:00 position of KBR.
+KBR is to the left of EWF horizontally.
+BIJ is to the top of BXY vertically.
+DBJ is there and DCX is at the 8 position of a clock face.
+TIH and DBJ are both there with the object DBJ is to the right of object TIH.
+SZD is positioned above VUY.
+OIM is to the right of ANG and is on the same horizontal plane.
+PNP is to the right and above OIM at an angle of about 45 degrees.
+BXY and PKB are in a horizontal line with BXY on the left.
+TIH is to the right and below PEV at an angle of about 45 degrees.
+ANG is on the left side and above BIJ.
+PGI is below XDE with a small gap between them.
+
+In which direction is the label PJY from the label XDE?

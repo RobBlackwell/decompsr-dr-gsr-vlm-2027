@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2160" height="860" viewBox="0 0 2160 860">
+  <rect width="2160" height="860" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="2080" y1="280" x2="2080" y2="380"/>
+    <line x1="880" y1="780" x2="780" y2="780"/>
+    <line x1="580" y1="680" x2="480" y2="680"/>
+    <line x1="80" y1="180" x2="180" y2="80"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="AMF">
+      <circle cx="2080" cy="380" r="30"/>
+      <text x="2080" y="380" fill="#000000">AMF</text>
+    </g>
+    <g id="AKI">
+      <circle cx="2080" cy="280" r="30"/>
+      <text x="2080" y="280" fill="#000000">AKI</text>
+    </g>
+    <g id="YQI">
+      <circle cx="780" cy="780" r="30"/>
+      <text x="780" y="780" fill="#000000">YQI</text>
+    </g>
+    <g id="ZSN">
+      <circle cx="880" cy="780" r="30"/>
+      <text x="880" y="780" fill="#000000">ZSN</text>
+    </g>
+    <g id="BZD">
+      <circle cx="580" cy="680" r="30"/>
+      <text x="580" y="680" fill="#000000">BZD</text>
+    </g>
+    <g id="PFJ">
+      <circle cx="480" cy="680" r="30"/>
+      <text x="480" y="680" fill="#000000">PFJ</text>
+    </g>
+    <g id="CSQ">
+      <circle cx="180" cy="80" r="30"/>
+      <text x="180" y="80" fill="#000000">CSQ</text>
+    </g>
+    <g id="GZY">
+      <circle cx="80" cy="180" r="30"/>
+      <text x="80" y="180" fill="#000000">GZY</text>
+    </g>
+  </g>
+</svg>

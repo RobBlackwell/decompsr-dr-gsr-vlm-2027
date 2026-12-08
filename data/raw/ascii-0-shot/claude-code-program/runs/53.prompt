@@ -1,0 +1,73 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+                                                                        HEZ
+                                                                      /   \
+                                                                    /       \
+                                                                  BKQ         MDG---KSS
+                                                                /
+                                                              /
+                                                            IDM   ZUQ
+                                                            |   / |
+                                                            | /   |
+                                                TNJ---OXK   YPR   QNB
+                                              /         \       /
+                                            /             \   /
+                                          RYM               WNN
+                                          |
+                                          |
+                                          RNS
+                                          |
+                                          |
+                                          QKU
+                                          |
+                                          |
+                                          LXG
+                                        /
+                                      /
+                                    MFM   CJK
+                                      \ /   \
+                                      / \     \
+                                    GNP   XWH---ZKA
+                                      \
+                                        \
+                        PWV         DUN---CSS
+                        | \           \
+                        |   \           \
+                        PUI   DIT   RQY---SLP
+                      /         \     \
+                    /             \     \
+            HFM---PJR   ZFM         VXL   WAJ
+            |         /   \         |     |
+            |       /       \       |     |
+            FXP   YHM   NFQ---PTZ   NOK---XGO
+          /     /       |
+        /     /         |
+      ZNC---AKW   PLU---RCK   TWC---QTH   PSQ               VTK
+                /               \ /     /   \               |
+              /                 / \   /       \             |
+            OLZ               GDG   ESS         ZGS         ZKC---ZFL---ZZB
+          /                 /                     \                   /
+        /                 /                         \               /
+      UGH   OOS---CCX---DDT                           SWO---RYT   BMD
+    /     /                                                   \ /
+  /     /                                                     / \
+PFH---ZWP                                                   ODE   JSA
+                                                              \   |
+                                                                \ |
+                                                                  HPX
+```
+In which direction is the label KSS from the label VTK?

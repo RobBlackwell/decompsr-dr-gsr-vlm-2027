@@ -1,0 +1,70 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+The object labeled GKQ is positioned to the left of the object labeled VPL.
+TOG is at a 45 degree angle to GCX, in the lower lefthand corner.
+SAX is to the left and above TJH at an angle of about 45 degrees.
+LTB is south west of SAX.
+RSD is positioned in the lower right corner of QGU.
+OYI is on the same horizontal plane directly right to BMI.
+MDP is placed at the lower left of AZE.
+TCH is sitting at the lower position to ZZF.
+FLK is to the left of PPP and below PPP at approximately a 45 degree angle.
+EKU is to the bottom right of TQQ.
+KQN is over OPM.
+VBT is above KKZ with a small gap between them.
+QGU is sitting at the lower left position to XMC.
+The object IMT is lower and slightly to the left of the object FIM.
+KKZ is diagonally to the bottom left of LRF.
+YPL is slightly off center to the top left and RPR is slightly off center to the bottom right.
+YZJ and AKA are in a vertical line with YZJ on top.
+HOI is there and DPS is at the 8 position of a clock face.
+ZZF is sitting in the left direction of UHS.
+RNY is at a 45 degree angle to CKS, in the lower lefthand corner.
+KMO is diagonally below GWW to the right at a 45 degree angle.
+MRW is directly south east of ZSD.
+ZRM is over there with NBL above.
+Object NDQ is above object GCR and to the left of it, too.
+SCS is over there with FAT above.
+DUS is diagonally to the bottom left of BNH.
+XMC is sitting at the 9:00 position of KMO.
+GTF is sitting at the lower right position to DUS.
+HOI is on top of GKQ.
+PPP is above YZJ.
+ZPC is positioned below EKU and to the left.
+FAT is on the same vertical plane directly below TOG.
+AZE is to the left of NHY.
+UHS is under XBJ.
+LRF and IMT are both there with the object LRF is to the left of object IMT.
+CKS is sitting in the left direction of ZRM.
+GWW and DPS are parallel, and GWW is to the left of DPS.
+EOH is on the same vertical plane directly below LTB.
+EOH is over there and PYK is at the bottom of it.
+FIM is above YQX and to the left of YQX.
+YQX is below CPZ with a small gap between them.
+NGW is sitting at the 9:00 position of PYK.
+NHY is placed on the top of VBT.
+DJB presents left to SCS.
+BMI and YPL are side by side with BMI on the top and YPL at the bottom.
+XBJ is upper left of ZPC.
+WYK is under MRW.
+MBT and NBL are both there with the object NBL is to the right of object MBT.
+The object CPZ is lower and slightly to the right of the object GLU.
+GCR and RCC are parallel, and GCR on the left of RCC.
+GLU is above and to the right of ORL.
+BNH is sitting at the lower position to RNY.
+RCC is over there with FLK above.
+TJH is on the top side to GTF.
+RPR and DJB are parallel, and RPR is over DJB.
+TQQ and NDQ are horizontal and TQQ is to the left of NDQ.
+MBT is to the right of PJO with a small gap between them.
+GCX is above WYK at 10 o'clock.
+NDL is at MDP's 3 o'clock.
+ORL is above KQN and to the left of KQN.
+VPL is positioned above and to the left of OYI.
+ZSD is at the bottom of NDL.
+OPM is placed at the upper left of TCH.
+AKA is sitting at the top position to NGW.
+
+In which direction is the label RSD from the label PJO?

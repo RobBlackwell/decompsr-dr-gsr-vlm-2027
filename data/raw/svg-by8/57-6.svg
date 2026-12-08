@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1260" viewBox="0 0 760 1260">
+  <rect width="760" height="1260" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="380" y1="1180" x2="280" y2="1080"/>
+    <line x1="680" y1="380" x2="580" y2="380"/>
+    <line x1="580" y1="1180" x2="480" y2="1180"/>
+    <line x1="380" y1="180" x2="480" y2="80"/>
+    <line x1="280" y1="180" x2="380" y2="180"/>
+    <line x1="580" y1="380" x2="480" y2="480"/>
+    <line x1="180" y1="1080" x2="80" y2="1080"/>
+    <line x1="680" y1="1180" x2="680" y2="1080"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="DTN">
+      <circle cx="380" cy="1180" r="30"/>
+      <text x="380" y="1180" fill="#000000">DTN</text>
+    </g>
+    <g id="ELS">
+      <circle cx="280" cy="1080" r="30"/>
+      <text x="280" y="1080" fill="#000000">ELS</text>
+    </g>
+    <g id="KXP">
+      <circle cx="580" cy="380" r="30"/>
+      <text x="580" y="380" fill="#000000">KXP</text>
+    </g>
+    <g id="MLF">
+      <circle cx="680" cy="380" r="30"/>
+      <text x="680" y="380" fill="#000000">MLF</text>
+    </g>
+    <g id="ZDJ">
+      <circle cx="480" cy="1180" r="30"/>
+      <text x="480" y="1180" fill="#000000">ZDJ</text>
+    </g>
+    <g id="NBD">
+      <circle cx="580" cy="1180" r="30"/>
+      <text x="580" y="1180" fill="#000000">NBD</text>
+    </g>
+    <g id="HGI">
+      <circle cx="480" cy="80" r="30"/>
+      <text x="480" y="80" fill="#000000">HGI</text>
+    </g>
+    <g id="ZXZ">
+      <circle cx="380" cy="180" r="30"/>
+      <text x="380" y="180" fill="#000000">ZXZ</text>
+    </g>
+    <g id="VWO">
+      <circle cx="280" cy="180" r="30"/>
+      <text x="280" y="180" fill="#000000">VWO</text>
+    </g>
+    <g id="EGY">
+      <circle cx="480" cy="480" r="30"/>
+      <text x="480" y="480" fill="#000000">EGY</text>
+    </g>
+    <g id="OOB">
+      <circle cx="80" cy="1080" r="30"/>
+      <text x="80" y="1080" fill="#000000">OOB</text>
+    </g>
+    <g id="FAB">
+      <circle cx="180" cy="1080" r="30"/>
+      <text x="180" y="1080" fill="#000000">FAB</text>
+    </g>
+    <g id="OVK">
+      <circle cx="680" cy="1080" r="30"/>
+      <text x="680" y="1080" fill="#000000">OVK</text>
+    </g>
+    <g id="XHD">
+      <circle cx="680" cy="1180" r="30"/>
+      <text x="680" y="1180" fill="#000000">XHD</text>
+    </g>
+  </g>
+</svg>

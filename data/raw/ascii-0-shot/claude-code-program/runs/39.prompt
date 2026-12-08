@@ -1,0 +1,34 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+      MON---IWX---KBY---OXI
+        \               |
+          \             |
+            RGL         JRB         DYO
+          /               \         | \
+        /                   \       |   \
+KLF---WSZ                     LYN---RMH   NPW---EIR
+|                                                 \
+|                                                   \
+MDE                                                   VSM
+  \
+    \
+      FKJ
+      |
+      |
+      WCN
+```
+In which direction is the label VSM from the label WCN?

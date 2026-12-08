@@ -1,0 +1,22 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+KIM and MXX are side by side with KIM to the right and MXX to the left.
+QLJ is at GOI's 3 o'clock.
+TNB is at PUA's 3 o'clock.
+HPV is positioned in the lower left corner of AWU.
+NQP is on the right side to TNB.
+KIM is directly south west of UUZ.
+AWU presents lower right to NQP.
+The object YFX is positioned above and to the left of object YLI.
+YFX is there and AVR is at the 2 position of a clock face.
+JTD and PXB are next to each other with JTD on the left and PXB on the right.
+GOI is above PXB at 2 o'clock.
+PUA is above AVR and to the right of AVR.
+ERN is above and to the left of MXX.
+SJY is positioned above ERN and to the right.
+If UUZ is the center of a clock face, QLJ is located between 4 and 5.
+JTD is below HPV and to the right of HPV.
+
+In which direction is the label SJY from the label YLI?

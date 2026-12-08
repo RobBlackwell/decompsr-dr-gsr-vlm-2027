@@ -1,0 +1,38 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+EUH is over there and UMP is directly below it.
+The object RFQ and DGL are there. The object DGL is above and slightly to the left of the object RFQ.
+NBC is on the left side and above QEW.
+HVS is placed at the upper right of YPE.
+YTE and WQS are next to each other with WQS on the right and YTE on the left.
+The object labeled NDI is positioned to the right of the object labeled CFF.
+KDG is there and ZPO is at the 5 position of a clock face.
+MOW is sitting at the 6:00 position to WKJ.
+KBU and ZPO are side by side with KBU on the top and ZPO at the bottom.
+AYW is there and HYW is at the 2 position of a clock face.
+NDI is there and YTC is at the 8 position of a clock face.
+DJX is below UMP at 7 o'clock.
+YPE is lower right of HYW.
+NBC and DIK are horizontal and DIK is to the right of NBC.
+RFQ is above DJX at 10 o'clock.
+DQJ is placed on the top of DIK.
+IFU presents upper left to XMR.
+TMO is directly above ENH.
+WKJ is positioned below and to the right of HJR.
+EUH is positioned right to YTC.
+AYW is positioned in the top left corner of VLR.
+CFF is diagonally below YTE to the left at a 45 degree angle.
+XMR is to the left and above MOW at an angle of about 45 degrees.
+The object labeled QEW is positioned to the right of the object labeled LMZ.
+TMO and NJP are next to each other with TMO on the left and NJP on the right.
+WQS and IFU are parallel, and WQS is on top of IFU.
+OTQ is to the right of NJP.
+VLR presents upper right to DGL.
+ZJK is placed in the left direction of DQJ.
+OTQ is over there and KDG is at the bottom of it.
+ENH is on the right side to HVS.
+LMZ is above KBU with a small gap between them.
+
+In which direction is the label ZJK from the label HJR?

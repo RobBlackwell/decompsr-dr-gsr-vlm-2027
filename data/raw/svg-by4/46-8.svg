@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1260" height="660" viewBox="0 0 1260 660">
+  <rect width="1260" height="660" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="80" y1="80" x2="180" y2="80"/>
+    <line x1="980" y1="380" x2="1080" y2="280"/>
+    <line x1="1180" y1="480" x2="1080" y2="580"/>
+    <line x1="280" y1="180" x2="380" y2="80"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="BEL">
+      <circle cx="180" cy="80" r="30"/>
+      <text x="180" y="80" fill="#000000">BEL</text>
+    </g>
+    <g id="FGH">
+      <circle cx="80" cy="80" r="30"/>
+      <text x="80" y="80" fill="#000000">FGH</text>
+    </g>
+    <g id="QZJ">
+      <circle cx="1080" cy="280" r="30"/>
+      <text x="1080" y="280" fill="#000000">QZJ</text>
+    </g>
+    <g id="VUO">
+      <circle cx="980" cy="380" r="30"/>
+      <text x="980" y="380" fill="#000000">VUO</text>
+    </g>
+    <g id="ABB">
+      <circle cx="1080" cy="580" r="30"/>
+      <text x="1080" y="580" fill="#000000">ABB</text>
+    </g>
+    <g id="PRY">
+      <circle cx="1180" cy="480" r="30"/>
+      <text x="1180" y="480" fill="#000000">PRY</text>
+    </g>
+    <g id="AQR">
+      <circle cx="380" cy="80" r="30"/>
+      <text x="380" y="80" fill="#000000">AQR</text>
+    </g>
+    <g id="FSU">
+      <circle cx="280" cy="180" r="30"/>
+      <text x="280" y="180" fill="#000000">FSU</text>
+    </g>
+  </g>
+</svg>

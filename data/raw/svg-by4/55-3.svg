@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1660" height="660" viewBox="0 0 1660 660">
+  <rect width="1660" height="660" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="980" y1="580" x2="880" y2="480"/>
+    <line x1="1580" y1="180" x2="1580" y2="280"/>
+    <line x1="1480" y1="80" x2="1580" y2="180"/>
+    <line x1="180" y1="280" x2="80" y2="180"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="XLQ">
+      <circle cx="880" cy="480" r="30"/>
+      <text x="880" y="480" fill="#000000">XLQ</text>
+    </g>
+    <g id="FQV">
+      <circle cx="980" cy="580" r="30"/>
+      <text x="980" y="580" fill="#000000">FQV</text>
+    </g>
+    <g id="JCF">
+      <circle cx="1580" cy="280" r="30"/>
+      <text x="1580" y="280" fill="#000000">JCF</text>
+    </g>
+    <g id="TJA">
+      <circle cx="1580" cy="180" r="30"/>
+      <text x="1580" y="180" fill="#000000">TJA</text>
+    </g>
+    <g id="EUS">
+      <circle cx="1480" cy="80" r="30"/>
+      <text x="1480" y="80" fill="#000000">EUS</text>
+    </g>
+    <g id="UKL">
+      <circle cx="80" cy="180" r="30"/>
+      <text x="80" y="180" fill="#000000">UKL</text>
+    </g>
+    <g id="RWG">
+      <circle cx="180" cy="280" r="30"/>
+      <text x="180" y="280" fill="#000000">RWG</text>
+    </g>
+  </g>
+</svg>

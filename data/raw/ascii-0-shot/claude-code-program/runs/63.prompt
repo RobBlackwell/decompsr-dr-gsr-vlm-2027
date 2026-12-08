@@ -1,0 +1,76 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+                  OJC
+                /   \
+              /       \
+            QMC         ZAN
+          /           /
+        /           /
+      PHO---DQR   GLY
+                /
+              /
+      BUZ   BSL
+    /   \ /
+  /     / \
+RQR---VLI   BKE                                       QLC         UJO---JMD---YYC
+            |                                       /   \       /             |
+            |                                     /       \   /               |
+            PHP                                 QRB         DPI               XZA---YHN
+            |                                     \                               /
+            |                                       \                           /
+            UGE                           BAA---XQF   UZB   YNP---XUE         XDY
+              \                             \ /     /     /     /             |
+                \                           / \   /     /     /               |
+                  HYL               RQC---BDF   FCB   SAB   LUH---NZY   WVV---VVG
+                  |                 |                   \         |       \
+                  |                 |                     \       |         \
+                  BZF               WZK         DOP         PTM   VMH   ZPQ   IAL---NAC
+                  |                 |           | \       /         \ /   \           \
+                  |                 |           |   \   /           / \     \           \
+                  ZMT               URF         JMB   TAA   IKL---BSG   KDY---JSJ         ZKZ
+                  |               /           /               \                         /
+                  |             /           /                   \                     /
+                  UPC         OKG---JCI---IUT                     ZKU         MJW   OQA---TFQ
+                /                                                   \         | \       /
+              /                                                       \       |   \   /
+            IYJ                                             ALO---LDZ---ECR   PBA   MOP
+          /                                               /                   |
+        /                                               /                     |
+      JOV---LHL                                       BYG                     ASM   KDP               MKK
+              \                                         \                   /     /   \               | \
+                \                                         \               /     /       \             |   \
+            GHX---FOQ   WFQ---JNK---CRR                     MHG         CFU   VNU   QGY---XBX         CQC   AKI
+              \           \           \                       \         |     |     |                   \ /
+                \           \           \                       \       |     |     |                   / \
+                  YOA         MXZ   WCW---RNJ                     HZE   WER   YQF   HAN---SPV---VFF   RHB   OWF---SJI
+                    \       /         \                         /         \     \                 \     \         |
+                      \   /             \                     /             \     \                 \     \       |
+                        FYI               QGC               BOR               WEQ   LGO               CQJ---FKE   ASW   QKE---OZF
+                                        /                 /                     \   |                             |   /         \
+                                      /                 /                         \ |                             | /             \
+                                    RFA---KQZ---ALU   XRZ                           RGC                           PSY   FVC---PYE   CKR
+                                                  \   |                                                                 |       \ /
+                                                    \ |                                                                 |       / \
+                                                      ARP                                 YLK   BIH               GFU---DFN   KCW---DZA
+                                                                                            \ / |               /
+                                                                                            / \ |             /
+                                                                                          LHC   IWQ         OGX
+                                                                                            \             /
+                                                                                              \         /
+                                                                                                QNM---TWH
+```
+In which direction is the label YLK from the label DQR?

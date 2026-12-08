@@ -1,0 +1,22 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+KHJ is on the top and GCK is at the bottom.
+PBD and OLK are in a vertical line with OLK below PBD.
+The object labeled URG is positioned to the right of the object labeled POW.
+The object OMI and CWC are there. The object OMI is below and slightly to the right of the object CWC.
+DLD is sitting at the 6:00 position to OWD.
+OWD is at the bottom of CHU vertically.
+GII is diagonally left and below MGB.
+DLD and DSI are horizontal and DSI is to the right of DLD.
+URG and CWC are both there with the object CWC is to the right of object URG.
+GCK and OMI are next to each other with GCK on the top and OMI at the bottom.
+CHU is directly north east of KHJ.
+MGB is directly below UEN.
+PBD is diagonally below DSI to the left at a 45 degree angle.
+AKR is to the left of GII and is on the same horizontal plane.
+HRK is on the same vertical plane directly below OLK.
+UEN is sitting in the right direction of HRK.
+
+In which direction is the label AKR from the label POW?

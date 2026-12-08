@@ -1,0 +1,134 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+JWU is positioned in the top right corner of SQV.
+AJO presents below ZON.
+LQL is diagonally right and below LNY.
+JZO is on the upper right of RVW.
+CBD is positioned above OTE.
+GMI is over there and ZVP is on the left of it.
+MYM is to the right of CBD.
+ZJB is north east of PUH.
+The object GMI is positioned above and to the right of the object EJD.
+TYM is to the top-right of SPP.
+BAD and GQU are in a horizontal line with BAD on the left.
+KXB is below NZT at 7 o'clock.
+NPR is above and to the left of XKP.
+TCA is positioned below and to the right of LRU.
+ZEB is sitting at the upper left position to MYM.
+TGX is at PFE's 3 o'clock.
+XKP is at the 9 o'clock position relative to ZIU.
+UXO and GHS are in a vertical line with UXO on top.
+FCC is on the same vertical plane directly above QCG.
+EJD is sitting at the 3:00 position to BRE.
+VDT is upper right to TYM.
+GQU and PJW are in a vertical line with GQU on top.
+ZQT is to the top-right of BLP.
+The objects DFA and LIU are over there. The object DFA is lower and slightly to the left of the object LIU.
+SPP is at QXS's 12 o'clock.
+HZQ is positioned below and to the right of HRP.
+UWE is at the bottom and CDW is on the top.
+DMP is there and FDL is at the 10 position of a clock face.
+QET and PJW are horizontal and PJW is to the right of QET.
+VDT is over there and RVW is on the right.
+ZON presents lower right to IJE.
+YCI is positioned in the lower right corner of LKF.
+OGD is on the same vertical plane directly below JWU.
+BRE is on the same horizontal plane directly right to XRY.
+UXK is at the 12 o'clock position relative to GXW.
+DMP is sitting at the lower left position to JES.
+FKK is at the bottom of HLD.
+QOV is diagonally right and above UCR.
+RAL is on the top and AEZ is at the bottom.
+Object LRU is below object BAH and to the right of it, too.
+FVA is on the right side to HCW.
+AGJ is directly south east of JZU.
+The object EQF is positioned directly below the object VJN.
+FIV is positioned right to FDL.
+RMJ is to the left of KDL with a small gap between them.
+AEZ presents upper right to VAY.
+The object KDL is positioned above and to the right of the object GXY.
+WJZ is diagonally left and above ZQT.
+IJE is on top of CQH.
+AKO is below INI and to the right of INI.
+VPI is diagonally above FCC to the right at a 45 degree.
+WDR and VJN are both there with the object VJN below the object WDR.
+JMO is above and to the right of JZO.
+HUH is over there and HCW is at the bottom of it.
+DDT is on the top and QXH is at the bottom.
+SVW presents lower right to AKO.
+AJO and CDW are next to each other with CDW at the bottom AJO on the top.
+VET is lower left to SFJ.
+SFJ is positioned below GZU.
+HRP presents over JKL.
+LRP and JOH are parallel, and LRP on the left of JOH.
+RJZ presents upper right to BAD.
+GXW presents right to NPR.
+ILM is at RJZ's 3 o'clock.
+KZF is on the top side to ILM.
+NMZ presents lower left to UWE.
+UXK and SAE are parallel, and SAE on the right of UXK.
+SPM is to the top of DDT vertically.
+EQR is placed at the upper left of OGD.
+TVG and KDO are side by side with KDO at the bottom and TVG on the top.
+KCW is to the right of NLI horizontally.
+JES and ZEB are parallel, and JES is on top of ZEB.
+The object PUH is positioned directly below the object VET.
+VAY is on the upper right of EQR.
+ISC and ZWN are parallel, and ISC is to the left of ZWN.
+UXO is over there and GMQ is directly above it.
+HUH is diagonally to the bottom right of HZQ.
+PNQ is above DFA and to the left of DFA.
+DEH is slightly off center to the top left and JMO is slightly off center to the bottom right.
+LLB is sitting at the 9:00 position of GLJ.
+QET is diagonally to the upper left of GMQ.
+NZT is south west of KDO.
+XRY presents right to YCI.
+Object ENN is below object RAL and to the right of it, too.
+TVG is positioned below RNR and to the left.
+TKM is at a 45 degree angle to FIV, in the upper righthand corner.
+GZU is to the left of QMY and below QMY at approximately a 45 degree angle.
+PFE is positioned down and to the left of KXB.
+HLD is at the 3 o'clock position relative to TUA.
+ZIA is diagonally right and below VLC.
+QXS is to the right of SAE horizontally.
+GHS is at ZIA's 12 o'clock.
+SQR is positioned above TGX and to the right.
+SQV is above PNQ.
+BAH is to the right of LQL and is on the same horizontal plane.
+QMY is directly south east of ISC.
+JZU is on the right side and below LRP.
+XAW is placed on the top of SPM.
+SDU is positioned below LLB and to the right.
+JOH is slightly off center to the top left and WJZ is slightly off center to the bottom right.
+The object KCW and JKL are there. The object JKL is above and slightly to the left of the object KCW.
+HAN and DEH are next to each other with HAN on the top and DEH at the bottom.
+GLJ is positioned below UDP.
+GRT is at the 9 o'clock position relative to RMJ.
+SVW is over there and QZI is on the left of it.
+RNR is directly north west of RLC.
+INI is diagonally right and above SQR.
+UDP is positioned down and to the left of NMZ.
+ZVP and WSY are side by side with ZVP to the right and WSY to the left.
+QXH and NOY are both there with the object QXH is to the left of object NOY.
+LIU is at the bottom of KUA.
+Object QCG is above object TKM and to the right of it, too.
+LKF is to the top of KZF vertically.
+WDR is on the same vertical plane directly below TCA.
+OTE is placed at the upper right of AGJ.
+ENN is over there and TUA is on the right of it.
+LNY is north east of HAN.
+BLP presents left to XAW.
+CQH is diagonally above EQF to the right at a 45 degree.
+UCR is south east of SDU.
+ZWN and FKK are next to each other with FKK on the right and ZWN on the left.
+The objects CHP and QOV are over there. The object CHP is above and slightly to the right of the object QOV.
+GXY is at WSY’s 9 o'clock.
+NOY is to the top right of GRT.
+QZI and KUA are in a vertical line with KUA below QZI.
+ZIU is positioned left to VPI.
+FVA is over there and VLC is directly above it.
+NLI is at the 3 o'clock position relative to ZJB.
+
+In which direction is the label CHP from the label RLC?

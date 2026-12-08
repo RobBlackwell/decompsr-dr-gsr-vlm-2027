@@ -1,0 +1,2415 @@
+================================================================================
+UNIVERSITY OF THE BASQUE COUNTRY (EHU)
+FACULTY OF COMPUTER SCIENCE
+
+Bachelor's Thesis
+Artificial Intelligence Degree
+
+EXPLORING MULTIMODAL SPATIAL REASONING
+
+Jon Elezgarai Miguel
+
+Supervisor: Gorka Azkune Galparsoro
+
+June 21, 2026
+================================================================================
+
+
+================================================================================
+ABSTRACT
+================================================================================
+
+In human spatial reasoning, how information is presented is decisive for
+understanding it. Consider a diagram or graph in which several elements (or
+nodes) are located in space. When testing Large Language Model (LLM)
+capabilities, it has been common practice to provide information about those
+graphs solely through chained text descriptions (e.g., "A is to the right of B,
+B is above C"). The problem is that those textual descriptions become very
+difficult as the complexity grows, especially for correctly inferring the direct
+relationship between two objects that are far apart. From a human perspective,
+at least, it is much more natural and efficient to process that information
+visually, that is, in an image. Once a graphical representation is available,
+the task simplifies considerably: it is necessary to find the two nodes mentioned
+in the question, locate them, and identify their relative position in a single
+glance. The main goal of this work is to examine whether that same advantage is
+replicated in the latest Multimodal Large Language Models (MLLMs).
+
+To investigate this question, a multimodal extension of the DecompSR test
+dataset has been designed, which includes a system that automatically generates
+two-dimensional spatial graphs, evaluated on the models' performance in
+deep compositional reasoning scenarios. Experiments were designed to isolate
+different variables, varying inference complexity (number of spatial hops or
+nhop), comparing the use of text and images, and evaluating the effect of
+different levels of graph support and structural noise.
+
+The results confirm the initial hypothesis: like humans, visual modalities
+give MLLMs greater stability than text-only models, which suffer severe
+performance collapse as spatial complexity grows. It was also found that the
+main bottleneck is not in the reasoning itself, but in the node attention and
+visual identification phase, as this limitation improves markedly when graphic
+support is given (e.g., inserting hints representing the answer in diagrams,
+such as arrows).
+
+Furthermore, the study reveals a counterintuitive finding: multimodal
+redundancy (providing text-story together with the image) is harmful, causing
+noise to saturate attention mechanisms. Finally, the use of explicit reasoning
+(Thinking mode) was shown not to be a universal solution, having different
+effects; while visual understanding is advantageously benefited in models like
+Qwen, overall performance is degraded in models like Gemma. Consequently,
+this work demonstrates that MLLMs process spatial topology much more
+efficiently through vision, and lays new foundations about how to present data
+to these artificial intelligence systems.
+
+
+================================================================================
+SUSTAINABLE DEVELOPMENT GOALS
+================================================================================
+
+This Bachelor's Thesis (GrAL) makes a direct and significant contribution
+within the Sustainable Development Goals (SDGs), specifically SDG 9: Industry,
+Innovation and Infrastructure. Artificial Intelligence (AI), and especially
+Multimodal Large Language Models (MLLMs), is an area located at the vanguard
+of current technology. Understanding and improving how these models perform
+spatial reasoning is an essential step for the development of future
+intelligent industry and infrastructure.
+
+On one hand, this research examines the spatial capabilities and limitations
+of multimodal models, comparing how they process text and images. The results
+obtained have direct practical applications in technological innovation. For
+example, autonomous vehicles, industrial robots (in warehouse logistics or
+manufacturing chains), or visual assistance systems need to understand the
+spatial topology of their environment in order to function safely and
+efficiently. As demonstrated in this work, presenting information to multimodal
+models in visual format (via graphs) is often more stable and efficient. This
+knowledge contributes directly to the design and improvement of those systems,
+promoting a more competitive, safer and innovative industry.
+
+On the other hand, this work also contributes from the perspective of
+computational sustainability. The experiments have shown that multimodal
+redundancy (providing text and image simultaneously) saturates models'
+attention mechanisms and degrades performance by functioning as noise.
+Understanding this functionality gives us a perspective to optimally design and
+use future models. More efficient data processing reduces consumption of
+computational resources and, consequently, reduces the energy footprint,
+steering the development of artificial intelligence down a path of
+sustainability.
+
+Finally, through open research and the creation of datasets (developing the
+multimodal extension of the DecompSR dataset), a new tool is offered to the
+scientific community. This contribution helps accelerate research and
+technological development (R&D), supports reliable evaluation environments,
+and boosts the recognition of UPV/EHU technology at the world level, in line
+with SDG 9 as defined in UPV/EHU's 2030 Agenda.
+
+
+================================================================================
+TABLE OF CONTENTS
+================================================================================
+
+List of Figures ........................................................ vii
+List of Tables ......................................................... viii
+
+1  Introduction ........................................................ 1
+
+2  Background .......................................................... 3
+   2.1  Large Language Models .......................................... 3
+        2.1.1  Evolution of language models ............................ 3
+        2.1.2  Transformer architecture ................................ 3
+        2.1.3  Emergence and scaling of Large Language Models ........... 4
+        2.1.4  Main capabilities ....................................... 4
+        2.1.5  Limitations of text-only LLMs ........................... 5
+        2.1.6  The need to incorporate visual modality ................. 5
+   2.2  Multimodal Large Language Models ............................... 5
+        2.2.1  Definition and differences from Language Models ......... 5
+        2.2.2  General MLLM architecture ............................... 5
+        2.2.3  Image-Text Processing Flow .............................. 7
+        2.2.4  Main tasks of MLLMs ..................................... 7
+   2.3  How has spatial reasoning been evaluated in MLLMs? ............. 8
+   2.4  Models used in this work ....................................... 9
+        2.4.1  Qwen3.5-9B .............................................. 10
+        2.4.2  InternVL3.5-8B .......................................... 11
+        2.4.3  Gemma-4-E4B-it .......................................... 12
+
+3  Multimodal DecompSR Dataset ......................................... 13
+   3.1  Introduction ................................................... 13
+   3.2  Dataset: DecompSR ............................................. 14
+   3.3  Deep reasoning (n-hop reasoning) .............................. 15
+   3.4  Variants of the original dataset .............................. 16
+        3.4.1  Clean and noisy examples ............................... 16
+        3.4.2  Mixed examples ......................................... 18
+   3.5  Dataset split used ............................................ 18
+   3.6  Proposed multimodal extension ................................. 19
+   3.7  Diagram generation process .................................... 19
+   3.8  Generated visual variants ..................................... 20
+   3.9  Generated textual variants .................................... 22
+
+4  Experimental Design and Results ..................................... 25
+   4.1  Experiment Design ............................................. 25
+        4.1.1  Execution environment and inference engine .............. 25
+        4.1.2  Result reproducibility ................................. 25
+        4.1.3  Dataset and sampling protocol .......................... 26
+        4.1.4  Evaluation metric ...................................... 26
+        4.1.5  Inference protocol ..................................... 26
+        4.1.6  Post-processing and evaluation ......................... 26
+        4.1.7  Configuration of each model ............................ 27
+        4.1.8  Image processing in model evaluation ................... 28
+        4.1.9  Conclusion ............................................. 29
+   4.2  Results ....................................................... 29
+        4.2.1  Dataset representation variants ........................ 29
+        4.2.2  Comparison between visual and textual representations .. 33
+        4.2.3  Examining model behavior with visual aids ............... 34
+        4.2.4  Multimodal input data analysis ......................... 36
+        4.2.5  Evaluating the reasoning models' contribution .......... 37
+   4.3  Discussion .................................................... 40
+
+5  Conclusions and Future Work ......................................... 41
+   5.1  Main Conclusions .............................................. 41
+   5.2  Future Work ................................................... 42
+
+Appendices ............................................................. 43
+A  Prompts Used ....................................................... 43
+   A.1  0-shot Prompt ................................................. 43
+   A.2  5-shot Prompt ................................................. 44
+
+B  Project Goals Document ............................................. 47
+   B.1  Description and objectives .................................... 47
+   B.2  Planning ...................................................... 47
+        B.2.1  Work Breakdown Structure ............................... 48
+        B.2.2  Deliverables and constraints ........................... 49
+   B.3  Work methodology .............................................. 51
+        B.3.1  Development and resources .............................. 51
+        B.3.2  Communication system ................................... 51
+   B.4  Risks and mitigation .......................................... 51
+
+C  Generative AI Use Declaration ...................................... 53
+
+Bibliography ........................................................... 55
+
+
+================================================================================
+LIST OF FIGURES
+================================================================================
+
+3.1  A simple example of a data instance ................................ 15
+3.2  Inference depth based on nhop values. The greater the nhop, the more
+     nodes and relations must be chained to answer the question. ........ 17
+3.3  Comparison between clean and noisy examples. ....................... 18
+3.4  Comparison among three visual variants on the same example. Blue nodes
+     indicate entities that must be queried; blue arrows indicate the
+     spatial direction of the answer. ................................... 21
+3.5  Evolution of graph representations: V1, V2, and V3 versions. ....... 24
+
+4.1  Performance curves of three models for two configurations (0-shot vs. 5-shot). 30
+4.2  Performance curves of three models for textual-modality variants (V1, V2, V3). 31
+4.3  Performance curves of three models for visual-modality variants (V1, V2, V3). 32
+4.4  Performance curves of three models: Text vs Image (T1). ............ 34
+4.5  Performance curves of three models: Effect of image engine (T2). ... 36
+4.6  Performance curves of three models: Multimodal Contribution (T3). .. 38
+4.7  Qwen and Gemma performance curves: Effect of Thinking mode on text
+     and images. ........................................................ 39
+
+B.1  Overall project planning. .......................................... 48
+B.2  Project Gantt diagram. ............................................. 50
+
+
+================================================================================
+LIST OF TABLES
+================================================================================
+
+3.1  Distribution of dataset image resolutions and associated parameters. ... 20
+
+B.1  Time estimate for each work package. ................................ 50
+B.2  Deadline for each deliverable. ...................................... 51
+
+
+================================================================================
+CHAPTER 1
+INTRODUCTION
+================================================================================
+
+Spatial reasoning is a fundamental capacity. For humans, it is an essential
+skill to understand the relative arrangement of elements that allows us to
+interact with, orient ourselves in, and navigate physical environments. In the
+field of Artificial Intelligence, providing machines with this capability is an
+indispensable condition for practical real-world applications. For example,
+physical agents and autonomous robots, grounded on textual and visual data,
+need to orient themselves in physical spaces and manipulate objects.
+Similarly, visual assistance tools for graphical interfaces need to understand
+the spatial topology of on-screen elements. All these applications require
+computational systems to understand the structure of the environment in a
+robust and reliable way.
+
+In Artificial Intelligence, there are several ways to measure and evaluate
+spatial reasoning capability through standardized benchmarks. However, many of
+these tests, especially in the text domain, present ambiguities, heuristic
+shortcuts, or cycles that artificially limit the true difficulty of the
+problem. A reliable benchmark for evaluating deep compositional reasoning is
+the task proposed in the DecompSR dataset, which verifies that inference of
+increasingly long spatial chains (nhop) requires an agent to infer at least the
+minimum spatial location.
+
+When approaching these tasks, a fundamental consideration is the format or
+modality in which information is presented. In humans, when spatial topology
+is presented as a long list of textual rules, cognitive load increases greatly
+and it is very difficult to infer the exact relationship between two distant
+objects. Our visual systems process information holistically: upon observing a
+graphical representation, it is necessary to identify elements visually, to
+identify their relative position in a single glance. With the emergence of
+Multimodal Large Language Models (MLLMs) -- deep neural network systems that
+integrate the processing of artificial intelligence and natural language -- the
+need to investigate how to formalize those spatial tasks in different modalities
+arises. Today, most existing benchmarks are designed solely for text testing,
+and therefore there is a gap in the literature about the performance of
+advanced models when they are extended to the visual domain at that level of
+complexity.
+
+The main goal of this work is to evaluate the capabilities of current MLLMs
+for spatial reasoning and to examine to what extent they reproduce the human
+phenomenon: that they suffer collapse when processing complex text chains and
+that visual modality itself infers topology naturally. For this, from
+DecompSR's text data, a multimodal extension has been developed, generating
+thousands of visual representations (two-dimensional graphs) automatically.
+Using this new environment, the performance of three advanced models has been
+evaluated in different configurations, varying complexity (nhop), including
+different test variants and different levels of visual support.
+
+The results obtained show that, indeed, visual modality gives the reasoner
+greater stability compared to text sequences, which suffer performance collapse
+as spatial complexity grows. Furthermore, it has been observed that MLLMs'
+main bottleneck is not in the reasoning itself, but in the node identification
+and localization phase, an area where adding explicit graphic support
+significantly improves. Additionally, it becomes evident that multimodal
+redundancy (providing text and image simultaneously) is harmful, functioning as
+noise that saturates the description-context model's attention mechanisms.
+Finally, it has been verified that the use of explicit reasoning techniques
+(Thinking mode) is not a universal solution, as it has different effects
+depending on specific architecture.
+
+Consequently, this work demonstrates that MLLMs process spatial topology much
+more efficiently through vision, and lays new foundations about how to present
+data to these artificial intelligence systems, in order to maximize their
+performance.
+
+This document is organized as follows: Chapter 2 discusses the main
+theoretical background about MLLMs and spatial reasoning. In Chapter 3, the
+dataset used and the methodology developed for the multimodal extension of
+DecompSR are described. In Chapter 4, the applied experimental design is
+described and the results are analyzed in depth. Finally, in Chapter 5, the
+main conclusions and possible future research lines are presented.
+
+
+================================================================================
+CHAPTER 2
+BACKGROUND
+================================================================================
+
+This chapter examines the theoretical foundations of the work. First, the
+historical and architectural development of Large Language Models (LLMs) is
+described. Then, the Multimodal Large Language Model (Multimodal Large Language
+Models, MLLM) paradigm is introduced. Their general architecture, main tasks,
+and current limitations will be explained, as well as how spatial reasoning has
+been evaluated. Finally, the three models used in this work are described in
+detail: Qwen3.5-9B [1], InternVL3_5-8B [2], and Gemma-4-E4B-it [3].
+
+2.1  LARGE LANGUAGE MODELS
+
+2.1.1  Evolution of language models
+
+Language models are at the core of artificial intelligence systems for
+understanding and generating text. From early statistical approximations based
+on n-grams to current neural models, the field of language models has undergone
+a radical transformation, driven by the growth in computational power and the
+availability of large-scale training data.
+
+The first recurrent neural networks (Recurrent Neural Network, RNN), and
+subsequently long and short-term memory networks (Long Short-Term Memory, LSTM)
+[4], provided initial approaches to sequence modeling. However, these had
+fundamental limitations, among them the difficulty of parallelizing training,
+vanishing gradients in long sequences [5], and the practical impossibility of
+scaling to millions of parameters [6].
+
+2.1.2  Transformer architecture
+
+A decisive turning point came in 2017, when "Attention Is All You Need" [7] was
+published, in which the Transformer architecture was proposed. Its main
+contribution is multi-head self-attention, a mechanism that allows paying
+attention simultaneously to all other tokens in a sequence for each token, no
+matter the positional distance between them. This resolves the problem of
+vanishing gradients and allows computing in parallel during training.
+
+The Transformer architecture, with its original encoder-decoder formulation,
+surpassed the best translation systems on English-German pairs by more than 2
+BLEU points [7]. This design, combined with its generalization to other domains
+and beyond, ignited an unprecedented wave of innovation in artificial
+intelligence in subsequent years.
+
+An essential component of the architecture is positional encoding, which
+injects information about the order of the input vectors without replacement.
+Modern variants like RoPE (Rotary Position Embedding) [8] have evolved this
+encoding into a rotational encoding, widely used in current LLMs.
+
+2.1.3  Emergence and scaling of Large Language Models
+
+The decoder-only variant of Transformers, which converts text into an
+autoregressive paradigm, became the main paradigm. GPT-3 [6] showed it was
+possible to scale to 175 billion parameters, with Internet self-supervised
+pre-training data, giving the model few-shot learning capabilities without
+task-specific fine-tuning. That scaling achievement (scaling) [9] is the
+hypothesis that says it is the principle that generates emergent capabilities
+[10].
+
+Large-scale language models are pre-trained on massive test datasets by means
+of the language model causal objective, predicting the next token given the
+previous history. Subsequently, instruction fine-tuning techniques and
+Reinforcement Learning with Human Feedback (RLHF) are essential for aligning
+model behavior with user preferences, as popularized with InstructGPT [11, 6].
+
+2.1.4  Main capabilities
+
+Modern LLMs have a remarkably wide range of capabilities. Among the notable
+ones are these:
+
+- Text understanding and generation: document writing, automatic summarization,
+  translation, and paraphrase.
+
+- Reasoning: solving mathematical and logical problems, chain reasoning
+  (Chain of Thought) [12].
+
+- Programming: code generation, analysis, and documentation in multiple
+  programming languages.
+
+- Instruction following: faithful execution of complex tasks specified in
+  natural language.
+
+- In-context learning: adapting to new tasks starting from a few examples
+  included in the prompt itself, without weight updates [6].
+
+2.1.5  Limitations of text-only LLMs
+
+Despite their notable capabilities, text-only LLMs have important structural
+limitations:
+
+- Visual blindness: they cannot directly process images, videos, diagrams, or
+  scanned documents. Any visual information must be converted to text in
+  advance, which brings information loss at various levels.
+
+- Hallucinations: models can generate false content with apparent certainty,
+  and this phenomenon becomes more pronounced when the answers require
+  genuine visual information [13].
+
+- Limited understanding of rich documents: invoices, receipts, graphs, and
+  tables combine text and visual structure, and this cannot be fully transmitted
+  through text alone.
+
+- Spatial reasoning: it is difficult to precisely describe topological and
+  metric relations between objects in images through text.
+
+2.1.6  The need to incorporate visual modality
+
+Visual information is a fundamental perceptual channel of the real world. High
+practical value applications (business document analysis, visual medical
+assistance, autonomous driving, natural interaction with robots) require systems
+capable of understanding and reasoning from both text and images. Those needs
+drove the development of MLLMs, deep neural network systems that integrate
+language and visual processing into a single backbone model [14].
+
+2.2  MULTIMODAL LARGE LANGUAGE MODELS
+
+2.2.1  Definition and differences from Language Models
+
+An MLLM is an artificial intelligence model capable of processing and
+generating information from more than one sensing modality. In this work's
+context, beyond text, the main modality is the image, although the latest
+MLLMs can extend to video and audio [15, 16].
+
+The key functional difference from classical Language Models lies in the input
+processing capability. While a Language Model works exclusively in the discrete
+linguistic token space, an MLLM inserts continuous visual content
+representations, projects these into the language model's embedding space, and
+aligns them with it. This multimodal alignment is the main design challenge of
+MLLMs and a major axis of recent research [15, 14, 17].
+
+2.2.2  General MLLM architecture
+
+The prevailing architecture of modern MLLMs (Unified Embedding Decoder
+Architecture, or unified embedding decoder architecture) consists of three main
+components: vision encoder, multimodal projector, and Large Language Model
+(LLM) [15, 14, 18].
+
+Vision Encoder: The vision encoder is the component responsible for converting
+the input image into a vector-sequence. The main architecture of this component
+is Vision Transformer (ViT), introduced by Dosovitskiy et al. [19]. ViT
+divides the image into fixed-size square patches (typically 14x14 or 16x16
+pixels), projects each patch linearly into a fixed-dimension vector, and
+applies a standard Transformer on the resulting vector-sequence, adding
+positional encodings.
+
+In MLLMs' context, the vision encoder is typically a model pre-trained through
+contrastive-based learning, on large image-text pair datasets, such as CLIP
+[20]. CLIP jointly pre-trained a visual encoder and a text encoder on 400
+million image-description pairs collected from the Internet. This gives the
+visual encoder semantically aligned representations with natural language.
+In more advanced models, such as InternVL3 [2], InternViT-6B is used, a
+6 billion parameter vision encoder, trained specifically to maximize the quality
+of visual representations.
+
+Input resolution, on the other hand, is a critical factor. Classical encoders
+worked with static 224x224 pixel resolution, which limits fine-text recognition
+or high-resolution detail detection capabilities. Modern architectures have
+adopted dynamic high-resolution strategies, which divide the image into tiles
+and process each of them independently, then concatenate the representations
+[15, 21, 22].
+
+Multimodal Projector: The multimodal projector is the alignment module that
+maps the visual vectors corresponding to the vision encoder dimension into the
+LLM's embedding space. Its dimension can be different. The most common
+implementation is a two-layer Multi-Layer Perceptron (MLP) with non-linear
+activation [14]. Work like LLaVA-1.5 [23] showed that this simple MLP
+connector, surprisingly, is effective in data terms, and surpasses more complex
+approaches based on a Perceiver Resampler on many benchmarks [24].
+
+Some advanced models have used more sophisticated projector modules, with
+mechanisms to reduce the number of visual tokens and control computational
+cost. Architectures such as cross-attention, as in Flamingo [15, 24], integrate
+visual tokens into the LLM through cross-attention layers interleaved with
+autoregressive layers, without needing to concatenate as input tokens first.
+
+Large Language Model (LLM): The second component is the Large Language Model,
+which acts as the system backbone. Normally, one starts from a pre-trained LLM
+and fine-tuned on instructions [15, 11]. Receiving the sequence of projected
+visual tokens and text tokens concatenated, the LLM autoregressively generates
+the text response, token by token. The LLM can be frozen during multimodal
+training, to preserve its text capabilities, and all or part of the freezing
+can be removed via Soft Fine Tuning (SFT) [25].
+
+2.2.3  Image-Text Processing Flow
+
+The processing flow of an MLLM with a unified decoder architecture can be
+described following these steps [14, 15]:
+
+1. The input image is divided into fixed-size square patches.
+2. The vision encoder (ViT) processes each patch and generates a feature-vector
+   sequence.
+3. The multimodal projector transforms those vectors into the LLM's embedding
+   space.
+4. The resulting visual embeddings are concatenated with the user's prompt text
+   token embeddings.
+5. The LLM processes the concatenated multimodal sequence through its
+   self-attention layers, and autoregressively generates the text response,
+   token by token.
+
+This flow gives the LLM the opportunity to reason about visual content and text
+together, treating both as part of its own linguistic sequence. This makes text
+transfer to multimodal domains easier [14, 16].
+
+2.2.4  Main tasks of MLLMs
+
+MLLMs are general-purpose models, capable of addressing many tasks that combine
+vision and language.
+
+Visual Question Answering (VQA): Visual Question Answering (VQA): answering
+natural questions about image content. It is the primary evaluation-task of
+most MLLM benchmarks, such as VQAv2, TextVQA, and RealWorldQA [15, 26]. MLLMs
+have shown VQA capabilities, achieving or surpassing the performance of
+enterprise models on many benchmarks [15].
+
+Optical Character Recognition (OCR): Optical Character Recognition (OCR) is
+the capability to detect and transcribe text in images. Modern MLLMs have
+advanced OCR capabilities, both in scene text and document text, evaluated
+with specific benchmarks like OCRBench [15, 27]. High-resolution processing
+design is particularly important for this task, as small text characters require
+high input resolution.
+
+Document Understanding: Document understanding includes extracting and reasoning
+about information from structured documents (invoices, receipts, contracts,
+scientific papers, and tables). DocVQA benchmark [28] is the standard reference
+for this task. The best current MLLMs achieve scores above 94% on DocVQAn,
+reaching near-human level on typical document types [15].
+
+Graph and Diagram Understanding: Statistical graphs, flow diagrams, and
+scientific images combine visual and numeric-information representations with
+text. ChartQA [29] and AI2D [30] benchmarks evaluate models' capability to
+answer questions about content of this type. The latest MLLMs achieve scores
+above 94% on AI2D, demonstrating robust understanding of complex visual
+diagrams [15].
+
+Multimodal reasoning: Multimodal reasoning involves integrating visual and
+textual information, inferring, and applying logic or world knowledge to solve
+complex problems. MMMU (Massive Multidisciplinary Multimodal Understanding) [31]
+benchmark evaluates university-level reasoning in disciplines such as science,
+engineering, humanities, and arts. MathVista [32] evaluates the capability of
+mathematical reasoning in visual contexts. These benchmarks have revealed a
+persistent gap between open-source models and proprietary models, although that
+gap is gradually narrowing.
+
+Current limitations of MLLMs: Despite recent remarkable advances, MLLMs have
+several important limitations that constrain their applicability in production
+environments:
+
+- Visual hallucinations: models can generate descriptions or answers that do
+  not match the visual content of the image, a phenomenon called hallucination
+  or visual confabulation [15, 33].
+
+- Text performance degradation: multimodal training can degrade the underlying
+  LLM's text capabilities, an issue called catastrophic forgetting. Recent
+  work, such as Natural Vision Language Models (NVLM), has shown that a
+  carefully composed training data composition can mitigate or reverse this
+  degradation [15].
+
+- Computational cost: processing high-resolution images generates long
+  visual-token sequences, quadratically increasing attention cost [15, 22].
+
+- Data quality and diversity: the quality and thematic diversity of multimodal
+  training data is more decisive than its raw scale [15].
+
+- Fine visual perception: recognizing small objects, small text, and precise
+  space-relations is still an open challenge in current MLLMs [21, 34].
+
+2.3  HOW HAS SPATIAL REASONING BEEN EVALUATED IN MLLMs?
+
+The rapid advancement of Multimodal Large Language Models (MLLMs) has driven
+the need to develop benchmarks capable of measuring complex processes, beyond
+object recognition. Historically, in the Natural Language Processing (NLP)
+field, benchmarks like ARC-AGI [35] or BIG-Bench [36] drove the area, although
+they often depended on the accuracy of the last answer. The results-based
+approach overlooks whether models truly reason or exploit statistical and
+surface heuristics [37]. In the MLLM context, this problem is further
+compounded, both in text-modality and visual testing.
+
+To mitigate data contamination [38, 39] problems, the community has developed
+evaluation procedures or synthetic paradigms that enable fine control over
+parameters [40]. When evaluating MLLMs, the spatial reasoning area is
+particularly beneficial for evaluating compositional generalization. Spatial
+information, since humans need it as much as physical knowledge [41], entities,
+their spatial relations, and the structures that create them allow building
+ground-truth-driven test scenarios.
+
+Theoretically, spatial reasoning includes understanding of directions,
+positions, and object topologies. The RCC (Region Connection Calculus) and
+foundational work on directional-relation reasoning [42] provide formal bases
+for evaluating how MLLMs interpret space. This capability is essential for
+emulating everyday physical knowledge, "Naive Physics" as Hayes [43] calls it.
+In multimodal systems, this means not only understanding spatial-linguistic
+relations, but properly grounding them in visual space (grounding).
+
+Early works like SCAN benchmark [44] followed sequence-to-sequence evaluation
+to evaluate compositional generalization, and gSCANer's evolution to gSCAN [45],
+a dataset grounded in two-dimensional networks. Those evaluations also tested
+systematicity: models' capability to interpret visual and textual combinations
+they had never seen. Subsequent research [46, 47] focused on productivity by
+evaluating multi-step relational inference (multi-hop), where models need to
+chain multiple spatial representations to conclude a single-scene object
+arrangement.
+
+To achieve true understanding in MLLMs, it is essential to evaluate
+compositionality in its entirety [48, 49]. Hupkes et al.'s framework [50]
+showed this directly: evaluating compositionality in natural language is
+complex because it intertwines semantic factors, proposing PCFG SET as a
+synthetic alternative. Inspired by those decomposition methodologies, the
+latest approaches, grounded in neuro-symbolic methods [51, 52], combine
+the flexibility of large pre-trained models with the robustness of probabilistic
+logic [53].
+
+Thus, evaluating spatial reasoning in MLLMs requires tools operating in zero-
+shot or few-shot configurations, like the DecompSR paradigm for LLMs. The goal
+is to diagnose compositional intrinsic capabilities (systematicity, productivity,
+compositionality) acquired through multimodal pre-training, verify that models
+truly understand the real-world spatial structure, and not just abstract
+correlational patterns.
+
+2.4  MODELS USED IN THIS WORK
+
+In this section, the three MLLMs used in the experimental work are described.
+They are open-source models with published weights. Thanks to this, they can
+be run in conventional computing environments, and the reproducibility of
+experiments is facilitated.
+
+2.4.1  Qwen3.5-9B
+
+Origin and family: The Qwen3.5 series is an evolution of Alibaba Group's Qwen
+team's foundational models [1]. To understand this generation, it is necessary
+to review its foundational model: the Qwen family began as a language model
+(focused solely on text), requiring external adapters to process images
+(modular architecture, such as Qwen-VL).
+
+Starting from the Qwen3 series, the paradigm changed, and a foundational model
+was created, trained at scale on mixed data (text, code, mathematics, images,
+and video). Qwen 3.5 particularly optimizes building agentic systems (systems
+capable of reasoning and acting autonomously).
+
+Within this family, models using Mixture of Experts (MoE) are available in
+massive scale, nearly 400 billion parameters, but there are also more compact
+dense models. In this work, the Qwen3.5-9B variant is used, a nine billion
+parameter dense model, democratizing access to multimodal technology. Moreover,
+it delivers performance not seen in previous models, available in local hardware
+and accessible environments.
+
+Architecture: Qwen3.5-9B's most significant technical departure is abandoning
+the traditional Transformer design, compared to the Qwen-Next architectural
+framework. This framework is built on these technical foundations [1]:
+
+- Gated Attention (Gated DeltaNet): To address the problem of exponential
+  memory consumption in long contexts, the model alternates standard attention
+  layers and Gated Delta Networks. This linear attention alternative allows
+  the context to scale very efficiently in memory, allowing window-token million
+  acceptance without hardware collapse.
+
+- Early Multimodal Fusion: Qwen3.5 does not use separate modules for
+  processing vision and text. A single backbone is used, where visual and
+  text tokens are mixed from the very first layers of the network, obtaining
+  native space and semantic understanding.
+
+- High-Efficiency Tokenizer: The vocabulary is expanded to 250,000 tokens.
+  This significantly increases the compression rate, speeding up reading and
+  generating text in non-English languages and programming languages.
+
+- Multi-Token Generation and FP8 Precision: The architecture allows generating
+  multiple tokens at the same time, improving throughput notably, and the
+  sensitivity layer functions with FP8 optimized precision, significantly
+  reducing latency and activation-memory consumption.
+
+Capabilities and performance: Thanks to the early fusion architecture and
+rigorous pre-training, Qwen3.5-9B demonstrates a remarkable role in building
+agentic systems. Unlike a Chatbot simple, the model has specific capabilities
+for multi-step planning, complex logical reasoning, and calling external tools
+(using code, web search) [1].
+
+Its main capabilities are:
+
+- Advanced visual reasoning: Deep document understanding, robust optical
+  character recognition (OCR), spatial analysis, and GUI interpretation for
+  video and user-interface graphics.
+
+- Extended openness: Robust and efficient support for 201 languages and
+  dialects, surpassing the English-centric approach of previous generations.
+
+- Workflow automation: Thanks to its design, it can be integrated as the
+  "brain" of autonomous digital assistants, combining visual and textual
+  modalities to perform actions in real environments.
+
+2.4.2  InternVL3.5-8B
+
+Origin and family: InternVL3_5 is the latest iteration of the InternVL series
+developed by InternVL Team at Shanghai AI Laboratory, fully open-source [2].
+The family offers a wide size range, from compact models of one billion
+parameters to Mixture of Experts (MoE) architecture models of up to 241 billion
+parameters. In this work, we will examine the InternVL3_5-8B variant, a compact
+dense medium-size model.
+
+Architecture: The architecture maintains the ViT-MLP-LLM modular design
+paradigm. The system consists of a vision encoder, initialized with InternViT-
+300M for efficient operation, connected to a language model initialized with
+Qwen3 series via an MLP projector module. For efficient processing, it
+incorporates the Dynamic High Resolution strategy, giving the ability to examine
+images at high resolution, adapting dynamically to each of its aspects.
+
+Regarding structural design, visual information flow is processed through a
+rigorous spatial compression process in its own three-stage format. Initially,
+the vision encoder processes each image patch, generating 1024 visual token
+representations. Subsequently, those tokens pass through the projector module,
+where a Pixel Shuffle layer is implemented, compressing 1024 tokens to 256
+tokens before transferring to the language model.
+
+Retraining is organized in three main stages:
+
+1. Supervised Fine Tuning (SFT): Uses high-quality multimodal data to develop
+   explicit reasoning (thinking mode) and GUI interaction capabilities.
+
+2. Cascade Reinforcement Learning (Cascade RL): Establishes a two-phase
+   reinforcement learning framework. It begins with an offline phase grounded
+   in Mixed Preference Optimization (MPO) to ensure effective exploration, then
+   continues with an online phase, iteratively refining with GSPO.
+
+3. Visual Consistency Learning (ViCO): Applies visual consistency learning,
+   integrating the visual reasoning director (ViR), and this optimizes the token
+   count in the efficient variant, such as InternVL3.5-Flash [2].
+
+Capabilities and performance: According to evaluations, InternVL3.5-8B achieves
+73.4 MMMU benchmark score. Beyond that understanding metric, compared to
+previous generations in the series, the combined reasoning overall performance
+improves by up to 16% and inference speed increases by up to 4.05x.
+
+For practical applications, the architecture includes native support for
+complex tasks, and is particularly notable for GUI interaction (human-like
+behavior for physical body and robotic agents embodied agents). Also, in terms
+of resources, tests document that its homologous variant (InternVL3.5-Flash)
+compression mechanisms can reduce the number of processed visual tokens by 50,
+while maintaining the efficiency of the baseline model at 100% [2].
+
+2.4.3  Gemma-4-E4B-it
+
+Origin and family: Gemma-4 is the latest generation of Google DeepMind's open
+artificial intelligence models, built on the same research and technology
+foundation that created Gemini-3 [3]. This family is distributed under the
+Apache 2.0 license with commercial permission, having three scaled sizes that
+include different hardware architectures: dense models (31B Dense), mixture
+of experts architectures (26B MoE), and computationally effective models
+(Effective 2B and Effective 4B). In this work, Gemma-4-E4B-it is evaluated,
+a model designed to function on IoT platforms and mobile devices.
+
+Architecture: The E4B variant's architecture is specifically designed for
+computational and memory-efficiency optimization. Systems function with a
+computational budget of four billion effective parameters (Effective 4B),
+and this minimizes RAM memory consumption and maintains battery availability
+in local deployment [3].
+
+At the processing level, the model uses a native multimodal architecture at its
+own origin level, with capabilities to recognize and understand text, images,
+video (allowing variable resolution), and sound, and original audio input
+processing capabilities. To store and examine short context information, they
+manage a wide text window of 128,000 token context, allowing long documents
+or code-based requests to be processed in a single request. Moreover, the base
+network was originally trained in more than 140 languages.
+
+Capabilities and performance: Gemma-4-E4B-it takes all local advanced reasoning
+and offline execution environment in a single model. It functions with zero
+latency integrated with smartphones, ARM architectures (Raspberry Pi), and
+peripheral hardware such as NVIDIA Jetson Orin Nano accelerators [3].
+
+The model's design includes built-in support for agentic workflows, function
+calls, JSON-structured output, and system instruction native processing.
+Regarding code generation capabilities, the variant demonstrates high
+performance in code generation tasks, as well as critical visual tasks such
+as optical character recognition (OCR) and analytical interpretation of graphs
+and diagrams.
+
+
+================================================================================
+CHAPTER 3
+MULTIMODAL DECOMP SR DATASET
+================================================================================
+
+3.1  INTRODUCTION
+
+This work is based on DecompSR: A dataset for decomposed analyses of
+compositional multihop spatial reasoning [54], a benchmark specifically designed
+to evaluate compositional spatial reasoning capabilities in language models.
+Unlike some other datasets focused on overall accuracy or information retrieval,
+DecompSR proposes a controlled environment in which several factors that affect
+model inference reasoning can be systematically varied.
+
+The main goal of this dataset is to measure spatial reasoning. Specifically,
+problems are posed that require multi-step reasoning (in English multi-hop
+reasoning), particularly important in the Large Language Model (LLM) world,
+allowing examination of to what extent models can build consistent internal
+representations and maintain long inference chains as problem complexity grows.
+
+Since the original paper's dataset is only for testing, in this work we do not
+use it solely as a DecompSR test benchmark, but also use it as a multimodal
+experimental environment. Specifically, we have developed code that
+automatically generates visual diagrams associated with each dataset test
+instance, enabling model evaluation and comparison in three different
+configurations:
+
+- Text input.
+- Image input.
+- Text and image multimodal input.
+
+The main motivation behind visual or multimodal extension is this: humans solve
+spatial tasks more easily when they have visual representations. When a diagram
+or image that summarizes the spatial relations of the problem is available, the
+task becomes much simpler intuitively. As the number of involved relations and
+entities increases, the representation that is only textual brings a
+significantly heavier load, while a structurally organized graph representation
+allows ensuring connections while identifying them in a single glance.
+
+Therefore, one of the central objectives of this work is, as humans do, to
+analyze whether current multimodal models can benefit from these types of
+representations, especially in deep compositional reasoning and complex
+inference scenarios.
+
+3.2  DATASET: DECOMP SR
+
+The guarantee of each DecompSR dataset example is the following triplet:
+
+    <d, q, a>
+
+where:
+- d (data) represents a story composed of multiple sentences describing spatial
+  relations between entities,
+- q (question) represents a question about the spatial relation between two
+  specific entities,
+- a (answer) represents the correct answer expressed in spatial direction form.
+
+Additionally, each data point also provides:
+- ID represents the unique identifier of each data instance.
+- original represents the map of each entity's spatial coordinates (e.g.,
+  "XAL": [0, 0]).
+- nhop indicates the number of hops.
+- clean indicates whether the example is clean or noisy.
+- shuffled indicates whether the order of story sentences is random or not.
+
+Possible spatial relations are within the set of eight directions:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Each sentence in the story describes the relative position between two entities
+in a two-dimensional plane. To answer the question, the spatial relationship
+between two entities that do not usually appear directly connected needs to be
+inferred, and the model must chain multiple inference steps.
+
+An example of a data instance is the following:
+
+{"ID": "50gZuxLq",
+"data": "1 XIC is placed on the top of XAL.\n",
+"question": "What is the relation of the agent XIC to the agent XAL?",
+"answer": "above",
+"original": {"XAL": [0, 0], "XIC": [0, 1], "XCP": "pseudo_coordinate"},
+"nhop": 1,
+"clean": true,
+"shuffled": false}
+
+In this case, the answer can be deduced from a single sentence. However, as
+the complexity of the problem grows, the answer requires combining many
+intermediate relations.
+
+3.3  DEEP REASONING (N-HOP REASONING)
+
+One of the key elements of the DecompSR dataset is the nhop parameter, which
+also calls deep reasoning or the number of inference hops. This parameter
+controls the minimum number of spatial relations that must be chained to answer
+the question correctly. In this way:
+
+- nhop = 1 implies direct reasoning, where the model does not need more than
+  one step, since a single sentence provides all the information needed to
+  answer the question, see Figure 3.1
+
+- High nhop values require longer inference chains; in Figure 3.2 we can see
+  images of various k sizes
+
+For example, a data instance with nhop = 3 would require inference like this:
+
+    A is to the right of B
+    B is above C
+    C is to the left of D
+
+The dataset used in this work takes the following nhop values:
+
+    k ∈ {1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 20, 50, 100}
+
+Including high values like nhop = 50 and nhop = 100 allows evaluating models'
+performance in deep compositional reasoning scenarios, where maintaining spatial
+consistency becomes much more difficult. Furthermore, the DecompSR dataset
+guarantees that the nhop value is at least the minimum necessary inference path,
+which is particularly valuable as it avoids the ambiguities present in previous
+benchmarks, where alternative paths or cycles could exist, artificially reducing
+the real difficulty of the example.
+
+3.4  VARIANTS OF THE ORIGINAL DATASET
+
+The original dataset offers the opportunity to control several factors that
+affect model reasoning. Among them, two variants are particularly notable in
+this work:
+
+- Cleanliness (clean).
+- Sentence shuffling (shuffled).
+
+3.4.1  Clean and Noisy Examples
+
+The dataset distinguishes between clean (clean) and noisy (noise) examples.
+
+In clean examples, all sentences in the story are necessary or guaranteed to
+correctly infer the answer.
+
+In noise examples, on the other hand, distractors (sentences in space that are
+valid but not guaranteed to be necessary for answering the main question) are
+added. Those sentences include nodes and extra relations that do not participate
+in the minimum necessary inference path to arrive at the answer.
+
+For example:
+
+    A is to the right of B
+    B is above C
+
+Could be extended with the following unguaranteed relations:
+
+    X is to the left of Y
+    T is above U
+
+Those additional relations create valid spatial sub-graphs but are disconnected
+or irrelevant to the question, as illustrated in Figures 3.3a and 3.3b. Adding
+noise gives the opportunity to examine whether models truly reason about the
+information guaranteed to be relevant.
+
+3.4.2  Mixed Examples
+
+Another major variant of the dataset is shuffled, where sentence order in the
+story is changed. Shuffled versions appear with sentences in random order from
+the original sequence. However, the semantic content of the problem remains
+exactly the same. Thanks to this, it can be examined whether models depend on
+the linear order of the text, building their spatial inference.
+
+In this work, shuffled and non-shuffled examples' visual representations are
+identical, since the spatial positions of nodes do not change; only the order
+in which the relations appear described in the text changes.
+
+3.5  DATASET SPLIT USED
+
+To run the experiments, in this work we used the smallest version of DecompSR,
+which has the following distribution:
+
+- 200 test (test) examples for each nhop value
+- 200 training (train) examples for each nhop value
+- 16 validation (val) examples for each nhop value
+
+With 13 levels of inference complexity (nhop) and four main variants:
+- clean shuffled
+- noise shuffled
+- clean non-shuffled
+- noise non-shuffled
+
+Total: 21,632 instances exist. However, following the same methodology as the
+official paper [54], evaluation experiments are conducted on the test set only:
+10,400 instances in total. nhop levels give the opportunity to see how the
+required inference depth evolves as model performance grows.
+
+3.6  PROPOSED MULTIMODAL EXTENSION
+
+The main contribution to the original dataset is the automatic generation of
+visual representations for each test instance. While the DecompSr paper
+provides some illustrative diagrams, it does not offer a full multimodal
+version of the benchmark. Therefore, in this work we have developed code
+capable of automatically generating graph diagrams for all dataset instances.
+
+Each image explicitly shows:
+- Entities as nodes
+- Spatial relations as edges
+- The actual spatial location of entities in two dimensions
+
+The coordinates used to position nodes are not artificially generated, but
+obtained directly from the entities' location information present in the original
+dataset. This ensures that visual diagrams respect the actual spatial structure
+of the text problem.
+
+3.7  DIAGRAM GENERATION PROCESS
+
+The generated visual representations follow graph-based structure, as in the
+diagrams presented in the original paper [54].
+
+It should be noted that, despite there being 21,632 instances total in the
+dataset, only 10,816 images are generated for each variant. This is because,
+as explained in section 3.4.2, shuffled and non-shuffled instances share the
+same visual representation (node positions do not change), so the total count
+is halved. Additionally, 5,200 of those images are used, from the test set only.
+
+As can be seen in the table (see Figure 3.1), image resolution and graphical
+element size are not fixed; rather, a spatial and dynamic scaling is applied
+based on k (nhop) values (clean or noisy data condition). k values specify the
+graph's complexity: the larger k is, the greater the number of entities (nodes)
+and relations (edges) extracted from the test.
+
+If a static resolution and size for all images were used, two main visual
+problems would arise: in graphs with small k, a few nodes would be lost in a
+large space visually; and in those with large k (k = 50 or k = 100), the
+clutter would be massive, elements would overlap each other. To avoid this,
+image dimensions (resolution) are increased as k grows, and at the same time
+node size, edge thickness, and font size decrease. Moreover, in noise condition
+there are more distractor nodes, so larger resolution is required (e.g.,
+1236 x 1228 pixel for k = 50 noise case, compared to 864 x 859 pixel for
+k = 50 clean case).
+
+Mathematically speaking, reducing proportionally to a fixed resolution might
+be possible, but there is one physical limitation: the number of pixels and
+the readability of the text. If nodes become remarkably small in k-large graphs,
+the internal texts would become non-screen-pixel lines (making them blurry and
+making the image fuzzy). Therefore, in high-complexity cases, it is essential
+to increase the resolution; thus, fewer physical pixels are obtained, and even
+though nodes are proportionally small in the image, the internal text remains
+readable.
+
+Finally, it should be noted that the exact values of scaling (table resolutions,
+node sizes, or edge thicknesses) have been empirically and heuristically
+determined. No fixed mathematical formula was used; rather, to optimize the
+visual representation for each k value, graphical samples of each k were
+visually examined and adjusted. The sole goal of this empirical adjustment is
+to ensure that, whatever the graph density, the separation between elements
+is maintained and all information is clear and understandable to the human eye.
+
+Table 3.1: Distribution of dataset image resolutions and associated parameters.
+
+Resolution (pixels)  | Image count  | Example pattern (k values)
+---------------------|--------------|----------------------------
+678 x 674            | 5,408 (50.0%)| k1, k2, k3, k4, k5, k6, k7, k8
+771 x 766            | 3,328 (30.8%)| k6, k7, k8, k9, k10, k20 (clean)
+1236 x 1228          | 416 (3.8%)   | k50 (noise)
+957 x 951            | 416 (3.8%)   | k20 (noise)
+864 x 859            | 416 (3.8%)   | k50 (clean)
+2166 x 2152          | 416 (3.8%)   | k100 (noise)
+1608 x 1598          | 416 (3.8%)   | k100 (clean)
+Total                | 10,816 (100%)|
+
+3.8  GENERATED VISUAL VARIANTS
+
+Models need to solve two main problems in this task: node identification and
+topological relation reasoning. To examine how models perform on both
+capabilities, two visual variants with different levels of visual support are
+generated.
+
+"Relation" variant: The objective of this variant is to provide node
+identification in advance, examining how models perform topological relation
+reasoning in isolation. For this, the two entities involved in the question are
+highlighted in blue. Two sub-variants are distinguished:
+
+- With arrows: a blue arrow is added between blue nodes, explicitly indicating
+  the spatial direction of the relation.
+- Without arrows: the guaranteed nodes are highlighted in blue, but no explicit
+  information about the spatial direction of the relation is provided.
+
+The first sub-variant provides the greatest visual aid, and has the goal of
+examining to what extent spatial reasoning can be facilitated. The second, on
+the other hand, provides partial aid, leaving the relation inference to the
+model.
+
+"Baseline" variant: In this variant, all nodes are depicted in the same color,
+orange. This configuration does not provide any explicit hint about the entities
+linked to the question, and reproduces the original version of DecompSR. In
+this case, models must perform both node identification and topological relation
+reasoning. Thus, all nodes appearing in the entire story provide the same level
+of information, without any visual hint added.
+
+3.9  GENERATED TEXTUAL VARIANTS
+
+In addition to visual variants, we have also generated different textual
+representations (see Figure 3.5) with the goal of examining how different
+entity representation strategies affect model behavior.
+
+V1: original names: The V1 version maintains the original text representation
+present in the DecompSR dataset.
+
+Entity names are maintained without changes, using abstract identifiers, like:
+    XAL
+    XIC
+    XCP
+
+This version acts as the main test baseline.
+
+V2: global entity mapping: The V2 version uses a global dictionary of
+correspondences between entities and numeric identifiers.
+
+For example:
+    XAL(15)
+
+In this version, the XAL node appears in all data instances, and will always
+have number 15 afterwards, and instead of the node's abstract entity name in
+its visual diagram it will have a numeric identifier. The purpose of this
+representation is to examine whether changes made to entity identifiers affect
+model reasoning. Instead of using a random replacement, we also decided to
+preserve the original name, so as not to excessively change the dataset's
+test structure and to have greater experimental comparability.
+
+V3: per-story numbering: The V3 version is virtually the same as V2, but
+completely changes the numbering strategy. In this version, each individual
+story (or data instance) uses its own numbering strategy. In this representation,
+nodes corresponding to the main guaranteed inference path are numbered first,
+following the ordering guaranteed for answering the question. Afterwards, nodes
+associated with distractor (noise) instances are numbered, of course. In this
+way, the arbitrariness of the number assignment stops completely, and the
+models partially convey structural information about the relation guaranteed
+in the problem. This type of representation gives the opportunity to examine
+whether some implicit regularities can facilitate multimodal model reasoning.
+
+
+================================================================================
+CHAPTER 4
+EXPERIMENTAL DESIGN AND RESULTS
+================================================================================
+
+In this chapter, the experimental design of the work and the results obtained
+are explained. Specifically, in the first section the experiment design will be
+described, and then the results of the experiments done will be presented and
+analyzed.
+
+4.1  EXPERIMENT DESIGN
+
+The code that performs all the experiments shares a common base structure.
+This describes the entire experiment pipeline. The model used, the input
+modality, or the inference strategy each time are the same. We have applied
+this homogeneity, and thus, any difference observed in results is solely due
+to controlled experimental variables, not implementation inconsistencies.
+Therefore, our results are due to models, modality, and prompting approach,
+not implementation inconsistencies.
+
+4.1.1  Execution Environment and Inference Engine
+
+All experiments have used vLLM as the inference engine, and models are loaded
+on it with BFloat16 precision. We chose this data type to significantly reduce
+GPU memory consumption compared to FP32. In all cases, GPU memory was
+configured at 90%, leaving a safety margin for the operating system and CUDA
+drivers. In all experiments, the maximum context length was fixed at 8,192
+tokens, and this value includes both the input prompt and the generated response.
+
+4.1.2  Result Reproducibility
+
+To ensure experiment reproducibility and completely eliminate generation-process
+randomness, we used greedy decoding. This approach blocks the model's
+generation capability, ensuring it always selects the most likely response
+before a given command. Eliminating any chance factor, in each execution the
+model will generate exactly the same text, ensuring that obtained accuracy tasks
+are real and that the experiment can be replicated exactly.
+
+4.1.3  Dataset and Sampling Protocol
+
+Our dataset is stored in JSONL format, and processed in streaming mode, that
+is, line-by-line. For each instance, we assigned two labels indicating the
+data partition it belongs to: train for the training set, test for the test set,
+and val for the validation set. Additionally, for each data instance, we
+assigned a global node mapping dictionary (V2 and V3 text variants) and the
+dataset diagram's reference path.
+
+For evaluation, analysis was limited to the test (test) split only, and
+instances marked as clean and non-random (non shuffled) only are selected.
+This choice is based on the model's standard performance in the standard test
+structure, and shuffled examples do not cause any semantic change from the
+original random ordering they have. In the same way, this selection itself
+helps ensure that the sample cannot be overly smoothed for each complexity
+level. Therefore, we used 2,600 of the test set's 10,400 instances for
+evaluation, 200 for each k hop count.
+
+4.1.4  Evaluation Metric
+
+We used accuracy as the evaluation metric. Since the task is a closed and
+deterministic classification, there is no partial accuracy; the model's
+prediction must come from one of the eight directions, or it is wrong.
+Since all directions have the same logical weight, accuracy reflects exactly
+how the model's reasoning capacity degrades as graph complexity (k values)
+grows in an accurate and intuitive way.
+
+4.1.5  Inference Protocol
+
+No separate system prompt is fed to the model's input (system prompt). All
+task instructions are included in the first and only user turn of the
+conversation. The static block of instructions is the same for all samples,
+and describes the nature of the task, explicitly listing the eight valid
+spatial relations. These spatial relations provide references to clock-face
+disambiguation mappings for cardinal direction mappings. The static block also
+describes the response format a model must follow, which requires the final
+answer to take the form ###Answer:. This convention establishes the following
+extraction system. After the static block, each instance's dynamic data is
+added: the test story, history text, or in the image case, the image and
+the question. The complete 0-shot prompt can be seen in Appendix A.1.
+
+4.1.6  Post-Processing and Evaluation
+
+Once the model returns output, first the reasoning block is removed, since some
+models can give the final answer before a <think> tag. We then apply a cascade
+of three irregular expression patterns on the obtained text, in decreasing
+priority order:
+
+1. Canonical pattern: the expression looking for the exact ###Answer:<label>
+   structure.
+2. Label before marker: the expression covering the case where the label
+   appears before the marker.
+3. Last fallback (when the keyword is missing): the expression applied when the
+   model generates ### but leaves the word Answer out.
+
+If none of the patterns produces a match, the prediction is logged as an error,
+thus ensuring code operation without failures.
+
+The extracted string is normalized to lowercase and spurious punctuation is
+removed. Then, a semantic equivalence dictionary is applied. Through this
+dictionary, alternative expressions language models typically use to describe
+diagonal relations are aligned with the dataset's canonical vocabulary:
+- above right, right above → upper-right
+- above left, left above → upper-left
+- below right, right below → lower-right
+- below left, left below → lower-left
+
+This mapping is necessary because language models tend to express diagonal
+relations naturally, combining the words above/below with left or right. In
+our dataset, we use the upper-/lower- prefix. Without this normalization, we
+would penalize spatially correct answers, so models would be penalized without
+reasoning. Finally, the normalized prediction is compared with the exact correct
+answer for that instance, and accuracy is calculated for each k value.
+
+4.1.7  Configuration of Each Model
+
+Although the experiment logic, post-processing, and evaluation are all common,
+the three models evaluated have different tokenization contexts, and those
+have required custom implementations for each. These differences are not
+the result of experiment design decisions, but only a consequence of the
+uniqueness of each family needed to ensure proper code functioning.
+
+Qwen3.5-9B: This model manages text and images from a centralized tool. To
+provide a method before reasoning (Thinking) mode, we disabled that option for
+all experiments except Thinking-mode evaluation. Moreover, to achieve greater
+safety, we added a filter that removes any trace of internal reasoning that
+the model can include in the response. Its size being such, its workload must
+be distributed across GPU graphics cards. We also had to apply a compatibility
+adjustment to prevent the system from failing in complex or visual tests.
+
+InternVL3.5-8B: This is the most untypical model in initial setup. To ensure
+that the system can detect where images start and end in the text, we had to
+use a traditional reading component and a custom model, since even the
+default fast version does not make this distinction necessary. Unlike previous
+models, since the reasoning capability is not managed, it does not need to be
+disabled, as it does not include this option by default. With a similar size
+to Qwen's, in a single GPU card it cannot function better, though, certainly
+its memory management has benefited it.
+
+Gemma-4-E4B-it: Setup is the same as Qwen. It also manages text and images
+together. A notable difference is that it has been shown to be almost fully
+compatible with standard computing. Therefore, we did not need to apply Qwen's
+block-skipping and only applied extra safety partitions. We also ran this on
+a single GPU card. Although it is a very expert-model family, it uses a
+Mixture of Experts (MoE in English) system. This means that it does not need
+to have all expertise available at the same time, but only activates and uses
+the specific part of each instance to be processed, and this significantly
+reduces its memory consumption.
+
+4.1.8  Image Processing in Model Evaluation
+
+In this work, the internal behavior of multimodal models has been examined in
+detail during the inference phase, to understand how images transform before
+models process them. This process is critical, as it determines how "vision"
+works in multimodal models (MLLMs) in precise terms for evaluating spatial
+reasoning capability [16]. Three different architectures are compared:
+Qwen3.5-9B [1], InternVL3.5-8B [2], and Gemma-4-E4B-it [3]. For each of them,
+the image processor's output is examined, both from different images and from
+the structure of tensors generated from k parameter values.
+
+Qwen3.5-9B:
+In the case of Qwen3.5-9B, the image pre-processing converts each input into a
+pixel_values set, a variable-shape form according to the input evaluation. This
+technique is common in models that want to maintain visual fidelity without
+losing information through aggressive scaling [21]. Specifically:
+
+- Images are projected into two-dimensional tensors of (H', W') form, where
+  both dimensions grow proportionally.
+- The pixel range is normalized to [-1, 1].
+- All samples share a fixed second dimension of 1536, and the first changes,
+  suggesting dynamic scaling management.
+
+This behavior indicates that the model works with a type of flattened visual
+embedding representation, which converts the image into a long visual-token
+sequence. This approach allows achieving higher granularity in spatial reasoning
+tasks [54]. Moreover, the presence of tensors like image_grid_thw reinforces
+the idea of spatially structured coding.
+
+InternVL3.5-8B:
+InternVL3.5-8B uses a GotOcr2ImageProcessor, applying standard transformer
+visual normalization [19]:
+
+- All images are resized to 448 x 448, the standard size for CLIP-like
+  architecture efficiency and accuracy [20].
+- ImageNet standard normalization is applied.
+- The output is a fixed-format tensor of (1, 3, 448, 448).
+
+This design simplifies processing, but may limit multimodal mode performance
+for tasks like OCR discussed in the literature, and may limit recognition of
+small full texts or detecting fine high-resolution details, if tiling techniques
+are not used [27, 28].
+
+Gemma-4-E4B-it:
+In the case of Gemma-4-E4B-it, image processing is notable for specialization
+in multimodal integration [3]:
+
+- The image becomes a fixed-dimension visual-token sequence of (1, 2520, 768).
+- Explicit position representation is inserted via image_position_ids,
+  improving position accuracy in long sequences similar to the use of
+  rotary embeddings [8].
+
+This approach suggests a scheme of explicit spatial tokenization, seeking
+greater coherence in alignment between textual and visual modalities [25].
+
+4.1.9  Conclusion
+
+Overall, the models present divergent strategies, which characterize them as
+State of the Art: while some favor dynamic scaling flexibility (Qwen3.5), others
+prioritize the robustness of fixed-size normalization (InternVL3.5) or native
+positional token integration (Gemma-4). These design decisions have direct
+impact in efficiency and computational performance, but they also lead models
+to tend to have visual hallucinations in complex scene interpretation [33, 13].
+
+4.2  RESULTS
+
+4.2.1  Dataset Representation Variants
+
+In this section, the effect of different ways of expressing input information
+on model performance is examined. The main goal is to identify the most robust
+and efficient configuration, both for the prompting strategy and to identify the
+dataset representation variants. Once identified, they will be adopted and
+considered as baseline for subsequent experiments.
+
+Inference strategies: 0-shot vs 5-shot: Before evaluating test representation
+variants, it is necessary to establish the correct prompting strategy. For this,
+whether models benefit from in-context learning is evaluated, comparing two
+configurations in text modality:
+
+- 0-shot configuration: The model processes the task with only the system's
+  general instruction and the evaluation instance data (history and question).
+  The model should rely solely on its own inherent capability to follow
+  instructions.
+
+- 5-shot configuration: Before presenting the evaluation instance, five examples
+  extracted from the training set are inserted in conversation history. Those
+  examples take the form of previous conversation turns between the user and
+  the model. The complete message sequence used in this configuration is
+  recorded in Appendix A.2.
+
+The empirical analysis of these strategies (see Figure 3.1) reveals a
+counter-intuitive phenomenon. Not only do context examples (5-shot) not improve
+model accuracy, but they generally degrade Qwen and Gemma models overall at
+spatial complexity levels.
+
+Specifically, if the 0-shot configuration Qwen model achieves 85.5% accuracy
+for k = 2, that value drops to 71% in 5-shot configuration. In the Gemma model,
+degradation is even more marked: it drops from 59.5% to 34% for k = 2, and
+when k = 3 the half-accuracy rate is reduced to 24%.
+
+In Qwen and Gemma models, the 5-shot strategy performance curves maintain the
+baseline of 0-shot strategy curves for all k values, resulting in notably lower
+performance. The InternVL model, on the other hand, performs very poorly in both
+configurations, but it is worth saying, it functions worse in 5-shot strategy
+than the best two models. Also, it does not show any benefit from context example
+addition in the 5-shot strategy.
+
+This degradation and stagnation suggests that the length of the context grows
+greatly, models introduce noise and cause degradation in attention. In this way,
+when attention becomes general, models get attached to training-instance specific
+topological paths. 5-shot configurations considerably increase computational
+cost without improving results (or even making them worse), so it is not worth
+using them (or they even harm), and therefore the 0-shot strategy is established
+as standard for all subsequent experiments.
+
+Textual variant analysis: After fixing the 0-shot strategy, we evaluated the
+effect of three textual variants (V1, V2, and V3) in text-only mode, for three
+models.
+
+The three graph results (see Figure 4.2) reveal that changing entity source
+names does not cause any benefit for Qwen models, and the V1, V2, and V3
+variant performance curves are all superimposed for Qwen models, with source
+variant (V1) maintaining a slight advantage or parity at all inference jumps
+(for example, maintaining ~72% at k = 5, alternatives ~72% and even ~75%
+above).
+
+In the InternVL and Gemma cases, the same pattern is identified; all models
+suffer significant performance degradation as k grows (from k = 5 onwards at
+least 30% below), and adding global mappings (V2) or structured numberings (V3)
+does not in any way alleviate that degradation.
+
+Analysis of visual variants on images: Evaluating those variants themselves
+in visual image mode gives more conclusive results. In that modality,
+spatial information is encoded in graph tensors transmitted, and we expected
+structured numberings (V3) to be able to guide model visual attention in the
+inference path.
+
+However, the graphs (see Figure 4.3) show the opposite. In the Qwen model, the
+V3 variant suffers drastic degradation starting from low complexity levels
+(~76.5 at k = 1 initially, well ahead of V1 variant's ~100%). The same
+degradation pattern with V3 is seen in InternVL (already dropping 20 points
+from V1 at k = 1). Gemma is the only model showing some tolerance in visual
+variant attention, demonstrating near parity between V1 and V2, but without
+clearly and consistently showing the advantage that using images would justify.
+
+When numbers are inserted between abstract identifiers, it seems to add a load
+on the tokenizer, without bringing significant semantic value to models in table
+text format.
+
+Conclusion from the baseline configuration: From the experimental data
+presented, it has been proven that entity nomenclature variants (V2 and V3) do
+not significantly improve spatial model reasoning, and in the visual modality
+case, they can lead to very rigid performance degradation.
+
+Therefore, to ensure maximum fidelity to the original dataset and to avoid
+introducing unnecessary noise, all experiments will be done using only V1
+variant (original names) under 0-shot inference configuration.
+
+4.2.2  Comparison Between Visual and Textual Representations
+
+After fixing V1 entity source test variant, this section addresses the first
+main question of the work: evaluating how spatial reasoning capability differs
+between presenting topological information sequentially in natural language and
+above a two-dimensional graph form visual representation. For this, model
+accuracy was measured in test and visual modalities.
+
+Model-by-model comparative analysis: The three graphs obtained (see Figure 4.4)
+show completely different behavior patterns by model family, but lead to the
+same conclusion regarding the image modality's scalability.
+
+Qwen3.5-9B. Qwen's behavior in text modality maintains a distant and stable
+accuracy at short distances. In text-format, models maintain very high accuracy
+at all distances (up to ~60% even at k = 10), even surpassing visual modality
+at some specific points (e.g., ~81.5% in text and ~69% in image at k = 3).
+However, text sequences have a clearly visible linear limit as their natural
+boundary: reaching k = 50 and k = 100 values, the model's performance collapses
+completely, dropping to ~3.5% and ~5% (almost random response, below the
+expected responses). In the visual modality, on the other hand, it processes
+spatial complexity in a remarkably robust way, maintaining performance at
+47.5 - 51.5% in dense networks.
+
+InternVL3.5-8B and Gemma-4-E4B-it. In the cases of InternVL and Gemma, there
+is a drastic gap between text and image from the very first complexity level.
+In text mode, InternVL achieves a very low performance from the very first
+inference: it goes from ~83% at k = 1 to ~36.5% at k = 2, and gradually
+degrades to between 10% and 15% in long networks. Gemma shows rapid degradation,
+from k = 6 onwards dropping below ~30%. However, inserting blank visual
+representations, the two models' performance changes drastically. The accuracy
+curves take on an exponential decrease shape, bringing that horizontal line to
+the floor. InternVL maintains its performance in the ~50%-60% range, orbiting
+~40.5% at the extreme k = 100. In the same way, Gemma maintains in the ~60-70%
+range at medium distances, maintaining ~42% accuracy at the highest tested
+complexity.
+
+Conclusion: Visual modality stability: The key message extracted from this
+comparison is unambiguous: using images gives the reasoner much more stability
+in the spatial domain, as the k number of hops grows. In text mode, models need
+to mentally build and update the relation graph as the premises are read
+sequentially. As the number of hops (k) grows, the load exceeds the model's
+capacity, causing hallucination and topological performance collapse. Visual
+modality, on the other hand, inserts the global spatial structure in the visual
+encoder in a single step. Even though the initial visual extraction may be
+erroneous for qwen at low k values, that representation frees the model from
+maintaining the graph sequentially in working memory. Therefore, topological
+complexity stops being the bottleneck.
+
+4.2.3  Examining Model Behavior with Visual Aids
+
+The previous section proved that visual modality provides greater structural
+stability than text mode as spatial complexity (k) grows. However, evaluating
+a two-dimensional graph form necessarily poses a methodological challenge. To
+solve the visual task, models need to execute a two-phase process correctly.
+
+First, the model must do visual identification (search and localization of the
+two specific nodes queried in a graph with many distractor nodes). Second, once
+localized, it must apply spatial reasoning (calculating the directional relation
+between them). This duality introduces a bias in the evaluation: it is possible
+that a model fails the task not because of spatial reasoning inability, but
+simply because it fails to correctly locate the correct entities in its visual
+attention in a dense environment. To ensure evaluation of true spatial
+capabilities, this experiment examines how model performance changes when
+the identification phase is artificially aided.
+
+Per-model impact analysis: The graphs obtained (see Figure 4.5) clearly show
+that visual identification aid has a true and positive effect on the model's
+accuracy. This confirms that a part of the baseline configuration errors were
+due to visual attention bottleneck, and not logical failures.
+
+Qwen3.5-9B: This model benefits most from visual aid. In the unaided variant,
+its performance already has a notable improvement from the baseline for nearly
+all jumps, especially at certain jumps (e.g., from 69% to 71.5% at k = 3, and
+from 62% to 73.5% at k = 5). Qwen's capability: qwen almost completely
+absorbs graph complexity, with its results scaling across virtually the entire
+spectrum above 75% and maintaining 67% accuracy at k = 100 (the baseline was
+typically blocking at 51.5 - 51.5% in dense networks). This shows that qwen
+has fine directional capability, what remains somewhat out of reach is the way
+it is asked to search for nodes without assistance.
+
+InternVL3.5-8B: Like qwen, InternVL shows gradual progress. Node coloring
+without arrows provides some benefit over the baseline variant, stabilizing the
+curves and sustaining the performance-jump and the remainder, orbiting between
+60% and 70% at most distances and maintaining ~49.5% at the highest tested
+complexity. With identification facilitated, the model concentrates on
+evaluating the relative position between the two nodes present in its image
+tensors, improving directional assessments.
+
+Gemma-4-E4B-it: Gemma's case shows different nuances. The variant with arrows
+gives an initial boost (from ~78% to ~90% at k = 2, above the baseline ~67.5%),
+but at the highest k values (k = 50, 100) the three curves converge. The model
+in this experiment shows a performance very parallel to the baseline image. This
+suggests that its visual attention architecture naturally solves well at sparse
+and medium distances, but saturates directionally in very populated graphs where
+any help is given.
+
+Conclusion: Visual Search Bottleneck: The data collected in this experiment
+validates the main hypothesis: visual node identification functions as a
+bottleneck in the spatial reasoning path. When the "visual search weight" is
+removed (by highlighting nodes explicitly or explicitly marking paths, using
+arrows), models show greater spatial reasoning capability than they intrinsically
+have. Therefore, we cannot give the multimodal model those visual hints to what
+extent it truly understands two-dimensional space. After making a comparison
+with the other two variants, the results tell us that in terms of spatial
+reasoning, the area we use the model, "baseline" variant, without arrows, and
+without coloring nodes involved in the question.
+
+4.2.4  Multimodal Input Data Analysis
+
+In previous experiments, text and visual variants, each on its own side, have
+been evaluated, and we have proven the superiority of visual representation in
+maintaining structural robustness in high-complexity spatial graphs. This
+experiment takes a hybrid approach by evaluating both information sources
+simultaneously. There, both information sources are provided to the model at
+once. The goal is precisely to measure whether providing the test story as a
+visual graph complement creates a synergy that goes beyond purely visual empty
+modality. Or the opposite: whether it creates a harmful redundancy.
+
+Multimodal hybrid implementation: To run the evaluation, the environment had to
+be adapted to the inference engine (vLLM) appropriately. In the blank image
+experiment, models composed a heterogeneous block of list that contained the
+image tensor and a minimal text block, where that list combined the image tensor
+and a minimal text block. In this minimal block, only general instructions and
+the last question are given to the model, but not the test history, so models
+need to read the entire topology from the image. In multimodal mode, on the
+other hand, the image tensor is also passed, but the text block is enriched by
+passing the complete descriptive history. In this way, we require the model's
+cross-attention mechanisms to process the logical sequence of the text and the
+image-spatial representation of the graph simultaneously.
+
+Comparative modality analysis: The three curves (Text, Image, Text + Image)
+simultaneously obtained results are uniformly consistent across all model
+families (see Figure 4.6). Combined modalities do not create any benefit over
+using image alone.
+
+Qwen3.5-9B: After adjusting to the multimodal curve, it is evident that its
+performance at short distances is very high, approaching the text-only variant
+closely, since in that model text-only variant is particularly strong at
+early k values. However, as complexity grows, the hybrid curve is positioned
+close to the baseline, coherently. For example, at k = 50, image mode achieves
+47.5% and drops to 46% combined with text; at k = 100, it fails even more
+dramatically (51.5 vs 42.5). Thus, as spatial complexity grows greatly, text
+insertion causes visual modality performance to degrade significantly.
+
+InternVL3.5-8B: This model shows an even more negative impact on a wider scale.
+While the baseline image modality maintains reasonably robust performance at
+medium distances in the 50-60% range, the multimodal curve suffers drastic
+degradation from the very first inference jump (orbiting around 45% at k = 5).
+At the extreme complexity (k = 100), the test story provided causes the model
+to drop to 31.5%, already losing 10 points over the configuration using only
+the visual graph (~40.5).
+
+Gemma-4-E4B-it: This pattern is also repeated in Gemma architecture.
+Adding the test history causes a moderate degradation. The image maintains
+solid performance for ~75% at k = 5, and the multimodal configuration drops
+to 56%. At the spectrum extreme (k = 100), the difference approaches other
+models (baseline image maintains ~42% and hybrid, about 11 points less, ~31%).
+
+Conclusion: The Harm of Textual Redundancy: The data collected in this
+experiment confirm the hypothesis that descriptive redundancy facilitates
+spatial task resolution with certainty. Practicing shows that, test histories
+play nothing but noise, unnecessary (and also harmful) work load is introduced.
+When the model sequences the entire history as context sequentially, its
+attention mechanisms are saturated and it tries to read the entire context
+sequentially. The model suffers the same collapse experienced in the text-only
+experiments. The text context window saturation leads to divergence with the
+holistic visual directional reasoning extraction, and metrics fall down. And
+it is firmly established that for the many topology inference tasks over graphs,
+the optimal and most robust configuration is to fully base on linguistic
+sequencing and provide visual graph guarantee.
+
+4.2.5  Evaluating the Reasoning Models' Contribution
+
+In previous experiments, models were configured to give direct responses to
+inference without making intermediate reasoning steps. However, some modern
+models include internal reasoning blocks (Chain-of-Thought), trained on
+self-generated responses, sending an inference block before the last answer.
+This experiment evaluates how explicitly activating that implicit reasoning
+affects model performance. We call this mode Thinking mode.
+
+It should be noted that this evaluation type is done only with Qwen3.5-9B and
+Gemma-4-E4B-it models. This decision is not random; these two models natively
+and explicitly configure their reasoning chain between <think>...<\/think>
+tags. Their processor enables the enable_thinking control by default, giving
+the opportunity to compare reasoning and non-reasoning versions of the model
+itself and under the same conditions. In the InternVL case, since this option
+is not given to us, we did not investigate further.
+
+Textual reasoning analysis: The Text + Thinking mode curves, compared to the
+baseline (text only), the two models show completely contrasting trends.
+
+In the case of the Qwen model, the impact is drastically counter-productive
+(see Figure 4.7a). The model needs topological maze help from the text, and
+therefore the reasoning chain of thoughts on the text degrades its accuracy.
+In the baseline, the model maintained support at 72% at k = 5, but activating
+Thinking mode reduces the metric to 37.5%. This exponential degradation is
+larger as complexity grows: at k ≥ 50, Thinking mode literally drops accuracy
+to 0%. This phenomenon is explained through a geometric hallucination loop,
+where the model contaminates each subsequent context with incorrectly inferred
+steps, generating an error-accumulation metagradient.
+
+The Gemma model, on the other hand, shows great robustness in textual reasoning
+(see Figure 4.7b). This architecture shows it can well structure its own
+internal reasoning. With Thinking mode active, Gemma achieves notable
+improvements at most paths. For example, at k = 2, from ~59.5% to 71% gain,
+and at k = 5, from ~33% to ~50%. Only at extreme complexity (k = 100) does
+it start accumulating noise and accuracy from non-reasoning baseline level
+arrives (~15% to ~9%).
+
+Visual reasoning analysis: The behavior of Thinking mode grounded in a graphical
+image representation (Image only + Thinking), dynamics change.
+
+Qwen model's curve shows two distinct phases (see Figure 4.7c). At short
+distances where k ≤ 2, the explicit reasoning introduces a "gain-analysis"
+mode, and this causes accuracy to drop (~90.5% to 76% at k = 2). When initial
+visual impact is required for deductive reasoning (in small graphs, at low k
+values), sorting the text adds noise. However, at extreme complexity (k = 100),
+the reasoning block saves the model from losing in massive networks, surpassing
+the baseline image performance (from 47.5% to ~53% at k = 50).
+
+In the Gemma case (see Figure 4.7d), the gain analysis is more widespread and
+even more solid. With one exception (at k = 1 gaining from ~81% to 90.5%),
+activating the reasoning block overall worsens the curves. For example, at k = 5,
+the accuracy rate drops from ~75% to 67%. Gemma seems to process well visual
+cues, and those make converting to words a flow interrupter.
+
+Conclusion: Reasoning mode model dependency: The experiment results make
+evident that Chain of Thought mechanism is not universal magic for topological
+reasoning. A model's success comes from its architecture -- which is currently
+not a significant structural departure among current MLLMs -- but rather from
+the training process and data used for reasoning training. A model like Gemma
+can greatly improve logical reasoning over test data with Thinking mode, but
+when it needs to describe clear visual data, performance may drop. Qwen, on
+the other hand, suffers hallucination loops in text tests, but can serve as
+assistance in visual representations when not in complex images. Therefore,
+the optimal configuration used by the modality (text or image) and the model
+itself's nature (training) is a balance.
+
+4.3  DISCUSSION
+
+The experiments conducted in this work have left several significant conclusions
+regarding spatial reasoning and topological information processing:
+
+- Visual modality stability in spatial reasoning: The results clearly show that
+  visual modality is often more stable for spatial reasoning compared to
+  text-only sequences. As graph complexity and the number of nodes (k) grow,
+  linguistic sequences suffer performance collapse, while visual representations
+  efficiently absorb complexity growth and maintain accuracy much better.
+
+- Visual identification bottleneck: When processing visual information, models
+  have significant difficulty finding and identifying the two nodes specified in
+  the question. In experiments, identifying artificially this eases (e.g.,
+  marking paths with arrows), results improve significantly. This proves that
+  there is a major limit in visual attention, even beyond implicitly inferred
+  spatial reasoning capabilities.
+
+- Harmful effect of multimodal input redundancy: Visual representations adding
+  test history to them do not bring synergy or benefit. Even more, using both
+  modalities simultaneously worsens results, especially for large k values.
+  The descriptive context functions as noise that saturates model attention
+  mechanisms, and blocks the holistic spatial direction extraction that blank
+  images provide.
+
+- Different reasoning-mode contributions by model type: Models needing to
+  explicitly form reasoning (Chain of Thought or Thinking mode) do not
+  universally improve in test or image domains; results depend precisely on
+  architecture and training. In the case of Qwen models, text-based reasoning
+  increases hallucinations and does not go missing in visual representations
+  in many-node graphs. Gemma, on the other hand, shows an alternate behavior:
+  with test data, logical reasoning significantly improves, but when needing
+  to describe clear visual data, overall performance decreases. Therefore,
+  reasoning is not an absolute solution, but a variant to be adjusted according
+  to the input modality and the model's nature.
+
+
+================================================================================
+CHAPTER 5
+CONCLUSIONS AND FUTURE WORK
+================================================================================
+
+The main goal of this work was to evaluate the spatial and topological
+information processing capabilities of Multimodal Large Language Models
+(MLLMs). For this, text and image modalities, their combinations, and
+internal reasoning mechanisms (Chain of Thought) on topological networks were
+examined. This section summarizes the main research conclusions and proposes
+future research directions.
+
+5.1  MAIN CONCLUSIONS
+
+The experiments performed and the results obtained have left several significant
+findings about the functioning of these models:
+
+- Superiority and stability of visual representation: For spatial reasoning,
+  using images has proven to be much more stable and efficient compared to
+  text-only sequences. As graph complexity and the number of nodes (k) grow,
+  natural language sequences impose cognitive limits on models and performance
+  collapses. Visual representations, on the other hand, offer the opportunity
+  to process global spatial structure in a single step, maintaining accuracy
+  much better.
+
+- Visual attention bottleneck (Visual Bottleneck): Many model failures do not
+  come from a lack of logical spatial reasoning, but simply from the inability
+  to find and identify specific nodes in a dense environment. When identification
+  is artificially eased (e.g., marking entities with arrows or colors),
+  model performance significantly improves. This shows that visual
+  identification is one of the guaranteed limits of spatial task performance.
+
+- Harm caused by multimodal context noise: Adding test history sequentially to
+  visual representations did not create the expected synergy. Rather, this
+  redundancy introduces noise and worsens performance, especially in large k
+  networks. Tests function as noise, saturating model attention mechanisms and
+  blocking the holistic direction extraction that images provide.
+
+- Differential reasoning-mode impact (Thinking) and model dependency:
+  Models needing explicit internal reasoning (Chain of Thought or Thinking mode)
+  do not universally improve in test or image domains; results depend precisely
+  on architecture and training. In the case of Qwen models, text reasoning
+  increases hallucinations and degrades significantly in visual representations,
+  but aids in complex images; Gemma, on the other hand, shows opposite behavior:
+  it improves with test data but degrades with blank images.
+
+5.2  FUTURE WORK
+
+The results obtained and limits identified in this research open new paths for
+improving spatial reasoning in multimodal language models. The following
+research directions that can be addressed in the future are mentioned:
+
+- Improving visual attention mechanisms (Visual Grounding): As confirmed in
+  this work, visual identification is a reliable bottleneck. Future work can
+  investigate new techniques to drive visual attention, models autonomously
+  and precisely locating specific entities in a dense environment, without
+  requiring artificial assistance (arrows or colors).
+
+- Comparison with larger proprietary models: This research was conducted with
+  open models like Qwen, InternVL, and Gemma. It would be interesting to apply
+  the same evaluation framework to commercially available closed models (e.g.,
+  GPT-4o, Claude 3.5 Sonnet, or Gemini 1.5 Pro). This would allow examining
+  whether the identified limits (such as the test-redundancy harm) are universal
+  architectural problems in multimodal models, or are smoothed in large models.
+
+- Fine-Tuning or Alignment (Alignment) to achieve multimodal synergy: As text
+  and image use has decreased performance, future work could direct model
+  fine-tuning so they process text and image as a complementary whole, instead
+  of each becoming the other's noise. The goal would be for models to be
+  trained to process text and image as complementary, not becoming noise to
+  each other.
+
+- Evaluation in three-dimensional spaces and dynamic environments: This research
+  is grounded in static two-dimensional graphs. A logical next step would be to
+  evaluate model reasoning capability in three-dimensional environments or in
+  dynamic video environments (where entities' topology and positions change
+  over time).
+
+- Advanced Prompt Engineering techniques for spatial tasks: Since standard
+  Chain of Thought mechanism has given variable results, future work can
+  investigate newly structured instructions designed solely for spatial and
+  topological reasoning, to direct models to avoid spatial hallucinations.
+
+
+================================================================================
+APPENDIX A
+PROMPTS USED
+================================================================================
+
+A.1  0-SHOT PROMPT
+
+{
+"id": "{line['ID']}",
+"messages": [
+{
+"role": "user",
+"content": "Given a story about spatial relations among objects,
+answer the relation between two queried objects. Possible relations are:
+above, below, left, right, upper-left, upper-right, lower-left, and
+lower-right. If a sentence in the story is describing clock-wise
+information, then 12 denotes above, 1 and 2 denote upper-right,
+3 denotes right, 4 and 5 denote lower-right, 6 denotes below,
+7 and 8 denote lower-left, 9 denotes left, 10 and 11 denote
+upper-left. If the sentence is describing cardinal directions,
+then north denotes above, east denotes right, south denotes below,
+and west denotes left.
+
+Answer the question and provide the final answer in the form:
+'### Answer:'
+
+Story:
+{line['data'].replace('\n','\n')}
+
+{line['question'].replace('\n','\n')}"
+}
+]
+}
+
+A.2  5-SHOT PROMPT
+
+{
+"id": "{line['ID']}",
+"messages": [
+
+{
+  "role": "user",
+  "content": "Given a story about spatial relations among objects,
+
+answer the relation between two queried objects. Possible relations are:
+above, below, left, right, upper-left, upper-right, lower-left,
+and lower-right. If a sentence in the story is describing clock-wise
+information, then 12 denotes above, 1 and 2 denote upper-right,
+3 denotes right, 4 and 5 denote lower-right, 6 denotes below,
+7 and 8 denote lower-left, 9 denotes left, 10 and 11 denote
+upper-left. If the sentence is describing cardinal directions,
+then north denotes above, east denotes right, south denotes below,
+and west denotes left.
+
+Answer the question and provide the final answer in the form:
+'### Answer:'
+
+Story:
+1 XU is to the right and below XJX at an angle of about 45 degrees.
+
+What is the relation of the agent XU to the agent XJX?"
+},
+{
+"role": "assistant",
+"content": "### Answer: lower-right"
+},
+
+{
+  "role": "user",
+  "content": "Story:
+
+1 XEX is to the bottom right of XEM.
+2 XFR is positioned up and to the right of XEM.
+3 XEX is to the left of XJM with a small gap between them.
+
+What is the relation of the agent XJM to the agent XFR?"
+},
+{
+"role": "assistant",
+"content": "### Answer: lower-right"
+},
+
+{
+  "role": "user",
+  "content": "Story:
+
+1 XAV is positioned right to XH.
+2 XH is on the right and XDC is on the left.
+3 XAE and XJT are vertical and XAE is below XJT.
+4 XDC presents over XJT.
+5 XEG is sitting at the 6:00 position to XAE.
+
+What is the relation of the agent XAV to the agent XEG?"
+},
+{
+"role": "assistant",
+"content": "### Answer: upper-right"
+},
+
+{
+  "role": "user",
+  "content": "Story:
+
+1 The object labeled XBK is positioned to the right of the object
+labeled XGX.
+2 XDT is over XGX.
+3 XIC is below XDT and to the left of XDT.
+4 XIC and XBD are in a vertical line with XIC on top.
+5 XBD is south east of XFT.
+6 If XFT is the center of a clock face, XDV is located between 7 and 8.
+7 XDV is positioned below XFY.
+
+What is the relation of the agent XFY to the agent XBK?"
+},
+{
+"role": "assistant",
+"content": "### Answer: left"
+},
+
+{
+  "role": "user",
+  "content": "Story:
+
+1 XJV and XEJ are horizontal and XJV is to the left of XEJ.
+2 XJV is directly north east of XEX.
+3 XEX is to the right of XDU horizontally.
+4 XDU and XCF are vertical and XDU is above XCF.
+5 XQ is on the left side and above XCF.
+6 XQ and XGQ are side by side with XQ to the right and XGQ to the left.
+7 XGQ is over there and XIY is directly above it.
+8 The object XIY and XDV are there. The object XIY is below and
+slightly to the right of the object XDV.
+9 XCN is at a 45 degree angle to XDV, in the lower lefthand corner.
+
+What is the relation of the agent XCN to the agent XEJ?"
+},
+{
+"role": "assistant",
+"content": "### Answer: left"
+},
+
+{
+  "role": "user",
+  "content": "Story:
+
+{line['data'].replace('\n','\n')}
+
+{line['question'].replace('\n','\n')}"
+}
+
+]
+}
+
+
+================================================================================
+APPENDIX B
+PROJECT GOALS DOCUMENT
+================================================================================
+
+In this appendix, the project planning is presented, including the general
+objectives, task breakdown into work packages, time estimates, and the Gantt
+diagram. In addition, the work methodology followed and the identified risks
+are specified, together with avoidance strategies.
+
+B.1  DESCRIPTION AND OBJECTIVES
+
+Spatial reasoning is one of the key evaluation areas of Multimodal Large
+Language Model (MLLM) assessment, as these models' behavior when the complexity
+of spatial relations between objects (above, below, left, right...) grows poses
+an open question: whether they actually perform complex spatial reasoning or
+only statistical surface models. The main objective of this project is to
+systematically evaluate the depth and limits of MLLMs' multi-hop spatial
+reasoning capabilities. For this, the k variable (nhop) representing the
+number of hops is used to scale complexity, examining the effects of test and
+visual modalities and the effects of thinking mode, identifying model
+weaknesses and strengths.
+
+B.2  PLANNING
+
+To ensure the project's success and to be able to fulfill the established
+objectives, it is essential to have good planning. In this chapter, the
+planning designed is described, where the work breakdown, time management,
+project limits, necessary resources, and risk analysis are explained.
+
+B.2.1  Work Breakdown Structure
+
+The Work Breakdown Structure (WBS) diagram is an essential tool for planning
+project management, as it helps to distribute the work to be done into work
+packages. The WBS diagram relevant to this project is presented in Figure B.1.
+
+Work packages are divided into five sections: management, information
+collection, technical preparation, project development, and documentation.
+
+Management: In this section, project development is planned and monitored.
+For this, two work packages are defined to manage the project:
+
+- Planning: Consists of doing project planning. Among others, defining tasks
+  and their timelines, specifying the work methodology, and managing risks.
+
+- Monitoring and control: Its goal is to ensure the project advances efficiently
+  and that established milestones are met.
+
+Information collection: In this section, tasks like searching for field
+information, identifying reliable resources, and selecting the tools and
+technologies to be used in subsequent phases are included. Establishing a solid
+knowledge base for project development is the goal.
+
+Technical preparation: In this section, actions to adapt to the project's
+technical environment are included. This is the foundational work to be done
+before starting experiments. Two work packages are defined:
+
+- Model (familiarization): Consists of examining Qwen3.5-9B, InternVL3.5-8B,
+  and Gemma-4-E4B-it models and learning to use them.
+
+- Dataset examination: This work package consists of examining the DecompSR
+  dataset, and properly preparing data for subsequent experiments.
+
+Project development: In this branch, all tasks to be completed for
+experimentation are included, among others, experiment design, implementation,
+and results analysis.
+
+- Experiment design: This work package consists of designing the experiments
+  to be done once the fundamentals are defined.
+
+- Experiment implementation: Consists of all tasks linked to the
+  implementation of the designed experiments.
+
+- Results analysis: Consists of collecting experiment results and analyzing
+  them to draw conclusions.
+
+Documentation: In this section, work toward creating the project thesis and
+preparing the defense is managed.
+
+- Thesis: Consists of all tasks linked to writing the thesis. Its result is
+  the document that contains the details of the project's development.
+
+- Presentation: All tasks linked to the preparation for the project defense
+  are included in this work package. Its goal is to clearly and organized
+  present the thesis's main ideas.
+
+B.2.1.1  Time Management
+
+Time management is essential for planning and executing any project, as it
+allows fulfilling established limits and achieving the proposed objectives.
+In this case, the project must be completed in about 300 hours. To define
+the hours dedicated to each stage, the Gantt diagram and hours table that
+specify each section of work packages must be completed.
+
+The Gantt diagram in Figure B.2 captures the duration of each project work
+package and interdependencies with other packages. In it, it can be seen that
+information collection, project development packages are completed in a quite
+sequential way. Moreover, work monitoring and control is done throughout the
+project.
+
+The project hours table appears in Table B.1. In it, the estimated hours
+dedicated to each work package in the work breakdown are described. Together
+with this, the total number of hours to be dedicated to each section appears.
+It can be seen from the table that most importance is given to project
+development and documentation, each requiring about 85 hours. Adding the rest
+of the sections' hours, a total of 300 hours to be fulfilled by the Bachelor's
+Thesis in total is obtained.
+
+Table B.1: Time estimate for each work package.
+
+Work Package                         | Estimate (hours)
+-------------------------------------|------------------
+Planning                             | 20
+Monitoring and control               | 20
+Project management                   | 40
+Information collection               | 40
+Dataset examination                  | 15
+Model familiarization                | 35
+Technical preparation                | 50
+Experiment design                    | 15
+Experiment implementation            | 55
+Results analysis                     | 15
+Project development                  | 85
+Thesis                               | 70
+Presentation                         | 15
+Documentation                        | 85
+Total                                | 300
+
+B.2.2  Deliverables and Constraints
+
+The Bachelor's Thesis has two main deliverables, the thesis and the defense,
+and each has a submission- or presentation-data. Moreover, to be able to submit
+those, first a defense request must be made, so there will be three constraints
+to consider in total.
+
+Table B.2: Deadline for each deliverable.
+
+Deliverable           | Deadline
+----------------------|----------------------------------
+Defense request       | June 15
+Thesis submission     | June 21
+Project defense       | June 29 through July 15
+
+B.3  WORK METHODOLOGY
+
+To carry out this project, a methodology adapted to the work's needs was used.
+In this section, on one hand, the methodology and resources used for
+implementation and experimentation are described. On the other hand, the
+communication system and meeting organization with tutors are described.
+
+B.3.1  Development and Resources
+
+The followed methodology for experimentation is based on two main phases:
+first, initially doing simple proofs and verifying functioning with simple tests
+to adjust the necessary parameters. Then, doing complete experiments once it is
+certain there are no problems.
+
+The core of this project is examining certain MLLMs' spatial multi-hop
+reasoning performance around the problem of their own field and measuring
+precision toward the DecompSR dataset. Therefore, selecting an appropriate
+working environment that can ensure computational performance and efficiency
+for running tasks is essential. For this, initial trials and simple tests
+will be done in Google Collaboratory environment, verifying ease of use and
+integration with Python libraries it has approved. However, this platform has
+computational capability limits, so full experiment executions will be done
+on IXA group's services. These services have greater computational power and
+the capability to process large data volumes, offering a more appropriate
+environment.
+
+B.3.2  Communication System
+
+Regarding meeting organization, no fixed calendar has been established. Instead,
+a flexible approach was chosen, giving the opportunity to request meetings when
+needed. However, maintaining some regularity will be attempted to ensure project
+progress.
+
+Meetings' goals are to clarify doubts, share results, and specify the next steps
+of the work.
+
+Moreover, if an issue arises at one time, email will be used to address it as
+quickly as possible.
+
+B.4  RISKS AND MITIGATION
+
+In this section, the risks that could arise during project development are
+identified, and their impact and probability are evaluated. Moreover, prevention
+strategies and measures are proposed to minimize the probability of risks and
+ensure that established objectives are met.
+
+1. Significant deviations from planning. Having a large deviation from
+   planning can lead to re-planning. Therefore, it is essential to establish
+   adequate margins in task timelines.
+
+2. Not reaching objectives. The defined scope and objectives could be too
+   ambitious. Facing this situation, smaller-scope objectives could be defined
+   or the project should be re-examined at the next meeting.
+
+3. Difficulty understanding theoretical concepts. This field requires mastering
+   many theoretical concepts, and understanding them can be a challenge.
+   Therefore, it is essential to take the necessary time to properly internalize
+   those concepts.
+
+4. Loss of data or files. Losing data and results generated throughout the
+   project could cause serious problems. To avoid this, GitHub will be used as
+   a secure environment for storing files and as a version control tool.
+
+
+================================================================================
+APPENDIX C
+GENERATIVE AI USE DECLARATION
+================================================================================
+
+Tools used:
+    Google Gemini Pro, Claude, ChatGPT, Latxa, and Overleaf AI.
+
+Use made (check those that apply):
+    [x] Text generation
+    [x] Reformulation
+    [x] Translation / correction
+    [x] Structure suggestions
+    [ ] Methodological assistance
+    [x] Coding / programming assistance
+    [ ] Other
+
+Description of use made:
+    In this work, several generative AI tools (Google Gemini Pro, Claude,
+    ChatGPT, Latxa, and Overleaf AI) were used as assistance in the writing
+    and typesetting process. On one hand, they helped give an appropriate
+    academic tone to the text, structuring the Abstract and Introduction sections,
+    and providing the basis for writing the Sustainable Development Goals section.
+    Moreover, with the help of the Latxa model, the content was translated into
+    Basque. Regarding programming and typesetting, AI integrated in Overleaf was
+    used to complete the LaTeX document, identify and resolve technical code issues
+    (such as creating multi-image structures), and automate chapter cross-references.
+
+Authorship commitment:
+    I confirm that I have personally reviewed, rewritten, and validated all
+    generated content.
+
+
+================================================================================
+BIBLIOGRAPHY
+================================================================================
+
+[1]  Qwen Team. Qwen3.5: Towards native multimodal agents, February 2026.
+
+[2]  Weiyun Wang, Zhangwei Gao, Lixin Gu, Hengjun Pu, Long Cui, Xingguang Wei,
+     Zhaoyang Liu, Linglin Jing, Shenglong Ye, Jie Shao, et al. Internvl3.5:
+     Advancing open-source multimodal models in versatility, reasoning, and
+     efficiency. arXiv preprint arXiv:2508.18265, 2025.
+
+[3]  Clement Farabet and Olivier Lacombe. Gemma 4: Byte for byte, the most
+     capable open models. Google Blog, Apr 2026.
+
+[4]  Sepp Hochreiter and Jürgen Schmidhuber. Long short-term memory. Neural
+     computation, 9(8):1735–1780, 1997.
+
+[5]  Yoshua Bengio, Patrice Simard, and Paolo Frasconi. Learning long-term
+     dependencies with gradient descent is difficult. IEEE transactions on neural
+     networks, 5(2):157–166, 1994.
+
+[6]  Tom B. Brown, Benjamin Mann, Nick Ryder, Melanie Subbiah, Jared Kaplan,
+     Prafulla Dhariwal, Arvind Neelakantan, Pranav Sastry, Amanda Askell, et al.
+     Language models are few-shot learners. Advances in Neural Information
+     Processing Systems, 33:1877–1901, 2020.
+
+[7]  Ashish Vaswani, Noam Shazeer, Niki Parmar, Jakob Uszkoreit, Llion Jones,
+     AidanN Gomez, Łukasz Kaiser, and Illia Polosukhin. Attention is all you
+     need. In Advances in Neural Information Processing Systems, volume 30, 2017.
+
+[8]  Jianlin Su, Yu Lu, Shengfeng provisions Pan, Ahmed Murtadha, Wen Bo, and
+     Yexiang Liu. Roformer: Enhanced transformer with rotary position embedding.
+     Neurocomputing, 568:127063, 2024.
+
+[9]  Jared Kaplan, Sam McCandlish, Tom Henighan, Tom B Brown, Benjamin Chess,
+     Rewon Child, Scott Gray, Alec Radford, Jeffrey Wu, and Dario Amodei.
+     Scaling laws for neural language models. arXiv preprint arXiv:2001.08361,
+     2020.
+
+[10] Jason Wei, Yi Tay, Rishi Bommasani, Colin Raffel, Xiaohua Zhai, Sebastian
+     Borgeaud, Dani Yogatama, Maarten Bosma, Denny Zhou, Donald Metz, et al.
+     Emergent abilities of large language models. arXiv preprint
+     arXiv:2206.04615, 2022.
+
+[11] Long Ouyang, Jeffrey Wu, Xu Jiang, Diogo Almeida, Carroll Wainwright,
+     Pamela Mishkin, Chong Zhang, Sandhini Agarwal, Katarina Slama, Alex Ray,
+     et al. Training language models to follow instructions with human feedback.
+     In Advances in Neural Information Processing Systems, volume 35, pages
+     27730–27744, 2022.
+
+[12] Jason Wei, Xuezhi Wang, Dale Schuurmans, Maarten Bosma, Fei Xia, Ed Chi,
+     Quoc V Le, Denny Zhou, et al. Chain-of-thought prompting elicits reasoning
+     in large language models. In Advances in Neural Information Processing
+     Systems, volume 35, pages 24824–24837, 2022.
+
+[13] Ziwei Ji, Nayeon Lee, Rita Frieske, Tiezheng Yu, Dan Su, Yan Xu, Etsuko
+     Ishii, Yejin Bang, Andrea Madotto, and Pascale Fung. Survey of hallucination
+     in natural language generation. ACM Computing Surveys, 55(12):1–38, 2023.
+
+[14] Sebastian Raschka. Understanding multimodal LLMs. Ahead of AI Newsletter,
+     November 2024.
+
+[15] Wenliang Dai, Nayeon Lee, Boxin Wang, Zhuolin Yang, Zihan Liu, Jon Barker,
+     Tuomas Rintamaki, Mohammad Shoeybi, Bryan Catanzaro, and Wei Ping. NVLM:
+     Open frontier-class multimodal LLMs. arXiv preprint arXiv:2409.11402, 2024.
+
+[16] Shukang Yin, Chaoyou Fu, Sirui Zhao, Ke Li, Xing Sun, Tong Xu, and Enhong
+     Chen. A survey on multimodal large language models. arXiv preprint
+     arXiv:2306.13549, 2023.
+
+[17] Deyao Zhu, Jun Chen, Xiaoqian Shen, Xiang Li, and Mohamed Elhoseiny.
+     Minigpt-4: Enhancing vision-language understanding with advanced large
+     language models. arXiv preprint arXiv:2304.10592, 2023.
+
+[18] Anas Awadalla, Irena Gao, Josh Gardner, Jack Hessel, Yusuf Hanafy,
+     Wanrong Zhu, Kalyani Marathe, Yonatan Bitton, Samir Gadre, Shiori Sagawa,
+     et al. Openflamingo: An open-source framework for training large
+     autoregressive vision-language models. arXiv preprint arXiv:2308.01390,
+     2023.
+
+[19] Alexey Dosovitskiy, Lucas Beyer, Alexander Kolesnikov, Dirk Weissenborn,
+     Xiaohua Zhai, Thomas Unterthiner, Mostafa Dehghani, Matthias Minderer,
+     Georg Heigold, Sylvain Gelly, Jakob Uszkoreit, and Neil Houlsby. An image
+     is worth 16x16 words: Transformers for image recognition at scale. In
+     International Conference on Learning Representations, 2021.
+
+[20] Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh,
+     Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark,
+     Gretchen Krueger, and Ilya Sutskever. Learning transferable visual models
+     from natural language supervision. In Proceedings of the 38th International
+     Conference on Machine Learning, volume 139 of Proceedings of Machine
+     Learning Research, pages 8748–8763, 2021.
+
+[21] Shuai Bai, Keqin Liu, Jialin Wang, Wenbin Ge, Sibo Song, Kai Dang, Peng
+     Wang, Shijie Wang, Jun Tang, Humen Zhong, Yuanzhi Zhu, Mingkun Yang,
+     Zhaohai Li, Jianqiang Wan, et al. Qwen2.5-VL technical report. arXiv
+     preprint arXiv:2502.13923, 2025.
+
+[22] Haotian Liu, Chunyuan Li, Yuheng Li, Bo Li, Yuanhan Zhang, Chengyi Shen,
+     and Yong Jae Lee. Llava-next: Improved reasoning, ocr, and world knowledge.
+     arXiv preprint arXiv:2401.13601, 2024.
+
+[23] Haotian Liu, Chunyuan Li, Yuheng Li, and Yong Jae Lee. Improved baselines
+     with visual instruction tuning. arXiv preprint arXiv:2310.03744, 2023.
+
+[24] Jean-Baptiste Alayrac, Jeff Donahue, Pauline Luc, Antoine Miech, Iain Barr,
+     Yana Hasson, Karel Lenc, Arthur Mensch, Katherine Millican, Malcolm Reynolds,
+     et al. Flamingo: a visual language model for few-shot learning. In Advances
+     in Neural Information Processing Systems, volume 35, pages 23716–23736, 2022.
+
+[25] Haotian Liu, Chunyuan Li, Qingyang Wu, and Yong Jae Lee. Visual instruction
+     tuning. In Advances in Neural Information Processing Systems, volume 36, 2023.
+
+[26] Yash Goyal, Tejas Khot, Douglas Summers, Dhruv Batra, and Devi Parikh.
+     Making the v in vqa matter: Elevating the role of image understanding in
+     visual question answering. In Proceedings of the IEEE conference on computer
+     vision and pattern recognition, pages 6904–6913, 2017.
+
+[27] Yuliang Liu, Zhang Li, Biao Li, Lianwen Jin, et al. On the hidden mystery
+     of ocr in large multimodal models. arXiv preprint arXiv:2305.07895, 2023.
+
+[28] Minesh Mathew, Dimosthenis Karatzas, and CV Jawahar. Docvqa: A dataset
+     for vqa on document images. In Proceedings of the IEEE/CVF winter conference
+     on applications of computer vision, pages 2200–2209, 2021.
+
+[29] Ahmed Masry, Do Xuan Long, Jia Qing Tan, Shafiq Joty, and Enamul Hoque.
+     Chartqa: A benchmark for question answering about charts with visual and
+     logical reasoning. In Findings of the Association for Computational
+     Linguistics: ACL 2022, pages 2263–2279, 2022.
+
+[30] Aniruddha Kembhavi, Mike Salvato, Eric Kolve, Minjoon Seo, Hannaneh
+     Hajishirzi, and Ali Farhadi. A diagram is worth a dozen images. In European
+     conference on computer vision, pages 235–251. Springer, 2016.
+
+[31] Xiang Yue, Yuansheng Ni, Kai Zhang, Tianyu Zheng, Liu Ruoqi, Dianbo Ge,
+     Dong Dong, et al. Mmmu: A massive multi-discipline multimodal understanding
+     and reasoning benchmark for expert agi. In Proceedings of the IEEE/CVF
+     Conference on Computer Vision and Pattern Recognition, pages 9556–9567, 2024.
+
+[32] Pan Lu, Hritik Bansal, Tony Xia, Jiarui Liu, Chunyuan Li, Hannaneh
+     Hajishirzi, Hao Cheng, Kai-Wei Chang, Erwan Michel, et al. Mathvista:
+     Evaluating mathematical reasoning of foundation models in visual contexts.
+     In International Conference on Learning Representations, 2024.
+
+[33] Yifan Li, Yifan Du, Kun Zhou, Jinpeng Wang, Wayne Xin Zhao, and Ji-Rong
+     Wen. Evaluating object hallucination in large vision-language models. arXiv
+     preprint arXiv:2305.10355, 2023.
+
+[34] Ke Chen, Jashuo Zhang, Bing Lin, Zhiang Zhao, and Jiaya Lin. Shikra:
+     Unleashing multimodal llm's referential dialogue magic. arXiv preprint
+     arXiv:2306.15195, 2023.
+
+[35] François Chollet. On the measure of intelligence. arXiv preprint
+     arXiv:1911.01547, 2019.
+
+[36] Aarohi Srivastava, Abhinav Rastogi, Abhishek Rao, Abu Awal Md Shoeb,
+     Abubakar Abid, Adam Fisch, Adam R Brown, Adam Santoro, Aditya Gupta,
+     Adrià Garriga-Alonso, et al. Beyond the imitation game: Quantifying and
+     extrapolating the capabilities of language models. Transactions on Machine
+     Learning Research, 2023.
+
+[37] R Thomas McCoy, Shunyu Yao, Dan Friedman, Matthew Hardy, and Thomas L
+     Griffiths. Embers of autoregression: Understanding large language models
+     through the problem they are trained to solve. arXiv preprint
+     arXiv:2309.13638, 2023.
+
+[38] Oscar Sainz, Jon Campos, Iker García-Ferrero, Julen Etxaniz, Oier Lopez
+     de Lacalle, and Eneko Agirre. NLP evaluation in trouble: On the need to
+     measure LLM data contamination for each benchmark. In Findings of the
+     Association for Computational Linguistics: EMNLP 2023, pages 10776–10787,
+     2023.
+
+[39] Giacomo Balloccu et al. Leakage and data contamination in large language
+     models: A survey. arXiv preprint, 2024.
+
+[40] Dan Hendrycks, Collin Burns, Saurav Kadavath, Akul Arora, Steven Basart,
+     Eric Tang, Dawn Song, and Jacob Steinhardt. Measuring mathematical problem
+     solving with the math dataset. In Thirty-fifth Conference on Neural
+     Information Processing Systems Datasets and Benchmarks Track, 2021.
+
+[41] William G Hayward and Michael J Tarr. Spatial language and spatial
+     representation. Cognition, 55(1):39–84, 1995.
+
+[42] J Chen, Anthony G. Cohn, et al. A survey of qualitative spatial
+     representations. Spatial Cognition & Computation, 2015.
+
+[43] Patrick J Hayes. The second naive physics manifesto. In Formal theories of
+     the commonsense world, pages 1–36. Intellect Books, 1985.
+
+[44] Brenden M Lake and Marco Baroni. Generalization without systematicity:
+     On the compositional skills of sequence-to-sequence recurrent networks. In
+     International Conference on Machine Learning, pages 2873–2882. PMLR, 2018.
+
+[45] Laura Ruis, Jacob Andreas, Marco Baroni, Diane Bouchacourt, and Brenden M
+     Lake. A benchmark for systematic generalization in grounded language
+     understanding. In Advances in Neural Information Processing Systems,
+     volume 33, pages 19861–19872, 2020.
+
+[46] Freda Shi et al. Language models are not strictly falling short: Multi-hop
+     spatial reasoning benchmarks. In Empirical Methods in Natural Language
+     Processing (EMNLP), 2022.
+
+[47] X. Li et al. Neuro-symbolic integration for spatial reasoning in large
+     multimodal models. arXiv preprint, 2024.
+
+[48] Jerry A Fodor and Zenon W Pylyshyn. Connectionism and cognitive
+     architecture: A critical analysis. Cognition, 28(1-2):3–71, 1988.
+
+[49] Barbara H Partee. Compositionality in formal semantics. In The Handbook
+     of Contemporary Semantic Theory. Blackwell, 2008.
+
+[50] Dieuwke Hupkes, Verna Dankers, Mathijs Mul, and Elia Bruni.
+     Compositionality decomposed: How do neural networks generalise? Journal
+     of Artificial Intelligence Research, 67:757–795, 2020.
+
+[51] Z. Yang et al. Neuro-symbolic language modeling for compositional
+     generalization. arXiv preprint, 2023.
+
+[52] Catherine Olsson, Nelson Elhage, Neel Nanda, Nicholas Joseph, Nova
+     DasSarma, Tom Henighan, Ben Mann, Amanda Askell, Yuntao Bai, Anna Chen,
+     et al. In-context learning and induction heads. Transformer Circuits
+     Thread, 2022.
+
+[53] Robin Manhaeve, Sebastijan Dumancic, Angelika Kimmig, Thomas Demeester,
+     and Luc De Raedt. Deepproblog: Neural probabilistic logic programming.
+     Artificial Intelligence, 298:103504, 2021.
+
+[54] Lachlan McPheat, Navdeep Kaur, Robert Blackwell, Alessandra Russo,
+     Anthony G. Cohn, and Pranava Madhyastha. Decompsr: A dataset for decomposed
+     analyses of compositional multihop spatial reasoning. arXiv preprint
+     arXiv:2511.02627, 2025.
+
+================================================================================
+END OF DOCUMENT
+================================================================================
+Translated from Basque (Euskera) to English.
+Original title: "Modalitate-anitzeko arrazoiketa espaziala aztertzen"
+Author: Jon Elezgarai Miguel
+Institution: University of the Basque Country (EHU/UPV), Faculty of Computer Science
+Date: June 21, 2026

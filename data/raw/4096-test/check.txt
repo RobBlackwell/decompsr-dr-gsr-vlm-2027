@@ -1,0 +1,5 @@
+Story: walk 1, 4096 hops, from GNI (0, 0) to FLT (-53, 98)
+solve.py answers "upper-left"; the correct answer is "upper-left": CORRECT
+4097 points, 4097 distinct labels
+4096 clauses: 0 unparsed, 0 parsed wrongly
+PASS

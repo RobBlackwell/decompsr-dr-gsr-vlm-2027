@@ -1,0 +1,70 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+KPC is on the left side to CMC.
+HEY and TYU are parallel, and HEY is under TYU.
+ZXQ is at the 6 o'clock position relative to KPC.
+YQA is placed at the upper right of OGV.
+NNI is positioned in the lower right corner of MWK.
+The object JTO is positioned below and to the left of the object SSY.
+IRQ presents upper right to NNI.
+ZVM is on the right side and below CVQ.
+Object UIW is below object FAA and to the left of it, too.
+UFB is to the left of MMR and below MMR at approximately a 45 degree angle.
+TYU presents lower left to LYM.
+JMD and TTW are side by side with JMD to the left and TTW to the right.
+KKM is over XWR.
+KJZ is to the right of CIC horizontally.
+EFX is below KJZ at 7 o'clock.
+EZQ is on the left side of and below XOM.
+TBK is positioned above YDP and to the left.
+NCM is on the lower right of UBN.
+The object NIA is lower and slightly to the left of the object YQG.
+ICQ is under JTO.
+AKU and QVE are side by side with AKU to the right and QVE to the left.
+QUY and ULS are next to each other with ULS on the right and QUY on the left.
+VIW and CTD are vertical and VIW is below CTD.
+LCB and EWZ are next to each other with EWZ on the right and LCB on the left.
+QIV is upper left of KKM.
+YQG and LCB are horizontal and YQG is to the left of LCB.
+CHH and FAA are both there with the object FAA below the object CHH.
+NOQ is placed in the left direction of NCM.
+If ZGH is the center of a clock face, ICQ is located between 10 and 11.
+CHH and QUY are parallel, and CHH on the left of QUY.
+XFY is directly below FQK.
+UBN is at HFP's 3 o'clock.
+OGV is positioned in the top right corner of VRS.
+YRY is at the bottom of ZVM vertically.
+SSY is at the lower side of HFY.
+The objects CTD and MZE are over there. The object CTD is above and slightly to the right of the object MZE.
+NCS and LYM are horizontal and LYM is to the right of NCS.
+CVQ is under TTW.
+GIC is over there and MLA is on the right of it.
+NZS and UFB are vertical and NZS is below UFB.
+FDJ and XFY are horizontal and FDJ is to the left of XFY.
+EZQ and AKU are side by side with AKU at the bottom and EZQ on the top.
+YDP is to the right and above YQA at an angle of about 45 degrees.
+MWK is sitting at the lower left position to FTN.
+VRS and GAA are in a horizontal line with VRS on the left.
+MZE is positioned above and to the left of QVE.
+XGP is there and CIC is at the 8 position of a clock face.
+UIW is there and FTN is at the 5 position of a clock face.
+FQK is at a 45 degree angle to TBK, in the lower lefthand corner.
+NZS and XWR are parallel, and XWR is to the right of NZS.
+JMD is below MLA at 4 o'clock.
+XGP is at the 3 o'clock position relative to IRQ.
+CMC is to the top of UTA vertically.
+HFY presents lower left to FDJ.
+MMR is on the same vertical plane directly below ZGH.
+ONX is positioned in the lower left corner of VIW.
+The object XOM is positioned below and to the left of the object QIV.
+ULS is directly south east of ZXQ.
+YRY and HFP are both there with the object HFP is to the right of object YRY.
+EWZ is sitting at the lower right position to ONX.
+NCS is at a 45 degree angle to NIA, in the upper lefthand corner.
+The object GAA is positioned below and to the right of the object SXE.
+EFX is there and SXE is at the 5 position of a clock face.
+GIC is below and to the right of HEY.
+
+In which direction is the label NOQ from the label UTA?

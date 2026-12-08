@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="2060" viewBox="0 0 1360 2060">
+  <rect width="1360" height="2060" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="1080" y1="1280" x2="1080" y2="1180"/>
+    <line x1="280" y1="80" x2="180" y2="180"/>
+    <line x1="1180" y1="1980" x2="1280" y2="1980"/>
+    <line x1="180" y1="280" x2="80" y2="280"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="DWF">
+      <circle cx="1080" cy="1180" r="30"/>
+      <text x="1080" y="1180" fill="#000000">DWF</text>
+    </g>
+    <g id="GHV">
+      <circle cx="1080" cy="1280" r="30"/>
+      <text x="1080" y="1280" fill="#000000">GHV</text>
+    </g>
+    <g id="VSA">
+      <circle cx="180" cy="180" r="30"/>
+      <text x="180" y="180" fill="#000000">VSA</text>
+    </g>
+    <g id="JHX">
+      <circle cx="280" cy="80" r="30"/>
+      <text x="280" y="80" fill="#000000">JHX</text>
+    </g>
+    <g id="QAB">
+      <circle cx="1180" cy="1980" r="30"/>
+      <text x="1180" y="1980" fill="#000000">QAB</text>
+    </g>
+    <g id="YBN">
+      <circle cx="1280" cy="1980" r="30"/>
+      <text x="1280" y="1980" fill="#000000">YBN</text>
+    </g>
+    <g id="PZR">
+      <circle cx="80" cy="280" r="30"/>
+      <text x="80" y="280" fill="#000000">PZR</text>
+    </g>
+    <g id="SXD">
+      <circle cx="180" cy="280" r="30"/>
+      <text x="180" y="280" fill="#000000">SXD</text>
+    </g>
+  </g>
+</svg>

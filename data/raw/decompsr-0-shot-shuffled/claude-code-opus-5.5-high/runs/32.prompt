@@ -1,0 +1,22 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+OJD is upper right to SXP.
+The object BVE is positioned directly above the object YRI.
+EUU is diagonally to the upper right of QVG.
+XWN is above JKQ at 2 o'clock.
+JZI is at the bottom of EUU vertically.
+FBP is sitting in the left direction of XWN.
+WIV and KOG are horizontal and WIV is to the left of KOG.
+IIE and WIV are parallel, and IIE is on top of WIV.
+Object JKQ is above object UZQ and to the right of it, too.
+YRI is at a 45 degree angle to IIE, in the lower lefthand corner.
+SIJ is to the top-right of BVE.
+QVG is on the lower right of JSO.
+KOG is on top of BVU.
+JSO is to the bottom-right of SIJ.
+If FBP is the center of a clock face, SXP is located between 1 and 2.
+UZQ is on the left side and above JZI.
+
+In which direction is the label OJD from the label BVU?

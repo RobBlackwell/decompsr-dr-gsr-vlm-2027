@@ -1,0 +1,10 @@
+# Generated prompt/question sets (any depth below this directory)
+prompts.jsonl
+questions.jsonl
+
+# Uncompressed answers (answers.jsonl.xz is committed instead)
+answers.jsonl
+
+# Make output logs
+make.log
+make.out

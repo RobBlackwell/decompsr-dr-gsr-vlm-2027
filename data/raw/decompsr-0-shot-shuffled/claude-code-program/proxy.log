@@ -1,0 +1,15 @@
+DEBUG     Nov 05 15:58:43.756 [1]: sending stored logs
+NOTICE    Nov 05 15:58:43.761 [1]: Initializing tinyproxy ...
+NOTICE    Nov 05 15:58:43.761 [1]: Reloading config file
+WARNING   Nov 05 15:58:43.761 [1]: line 7: deprecated option FilterExtended, use FilterType
+NOTICE    Nov 05 15:58:43.761 [1]: Reloading config file finished
+DEBUG     Nov 05 15:58:43.761 [1]: done sending stored logs
+CONNECT   Nov 05 15:58:44.163 [1]: Connect (file descriptor 5): 172.18.0.3
+CONNECT   Nov 05 15:58:44.163 [1]: Connect (file descriptor 6): 172.18.0.3
+CONNECT   Nov 05 15:58:44.163 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Nov 05 15:58:44.163 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Nov 05 15:58:44.172 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+CONNECT   Nov 05 15:58:44.173 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+CONNECT   Nov 05 15:58:44.490 [1]: Connect (file descriptor 5): 172.18.0.3
+CONNECT   Nov 05 15:58:44.490 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Nov 05 15:58:44.500 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.

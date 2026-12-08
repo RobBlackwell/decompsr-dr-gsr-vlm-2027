@@ -1,0 +1,343 @@
+# The direction terms and clause templates that make-stories.py words its
+# stories with, per style.
+#
+# A style names each of the eight King's move directions, and gives a clause
+# template for each, both keyed by the step that direction is: the sign of the
+# difference in x and the sign of the difference in y, written "dx,dy". So
+# "0,1" is a step straight up the grid and "1,-1" is a step down and to the
+# right. The templates are written in the same braces as a Python f-string,
+# and name {start} and {end}.
+
+[decompsr.prompt]
+prompt = "Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.\nAnswer the question and provide the final answer in the form: '### Answer:'\n\nStory:\n{story}.\n\nWhat is the relation of the agent {end} to the agent {start}?"
+
+[decompsr.terms]
+"0,1" = "above"
+"1,1" = "upper-right" # "north-east" is British English, "northeast" is more American?
+"1,0" = "right"
+"1,-1" = "lower-right"
+"0,-1" = "below"
+"-1,-1" = "lower-left"
+"-1,0" = "left"
+"-1,1" = "upper-left"
+
+[decompsr.clauses]
+"0,1" = ["{end} is over {start}.",
+      "{end} is above {start}.",
+        "{end} is directly above {start}.",
+        "{end} is on top of {start}.",
+        "{end} is at {start}'s 12 o'clock.",
+        "{end} is positioned above {start}.",
+        "{end} is on the top side to {start}.",
+        "{end} and {start} are parallel, and {end} is over {start}.",
+        "{end} is to the top of {start} vertically.",
+        "{end} is over there with {start} below.",
+        "The object {end} is positioned directly above the object {start}.",
+        "{start} is over there and {end} is directly above it.",
+        "{end} is placed on the top of {start}.",
+        "{end} is on the top and {start} is at the bottom.",
+        "{end} is sitting at the 12:00 position to {start}.",
+        "{end} is sitting at the top position to {start}.",
+        "{start} is over there and {end} is on the top of it.",
+        "{end} is at the 12 o'clock position relative to {start}.",
+        "{end} and {start} are parallel, and {end} is on top of {start}.",
+        "{end} and {start} are vertical and {end} is above {start}.",
+        "{end} and {start} are in a vertical line with {end} on top.",
+        "{end} is above {start} with a small gap between them.",
+        "{end} is on the same vertical plane directly above {start}.",
+        "{end} is on the top of {start} and is on the same vertical plane.",
+        "{end} and {start} are side by side with {end} on the top and {start} at the bottom.",
+        "{end} and {start} are both there with the object {end} above the object {start}.",
+        "{end} and {start} are next to each other with {end} on the top and {start} at the bottom.",
+        "{end} presents over {start}."]
+"1,1" = ["{end} is on the upper right of {start}.",
+        "{end} is to the top right of {start}.",
+        "The object {end} is upper and slightly to the right of the object {start}.",
+        "{end} is on the right side and top of {start}.",
+        "{end} is positioned in the top right corner of {start}.",
+        "{end} is upper right to {start}.",
+        "{end} is to the top-right of {start}.",
+        "{end} is above {start} at 2 o'clock.",
+        "{end} is positioned up and to the right of {start}.",
+        "The object {end} is positioned above and to the right of the object {start}.",
+        "{end} is diagonally right and above {start}.",
+        "{end} is placed at the upper right of {start}.",
+        "{end} is sitting at the upper right position to {start}.",
+        "{start} is there and {end} is at the 2 position of a clock face.",
+        "{end} is to the right and above {start} at an angle of about 45 degrees.",
+        "{end} is north east of {start}.",
+        "{end} is above and to the right of {start}.",
+        "The objects {end} and {start} are over there. The object {end} is above and slightly to the right of the object {start}.",
+        "{end} is directly north east of {start}.",
+        "{end} is positioned above {start} and to the right.",
+        "{end} is at a 45 degree angle to {start}, in the upper righthand corner.",
+        "{end} is diagonally above {start} to the right at a 45 degree.",
+        "Object {end} is above object {start} and to the right of it, too.", # fixed already
+        "{end} is diagonally to the upper right of {start}.",                # fixed already
+        "{end} presents upper right to {start}.",
+        "If {start} is the center of a clock face, {end} is located between 1 and 2.",
+        "{end} is above {start} and to the right of {start}."]
+"1,0" = ["{end} is to the right of {start}.",
+        "{end} is at {start}'s 3 o'clock.",
+        "{end} is positioned right to {start}.",
+        "{end} is on the right side to {start}.",
+        "{start} and {end} are parallel, and {end} on the right of {start}.", # {end} and {start} are parallel, and {end} on the right of {start}.  changed by Navdeep
+        "{end} is to the right of {start} horizontally.",
+        "The object labeled {end} is positioned to the right of the object labeled {start}.",
+        "{start} is over there and {end} is on the right.",
+        "{end} is placed in the right direction of {start}.",
+        "{end} is on the right and {start} is on the left.",
+        "{end} is sitting at the 3:00 position to {start}.",
+        "{end} is sitting in the right direction of {start}.",
+        "{start} is over there and {end} is on the right of it.",
+        "{end} is at the 3 o'clock position relative to {start}.",
+        "{start} and {end} are parallel, and {end} is to the right of {start}.",  #{end} and {start} are parallel, and {end} is to the right of {start}. changed by Navdeep
+        "{start} and {end} are horizontal and {end} is to the right of {start}.", #{end} and {start} are horizontal and {end} is to the right of {start}. changed by Navdeep
+        "{start} and {end} are in a horizontal line with {end} on the right.",
+        "{end} is to the right of {start} with a small gap between them.",
+        "{end} is on the same horizontal plane directly right to {start}.",
+        "{end} is to the right of {start} and is on the same horizontal plane.",
+        "{start} and {end} are side by side with {start} to the left and {end} to the right.",
+        "{start} and {end} are both there with the object {end} is to the right of object {start}.", # {end} and {start} are both there with the object {end} is to the right of object {start}. changed by Navdeep
+        "{start} and {end} are next to each other with {start} on the left and {end} on the right.",
+        "{end} presents right to {start}."]
+"1,-1" = ["{end} is on the lower right of {start}.",
+        "{end} is to the bottom right of {start}.",
+        "The object {end} is lower and slightly to the right of the object {start}.",
+        "{end} is on the right side and below {start}.",
+        "{start} is slightly off center to the top left and {end} is slightly off center to the bottom right.",
+        "{end} is positioned in the lower right corner of {start}.",
+        "{end} is lower right of {start}.",
+        "{end} is to the bottom-right of {start}.",
+        "{end} is below {start} at 4 o'clock.",
+        "{end} is positioned below and to the right of {start}.",
+        "The object {end} is positioned below and to the right of the object {start}.",
+        "{end} is diagonally right and below {start}.",
+        "{end} is placed at the lower right of {start}.",
+        "{end} is sitting at the lower right position to {start}.",
+        "{start} is there and {end} is at the 5 position of a clock face.",
+        "{end} is to the right and below {start} at an angle of about 45 degrees.", #"{end} is to the right and above {start} at an angle of about 45 degrees."-changed by Navdeep
+        "{end} is south east of {start}.",
+        "{end} is below and to the right of {start}.",
+        "The object {end} and {start} are there. The object {end} is below and slightly to the right of the object {start}.",
+        "{end} is directly south east of {start}.",
+        "{end} is positioned below {start} and to the right.",
+        "{end} is at a 45 degree angle to {start}, in the lower righthand corner.",
+        "{end} is diagonally below {start} to the right at a 45 degree angle.",
+        "Object {end} is below object {start} and to the right of it, too.",
+        "{end} is diagonally to the bottom right of {start}.",
+        "{end} presents lower right to {start}.",
+        "If {end} is the center of a clock face, {start} is located between 10 and 11.",
+        "{end} is below {start} and to the right of {start}."]
+"0,-1" = ["{end} is under {start}.",
+        "{end} is below {start}.",
+        "{end} is directly below {start}.",
+        "{end} is at the bottom of {start}.",
+        "{end} is at {start}'s 6 o'clock.",
+        "{end} is positioned below {start}.",
+        "{end} is at the lower side of {start}.",
+        "{end} and {start} are parallel, and {end} is under {start}.",
+        "{end} is at the bottom of {start} vertically.",
+        "{end} is over there with {start} above.",
+        "The object {end} is positioned directly below the object {start}.",
+        "{start} is over there and {end} is directly below it.",
+        "{end} is placed at the bottom of {start}.", # {end} is placed at the bottom of {start}. - changed by Navdeep
+        "{end} is at the bottom and {start} is on the top.",
+        "{end} is sitting at the 6:00 position to {start}.",
+        "{end} is sitting at the lower position to {start}.",
+        "{start} is over there and {end} is at the bottom of it.",
+        "{end} is at the 6 o'clock position relative to {start}.",
+        "{start} and {end} are parallel, and {end} is below {start}.",
+        "{end} and {start} are vertical and {end} is below {start}.",
+        "{start} and {end} are in a vertical line with {end} below {start}.",
+        "{end} is below {start} with a small gap between them.",
+        "{end} is on the same vertical plane directly below {start}.",
+        "{end} is at the bottom of {start} and is on the same vertical plane.", # fixed already
+        "{start} and {end} are side by side with {end} at the bottom and {start} on the top.",
+        "{start} and {end} are both there with the object {end} below the object {start}.",
+        "{start} and {end} are next to each other with {end} at the bottom {start} on the top.",
+        "{end} presents below {start}."]
+"-1,-1" = ["{end} is on the lower left of {start}.",
+        "{end} is to the bottom left of {start}.",
+        "The object {end} is lower and slightly to the left of the object {start}.",
+        "{end} is on the left side of and below {start}.",
+        "{end} is positioned in the lower left corner of {start}.",
+        "{end} is lower left to {start}.",
+        "{end} is to the bottom-left of {start}.",
+        "{end} is below {start} at 7 o'clock.",
+        "{end} is positioned down and to the left of {start}.",
+        "The object {end} is positioned below and to the left of the object {start}.",
+        "{end} is diagonally left and below {start}.",
+        "{end} is placed at the lower left of {start}.",
+        "{end} is sitting at the lower left position to {start}.",
+        "{start} is there and {end} is at the 8 position of a clock face.", #"{start} is there and {end} is at the 10 position of a clock face.", changed by Navdeep
+        "{end} is to the left of {start} and below {start} at approximately a 45 degree angle.",
+        "{end} is south west of {start}.",
+        "{end} is below and to the left of {start}.",
+        "The objects {end} and {start} are over there. The object {end} is lower and slightly to the left of the object {start}.",
+        "{end} is directly south west of {start}.",
+        "{end} is positioned below {start} and to the left.", # {start} is positioned below {end} and to the left. changed by Navdeep
+        "{end} is at a 45 degree angle to {start}, in the lower lefthand corner.",
+        "{end} is diagonally below {start} to the left at a 45 degree angle.",
+        "Object {end} is below object {start} and to the left of it, too.",
+        "{end} is diagonally to the bottom left of {start}.",
+        "{end} presents lower left to {start}.",
+        "If {start} is the center of a clock face, {end} is located between 7 and 8.",
+        "{end} is below {start} and to the left of {start}."]
+"-1,0" = ["{end} is to the left of {start}.",
+         "{end} is at {start}’s 9 o'clock.",
+         "{end} is positioned left to {start}.",
+         "{end} is on the left side to {start}.",
+         "{end} and {start} are parallel, and {end} on the left of {start}.",
+         "{end} is to the left of {start} horizontally.",
+         "The object labeled {end} is positioned to the left of the object labeled {start}.",
+         "{start} is over there and {end} is on the left.",
+         "{end} is placed in the left direction of {start}.",
+         "{end} is on the left and {start} is on the right.",
+         "{end} is sitting at the 9:00 position of {start}.",
+         "{end} is sitting in the left direction of {start}.",
+         "{start} is over there and {end} is on the left of it.",
+         "{end} is at the 9 o'clock position relative to {start}.",
+         "{end} and {start} are parallel, and {end} is to the left of {start}.",
+         "{end} and {start} are horizontal and {end} is to the left of {start}.",
+         "{end} and {start} are in a horizontal line with {end} on the left.",
+         "{end} is to the left of {start} with a small gap between them.",
+         "{end} is on the same horizontal plane directly left to {start}.",
+         "{end} is to the left of {start} and is on the same horizontal plane.",
+         "{start} and {end} are side by side with {start} to the right and {end} to the left.",
+         "{end} and {start} are both there with the object {end} is to the left of object {start}.",
+         "{end} and {start} are next to each other with {start} on the right and {end} on the left.",
+         "{end} presents left to {start}."]
+"-1,1" = ["{end} is to the upper left of {start}.",
+        "{end} is to the upper left of {start}.",
+        "The object {end} is upper and slightly to the left of the object {start}.",
+        "{end} is on the left side and above {start}.",
+        "{end} is slightly off center to the top left and {start} is slightly off center to the bottom right.",
+        "{end} is positioned in the top left corner of {start}.",
+        "{end} is upper left of {start}.",
+        "{end} is to the top-left of {start}.",
+        "{end} is above {start} at 10 o'clock.",
+        "{end} is positioned above and to the left of {start}.",
+        "The object {end} is positioned above and to the left of object {start}.",
+        "{end} is diagonally left and above {start}.", #{start} is diagonally left and above {start}. - changed by Navdeep
+        "{end} is placed at the upper left of {start}.",
+        "{end} is sitting at the upper left position to {start}.",
+        "{start} is there and {end} is at the 10 position of a clock face.",
+        "{end} is to the left and above {start} at an angle of about 45 degrees.", #{start} is to the right and above {end} at an angle of about 45 degrees.,-changed by Navdeep
+        "{end} is north west of {start}.",
+        "{end} is above and to the left of {start}.",
+        "The object {start} and {end} are there. The object {end} is above and slightly to the left of the object {start}.",
+        "{end} is directly north west of {start}.",
+        "{end} is positioned above {start} and to the left.",
+        "{end} is at a 45 degree angle to {start}, in the upper lefthand corner.",
+        "{end} is diagonally above {start} to the left at a 45 degree angle.",
+        "Object {end} is above object {start} and to the left of it, too.",
+        "{end} is diagonally to the upper left of {start}.",
+        "{end} presents upper left to {start}.",
+        "If {end} is the center of a clock face, {start} is located between 4 and 5.",
+        "{end} is above {start} and to the left of {start}."]
+
+
+
+[cardinal.prompt]
+prompt = "Intro text" 
+
+[cardinal.terms]
+"0,1" = "north"
+"1,1" = "north-east" # "north-east" is British English, "northeast" is more American?
+"1,0" = "east"
+"1,-1" = "south-east"
+"0,-1" = "south"
+"-1,-1" = "south-west"
+"-1,0" = "west"
+"-1,1" = "north-west"
+
+[cardinal.clauses]
+"0,1" = "{end} is one square north of {start}"
+"1,1" = "{end} is one square north-east of {start}"
+"1,0" = "{end} is one square east of {start}"
+"1,-1" = "{end} is one square south-east of {start}"
+"0,-1" = "{end} is one square south of {start}"
+"-1,-1" = "{end} is one square south-west of {start}"
+"-1,0" = "{end} is one square west of {start}"
+"-1,1" = "{end} is one square north-west of {start}"
+
+# [egocentric.terms]
+# "0,1" = "front"
+# "1,1" = "front-right"
+# "1,0" = "right"
+# "1,-1" = "back-right"
+# "0,-1" = "back"
+# "-1,-1" = "back-left"
+# "-1,0" = "left"
+# "-1,1" = "front-left"
+
+# [egocentric.clauses]
+# "0,1" = "{end} is one square in front of {start}"
+# "1,1" = "{end} is one square to the front and right of {start}"
+# "1,0" = "{end} is one square to the right of {start}"
+# "1,-1" = "{end} is one square behind and to the right of {start}"
+# "0,-1" = "{end} is one square behind {start}"
+# "-1,-1" = "{end} is one square behind and to the left of {start}"
+# "-1,0" = "{end} is one square to the left of {start}"
+# "-1,1" = "{end} is one square to the front and left of {start}"
+
+# [nautical.terms]
+# "0,1" = "fore" # full ahead
+# "1,1" = "fore-starboard" # ahead starboard or on my starboard bow, starboard 0 degrees
+# "1,0" = "starboard"
+# "1,-1" = "aft-starboard"
+# "0,-1" = "aft"
+# "-1,-1" = "aft-port"
+# "-1,0" = "port"
+# "-1,1" = "fore-port"
+
+# [nautical.clauses]
+# "0,1" = "{end} is one square forward of {start}"
+# "1,1" = "{end} is one square forward and to the starboard side of {start}"
+# "1,0" = "{end} is one square to the starboard side of {start}"
+# "1,-1" = "{end} is one square aft and to the starboard side of {start}"
+# "0,-1" = "{end} is one square aft of {start}"
+# "-1,-1" = "{end} is one square aft and to the port side of {start}"
+# "-1,0" = "{end} is one square to the port side of {start}"
+# "-1,1" = "{end} is one square forward and to the port side of {start}"
+
+# [bearing.terms]
+# "0,1" = "0"
+# "1,1" = "45"
+# "1,0" = "90"
+# "1,-1" = "135"
+# "0,-1" = "180"
+# "-1,-1" = "225"
+# "-1,0" = "270"
+# "-1,1" = "315"
+
+# [bearing.clauses]
+# "0,1" = "{end} is one square away from {start} on a bearing of 0 degrees"
+# "1,1" = "{end} is one square away from {start} on a bearing of 45 degrees"
+# "1,0" = "{end} is one square away from {start} on a bearing of 90 degrees"
+# "1,-1" = "{end} is one square away from {start} on a bearing of 135 degrees"
+# "0,-1" = "{end} is one square away from {start} on a bearing of 180 degrees"
+# "-1,-1" = "{end} is one square away from {start} on a bearing of 225 degrees"
+# "-1,0" = "{end} is one square away from {start} on a bearing of 270 degrees"
+# "-1,1" = "{end} is one square away from {start} on a bearing of 315 degrees"
+
+# [clock.terms]
+# "0,1" = "twelve o'clock"
+# "1,1" = "between one and two o'clock"
+# "1,0" = "three o'clock"
+# "1,-1" = "between four and five o'clock"
+# "0,-1" = "six o'clock"
+# "-1,-1" = "between seven and eight o'clock"
+# "-1,0" = "nine o'clock"
+# "-1,1" = "between ten and eleven o'clock"
+
+# [clock.clauses]
+# "0,1" = "{end} is one square away from {start} at the twelve o'clock position"
+# "1,1" = "{end} is one square away from {start} between the one and two o'clock positions"
+# "1,0" = "{end} is one square away from {start} at the three o'clock position"
+# "1,-1" = "{end} is one square away from {start} between the four and five o'clock positions"
+# "0,-1" = "{end} is one square away from {start} at the six o'clock position"
+# "-1,-1" = "{end} is one square away from {start} between the seven and eight o'clock positions"
+# "-1,0" = "{end} is one square away from {start} at the nine o'clock position"
+# "-1,1" = "{end} is one square away from {start} between the ten and eleven o'clock positions"

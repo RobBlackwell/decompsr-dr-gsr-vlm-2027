@@ -1,0 +1,49 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+      TUM         UXN
+    /   \       /   \
+  /       \   /       \
+FSV   NLY   ZXB         FUF
+  \ / |                 |
+  / \ |                 |
+MAV   OIK               KHF
+  \
+    \
+ZPX   SJM---AFB
+| \       /
+|   \   /
+VGZ   JFG   LTH
+|         / |
+|       /   |
+BAN---BMV   MQE
+              \
+                \
+                  KAK   HFB---NUX               KDI
+                    \     \ /                 /
+                      \   / \               /
+                        IJW   JSQ   UJH---FXN
+                            /       |
+                          /         |
+                        NGJ   MEE   XUO
+                        |   /   \ /
+                        | /     / \
+                        PCD   RHW   VQP
+                                \   |
+                                  \ |
+                                    IDS
+```
+In which direction is the label KDI from the label KHF?

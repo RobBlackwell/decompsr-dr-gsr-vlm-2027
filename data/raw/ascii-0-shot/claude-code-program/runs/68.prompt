@@ -1,0 +1,115 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+                                                                                                                  LNY
+                                                                                                                /   \
+                                                                                                              /       \
+                                                                                                            HAN         LQL---BAH
+                                                                                                            |                   \
+                                                                                                            |                     \
+                                                                                                            DEH                     LRU
+                                                                                                              \                       \
+                                                                                                                \                       \
+                                                                                                                  JMO                     TCA
+                                                                                                                /                         |
+                                                                                                              /                           |
+                                                                                                            JZO                           WDR   IJE
+                                                                                                          /                               |     | \
+                                                                                                        /                                 |     |   \
+                                                                                                VDT---RVW                                 VJN   CQH   ZON
+                                                                                              /                                           |   /       |
+                                                                                            /                                             | /         |
+                                                                                          TYM                                             EQF         AJO
+                                                                                        /                                                             |
+                                                                                      /                                                               |
+                                                                                    SPP                                                               CDW
+                                                                                    |                                                                 |
+                                                                                    |                                                                 |
+                                                                        UXK---SAE---QXS                                                               UWE
+                                                                        |                                                                           /
+                                                                        |                                                                         /
+                                                                  NPR---GXW                                                                     NMZ
+                                                                    \                                                                         /
+                                                                      \                                                                     /
+                                                                        XKP---ZIU---VPI                                                   UDP
+                                                                                  /                                                       |
+                                                                                /                                                         |
+                                                                              FCC                                                   LLB---GLJ               CHP
+                                                                              |                                                       \                   /
+                                                                              |                                                         \               /
+                                                                              QCG                                                         SDU         QOV
+                                                                            /                                                               \       /
+                                                                          /                                                                   \   /
+                                                                        TKM                                                                     UCR
+                                                                      /
+                                                                    /
+                                                            FDL---FIV   JES
+                                                              \       / |
+                                                                \   /   |
+                                                                  DMP   ZEB
+                                                                          \
+                                                                            \
+                                                      LRP---JOH         CBD---MYM
+                                                        \     \         |
+                                                          \     \       |
+                                                            JZU   WJZ   OTE
+                                                              \     \ /
+                                                                \   / \
+                                                                  AGJ   ZQT
+                                                                      /
+                                                                    /
+                                                                  BLP---XAW
+                                                                        |
+                                                                        |
+                                                                        SPM
+                                                                        |
+                                                                        |
+                                                                        DDT
+                                                                        |
+                                                                        |
+                                                                        QXH---NOY
+                                                                            /
+                                                                          /
+                        RNR                                             GRT---RMJ---KDL
+                      /   \                                                       /
+                    /       \                                                   /
+                  TVG         RLC                                 LKF         GXY---WSY---ZVP---GMI
+                  |                                               | \                         /
+                  |                                               |   \                     /
+                  KDO   RAL                                       KZF   YCI---XRY---BRE---EJD
+                /       | \                                       |
+              /         |   \                                     |
+            NZT   INI   AEZ   ENN---TUA---HLD               RJZ---ILM
+          /     /   \ /                   |               /
+        /     /     / \                   |             /
+      KXB   SQR   VAY   AKO   ISC---ZWN---FKK         BAD---GQU
+    /     /     /         \     \                           |
+  /     /     /             \     \                         |
+PFE---TGX   EQR   JWU   QZI---SVW   QMY               QET---PJW
+              \ / |     |         /                     \
+              / \ |     |       /                         \
+            SQV   OGD   KUA   GZU   HRP                     GMQ
+            |           |     |     | \                     |
+            |           |     |     |   \                   |
+            PNQ         LIU   SFJ   JKL   HZQ               UXO
+              \       /     /         \     \               |
+                \   /     /             \     \             |
+                  DFA   VET   ZJB---NLI---KCW   HUH   VLC   GHS
+                        |   /                   |     | \   |
+                        | /                     |     |   \ |
+                        PUH                     HCW---FVA   ZIA
+```
+In which direction is the label CHP from the label RLC?

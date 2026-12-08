@@ -1,0 +1,12 @@
+date:           2026-11-05T16:00:48Z
+generated:      2026-11-05T15:58:41+00:00
+model:          claude-opus-5-5
+effort:         high
+cli version:    2.1.311 (Claude Code)
+image:          sha256:51fca0dbfda8445c80258c9f41e6ad9cc310f9e012b5247184c6581321894d47
+prompt sha256:  cc654f6210770f39c08bb4745962b3ff40eb5e6a3c23fcebc24ec1a062296d39
+prompts sha256: b5081f96efd0e8376b0f4297995cbb80643c837c0189f7c817e6d3574b658c66
+solver sha256:  24560be49c18de067ee8fd97f2b821c0ea5829c0bac18f2b730739211255abbe
+solver lines:        318
+timeout:        60
+args:           --model claude-opus-5-5 --effort high --output-format stream-json --verbose --dangerously-skip-permissions --disallowedTools WebFetch,WebSearch --disable-slash-commands --no-session-persistence

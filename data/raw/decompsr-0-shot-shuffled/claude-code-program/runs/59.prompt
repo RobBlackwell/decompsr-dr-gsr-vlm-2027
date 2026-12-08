@@ -1,0 +1,70 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+WKG is at the bottom of TRW and is on the same vertical plane.
+VCB is diagonally above CSE to the left at a 45 degree angle.
+VIE is diagonally below SNC to the left at a 45 degree angle.
+SNC is positioned above HOC and to the left.
+NBZ is slightly off center to the top left and OIE is slightly off center to the bottom right.
+FSO is at TRG's 12 o'clock.
+BMH is placed at the lower left of WHD.
+Object FKB is above object CBA and to the right of it, too.
+TUT and RYM are horizontal and TUT is to the left of RYM.
+ZEC is diagonally above LOA to the left at a 45 degree angle.
+TRW is placed at the upper left of TUT.
+NJY is at the bottom and UMF is on the top.
+The object AMF is positioned directly below the object AKI.
+YQI is at ZSN’s 9 o'clock.
+BZD is over there and PFJ is on the left.
+CSQ is diagonally above GZY to the right at a 45 degree.
+QOK and CSQ are in a vertical line with QOK on top.
+YWP is there and IJA is at the 2 position of a clock face.
+CBA is on the same horizontal plane directly left to AAT.
+WZH is above RHF and to the left of RHF.
+GTX is to the upper left of FKB.
+GZY and ZEC are in a horizontal line with GZY on the left.
+MHM is directly north west of QUK.
+OGL is sitting at the upper left position to RKD.
+RYM presents lower right to NJY.
+HAY is sitting at the 12:00 position to FSO.
+UMF is placed at the upper left of UYK.
+SKH is to the bottom-left of GLC.
+WVH is to the bottom-left of EVA.
+AKI and OIE are in a horizontal line with AKI on the left.
+BMH and UYK are both there with the object UYK below the object BMH.
+RHF is directly above NDK.
+FNB is at the 12 o'clock position relative to QOK.
+LWZ is over there and LQG is directly below it.
+RIV presents right to FDA.
+The object labeled AAT is positioned to the left of the object labeled BVD.
+EXM and WHD are parallel, and WHD is to the right of EXM.
+RHA is above YQI at 2 o'clock.
+YWP is diagonally to the upper right of FNB.
+QUK is on the left and UMJ is on the right.
+TRG is sitting at the upper left position to VIE.
+BVD is to the left of WVH and below WVH at approximately a 45 degree angle.
+FDA is to the bottom left of LQG.
+LWZ is to the left of WZH horizontally.
+UMJ is directly south east of PFJ.
+HOC is at the 3 o'clock position relative to HTJ.
+EXM is positioned in the top left corner of SKH.
+VCB and UCY are in a horizontal line with UCY on the right.
+CPD is to the top-left of WKG.
+SGG is on the right and UCY is on the left.
+VJV is at QOB’s 9 o'clock.
+If CPD is the center of a clock face, EVA is located between 7 and 8.
+VJV and LOA are side by side with VJV to the right and LOA to the left.
+GLC is positioned in the lower left corner of AMF.
+HAY and NBZ are next to each other with HAY on the left and NBZ on the right.
+GTX is over there and ZSN is on the left of it.
+HTJ is diagonally left and below OEL.
+QOB is sitting at the 12:00 position to OGL.
+NDK and RHA are in a vertical line with NDK on top.
+HRY is positioned below RIV and to the right.
+BZD is positioned in the top left corner of FQS.
+CSE is directly above MHM.
+FQS is diagonally below HRY to the left at a 45 degree angle.
+RKD is sitting in the right direction of SGG.
+
+In which direction is the label IJA from the label OEL?

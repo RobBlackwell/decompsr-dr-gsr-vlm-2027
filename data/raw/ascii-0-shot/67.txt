@@ -1,0 +1,64 @@
+                        PCB
+                      / |
+                    /   |
+            ZFG---IFZ   YTI
+            |             \
+            |               \
+            YPI               WFF
+            |
+            |
+            OZF---KAO   QNC---FUB   YWH
+                /     /     /     /   \
+              /     /     /     /       \
+            NSC   AIC   UQE---SKY         IRM
+              \   |                     /
+                \ |                   /
+                  HMV               VHZ
+                                    |
+                                    |
+                        RQL   ZWA---VUK
+                      / |   /
+                    /   | /
+                  KAD   VLN   YPO---ERA---HYY
+                /               \           \
+              /                   \           \
+            CQC   WSE         WOL---QBN         TLS               YND---HFS         KXN
+              \ /   \         |                   \             /     /           / |
+              / \     \       |                     \         /     /           /   |
+            CPU   EDI   NMQ---TVY                     USK---XED   PMR   GQY---JJW   KMJ
+              \ /                                               /     /           /
+              / \                                             /     /           /
+            FFG   SVK                                 FZN   HBY---QZB         WAE
+          /       |                                 /   \                       \
+        /         |                               /       \                       \
+TGO   ESQ---SUL   EYC---QGP                     FCY   PLN---ZZS                     HOH   EZT---UPX
+| \         |         /                         |       \                           |   /     /
+|   \       |       /                           |         \                         | /     /
+IVJ   VMU---GRB   VKO---PMB   OCK---QXP         WGD         PIS---XYY               FAI   COH
+|                         \ /         \         |               /                       /
+|                         / \           \       |             /                       /
+XAR               XRK---SXE   VPR   BIT   IKS   HLG   XST   QNU               HJF---VZR
+  \               |         /     /   \ /         \ /   \     \               |
+    \             |       /     /     / \         / \     \     \             |
+      VTV---ZHV   VVC   LDQ   CYI   NGK---ITJ   ISM---VPV   EWL   PNB---WLA   SEA   XMN
+              \ /         \   |                               \           \ /     /   \
+              / \           \ |                                 \         / \   /       \
+            JKK---BTX         DDV                                 ILM   PPJ   PRL         TCT
+                                                                  |       \                 \
+                                                                  |         \                 \
+                                                                  OBA         NPB               ZZW
+                                                                    \         |                 |
+                                                                      \       |                 |
+                                                                        PER   THQ               KOX---IBI               QRX
+                                                                        |     |                         \             /
+                                                                        |     |                           \         /
+                                                                        STS   ARW                     JSG---LRT   BLL
+                                                                        |     |                       |         /
+                                                                        |     |                       |       /
+                                                                        ORZ   SUK                     LXE   UJA---PXT---CZO
+                                                                          \ /                           \             /
+                                                                          / \                             \         /
+                                                                        XPX   OQF                           CNB---POM
+                                                                          \   |
+                                                                            \ |
+                                                                              VPH

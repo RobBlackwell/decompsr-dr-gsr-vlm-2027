@@ -1,0 +1,70 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+AGS is to the bottom-left of SYN.
+Object ZZZ is above object DRW and to the left of it, too.
+LBV is sitting in the left direction of TFU.
+HGX is at the 12 o'clock position relative to GBV.
+HUV is on the top of ZZZ and is on the same vertical plane.
+The object FHI is positioned directly above the object UCO.
+QNT is directly south west of XQI.
+SGA is sitting at the 12:00 position to APB.
+JKF is at XWW's 12 o'clock.
+The object ZLE is positioned below and to the right of the object HML.
+RXT is at a 45 degree angle to WVV, in the lower lefthand corner.
+TIR is at the 9 o'clock position relative to VJH.
+BHB is positioned above FHI and to the right.
+TFU is to the top-right of WNI.
+KNI is below YWR at 4 o'clock.
+GBV is placed on the top of MXV.
+HGX is over there and APB is on the left.
+BBH is to the right and below FXC at an angle of about 45 degrees.
+PYS is positioned in the top left corner of QGZ.
+WJK is on the lower right of LWZ.
+MCK is below and to the left of AGS.
+MIW is on the lower left of FDG.
+SHE presents lower right to WGF.
+The object labeled UCO is positioned to the right of the object labeled SGA.
+MXV is to the right of XRJ and is on the same horizontal plane.
+IME is to the top-right of SOZ.
+FVT is at a 45 degree angle to TIR, in the lower righthand corner.
+BBE is over there and YWR is on the left of it.
+UYL is positioned right to JKF.
+XRJ is to the bottom-right of FVT.
+DQA is at the bottom of BHB.
+The objects HNZ and NZP are over there. The object HNZ is lower and slightly to the left of the object NZP.
+USR is sitting at the lower position to KNI.
+UNB is diagonally right and below MCK.
+QNT and FXC are parallel, and FXC is to the right of QNT.
+MBA is to the bottom left of EVQ.
+TGQ is sitting at the 3:00 position to IME.
+EVQ is to the bottom right of LBC.
+The object SYN is upper and slightly to the left of the object LBV.
+The object labeled HSG is positioned to the left of the object labeled UNB.
+SOZ is north east of KDR.
+XHH is positioned down and to the left of BBH.
+The object NZP is positioned below and to the right of the object YIS.
+If UYL is the center of a clock face, VJH is located between 1 and 2.
+XWW is on the lower right of RXT.
+IWP and DQA are vertical and IWP is below DQA.
+IRR is below HSG and to the left of HSG.
+YIS is sitting at the 9:00 position of SHE.
+The object labeled QPQ is positioned to the left of the object labeled IRR.
+INI is on the right and HUV is on the left.
+KDR is diagonally below XHH to the right at a 45 degree angle.
+SFM is over there with INI below.
+WNI is to the bottom right of AXR.
+AXR is south east of MIW.
+LPK is positioned down and to the left of QPQ.
+BBE is above and to the right of SFM.
+LWZ is placed at the lower left of PYS.
+LBC is positioned up and to the right of TGQ.
+LPK and DRW are both there with the object DRW is to the right of object LPK.
+HML is sitting at the 12:00 position to HNZ.
+FDG is at the bottom of ZLE vertically.
+WVV is on the right and WJK is on the left.
+QGZ is below MBA.
+WGF is positioned right to IWP.
+
+In which direction is the label USR from the label XQI?

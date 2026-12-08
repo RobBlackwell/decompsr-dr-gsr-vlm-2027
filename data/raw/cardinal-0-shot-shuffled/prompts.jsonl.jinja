@@ -1,0 +1,9 @@
+{#- A prompt per question: the question as the single user message of a
+    chat, keeping the question's id so an answer can be matched back to
+    the question it was asked from. -#}
+{% for question in jsonl("questions.jsonl") -%}
+{{ {
+     "id": question.id,
+     "messages": [{"role": "user", "content": question.question}],
+   } | json }}
+{% endfor -%}

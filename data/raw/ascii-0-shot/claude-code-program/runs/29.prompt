@@ -1,0 +1,31 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+            VPR
+          /
+        /
+BSN---HTY   TGT
+  \       / |
+    \   /   |
+      HCP   AWN
+            |
+            |
+            KYB
+              \
+                \
+            UYA---BAG
+```
+In which direction is the label VPR from the label UYA?

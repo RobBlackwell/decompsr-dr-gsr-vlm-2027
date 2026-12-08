@@ -1,0 +1,61 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+      XQI
+    /
+  /
+QNT---FXC                           LBC
+        \                         /   \
+          \                     /       \
+            BBH         IME---TGQ         EVQ                     BHB
+          /           /                 /                       / |
+        /           /                 /                       /   |
+      XHH         SOZ         PYS   MBA                     FHI   DQA
+        \       /           /   \   |                       |     |
+          \   /           /       \ |                       |     |
+            KDR         LWZ         QGZ               SGA---UCO   IWP---WGF
+                          \                           |                   \
+                            \                         |                     \
+                              WJK---WVV   TIR---VJH   APB---HGX         YIS---SHE
+                                  /         \ /             |             \
+                                /           / \             |               \
+                              RXT   JKF---UYL   FVT         GBV         HML   NZP
+                                \   |             \         |           | \ /
+                                  \ |               \       |           | / \
+                                    XWW               XRJ---MXV         HNZ   ZLE
+                                                                              |
+                                                                              |
+                                                                              FDG
+                                                                            /
+                                                                          /
+                                                                        MIW   SYN
+                                                                          \ /   \
+                                                                          / \     \
+                                                      YWR---BBE         AGS   AXR   LBV---TFU
+                                                        \ /           /         \       /
+                                                        / \         /             \   /
+                                                      SFM   KNI   MCK               WNI
+                                                      |     |       \
+                                                      |     |         \
+                                                HUV---INI   USR   HSG---UNB
+                                                |               /
+                                                |             /
+                                                ZZZ   QPQ---IRR
+                                                  \ /
+                                                  / \
+                                                LPK---DRW
+```
+In which direction is the label USR from the label XQI?

@@ -1,0 +1,14 @@
+DEBUG     Nov 11 01:11:34.272 [1]: sending stored logs
+NOTICE    Nov 11 01:11:34.272 [1]: Initializing tinyproxy ...
+NOTICE    Nov 11 01:11:34.272 [1]: Reloading config file
+NOTICE    Nov 11 01:11:34.272 [1]: Reloading config file finished
+DEBUG     Nov 11 01:11:34.272 [1]: done sending stored logs
+CONNECT   Nov 11 01:11:34.471 [1]: Connect (file descriptor 5): 172.18.0.3
+CONNECT   Nov 11 01:11:34.471 [1]: Connect (file descriptor 6): 172.18.0.3
+CONNECT   Nov 11 01:11:34.471 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Nov 11 01:11:34.471 [1]: Request (file descriptor 6): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Nov 11 01:11:34.486 [1]: Established connection to host "api.anthropic.com" using file descriptor 7.
+CONNECT   Nov 11 01:11:34.487 [1]: Established connection to host "api.anthropic.com" using file descriptor 8.
+CONNECT   Nov 11 01:11:34.780 [1]: Connect (file descriptor 5): 172.18.0.3
+CONNECT   Nov 11 01:11:34.780 [1]: Request (file descriptor 5): CONNECT api.anthropic.com:443 HTTP/1.1
+CONNECT   Nov 11 01:11:34.788 [1]: Established connection to host "api.anthropic.com" using file descriptor 6.

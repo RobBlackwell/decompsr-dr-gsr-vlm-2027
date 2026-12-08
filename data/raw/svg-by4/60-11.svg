@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="560" viewBox="0 0 1360 560">
+  <rect width="1360" height="560" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="180" y1="280" x2="280" y2="180"/>
+    <line x1="180" y1="80" x2="80" y2="180"/>
+    <line x1="1180" y1="380" x2="1280" y2="480"/>
+    <line x1="680" y1="480" x2="780" y2="380"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="SOZ">
+      <circle cx="280" cy="180" r="30"/>
+      <text x="280" y="180" fill="#000000">SOZ</text>
+    </g>
+    <g id="KDR">
+      <circle cx="180" cy="280" r="30"/>
+      <text x="180" y="280" fill="#000000">KDR</text>
+    </g>
+    <g id="XHH">
+      <circle cx="80" cy="180" r="30"/>
+      <text x="80" y="180" fill="#000000">XHH</text>
+    </g>
+    <g id="BBH">
+      <circle cx="180" cy="80" r="30"/>
+      <text x="180" y="80" fill="#000000">BBH</text>
+    </g>
+    <g id="NZP">
+      <circle cx="1280" cy="480" r="30"/>
+      <text x="1280" y="480" fill="#000000">NZP</text>
+    </g>
+    <g id="YIS">
+      <circle cx="1180" cy="380" r="30"/>
+      <text x="1180" y="380" fill="#000000">YIS</text>
+    </g>
+    <g id="UYL">
+      <circle cx="680" cy="480" r="30"/>
+      <text x="680" y="480" fill="#000000">UYL</text>
+    </g>
+    <g id="VJH">
+      <circle cx="780" cy="380" r="30"/>
+      <text x="780" y="380" fill="#000000">VJH</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,97 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+                                                KPC---CMC
+                                                |     |
+                                                |     |
+                                                ZXQ   UTA
+                                                  \
+                                                    \
+                                          CHH---QUY---ULS
+                                          |
+                                          |
+                                          FAA
+                                        /
+                                      /
+                                    UIW
+                                      \
+                                        \
+                                          FTN
+                                        /
+                                      /
+                                    MWK         IRQ---XGP         TBK
+                                      \       /     /           /   \
+                                        \   /     /           /       \
+                                          NNI   CIC---KJZ   FQK         YDP
+                                                    /       |         /
+                                                  /         |       /
+                                                EFX   FDJ---XFY   YQA
+                                                  \ /           /
+                                                  / \         /
+                                                HFY   SXE   OGV
+                                                |       \ /
+                                                |       / \
+                                                SSY   VRS---GAA
+                                              /
+                                            /
+                                          JTO
+                                          |
+                                          |
+                                          ICQ
+                                            \
+                                              \
+                                                ZGH
+                                                |
+                                                |
+                                          QIV   MMR
+                                        /   \ /
+                                      /     / \
+                        CTD         XOM   UFB   KKM
+                      / |         /       |     |
+                    /   |       /         |     |
+                  MZE   VIW   EZQ         NZS---XWR
+                    \ /       |
+                    / \       |
+                  ONX   QVE---AKU
+                    \
+                      \
+NCS---LYM   YQG---LCB---EWZ
+  \ /     /
+  / \   /
+TYU   NIA
+|
+|
+HEY
+  \
+    \
+      GIC---MLA
+              \
+                \
+                  JMD---TTW
+                        |
+                        |
+                        CVQ
+                          \
+                            \
+                              ZVM
+                              |
+                              |
+                              YRY---HFP---UBN
+                                            \
+                                              \
+                                          NOQ---NCM
+```
+In which direction is the label NOQ from the label UTA?

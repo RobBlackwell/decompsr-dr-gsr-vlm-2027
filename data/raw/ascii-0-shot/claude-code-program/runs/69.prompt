@@ -1,0 +1,91 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+                        PUN---RZY
+                          \ /
+                          / \
+                        GBS   WTX---VPU
+                      /             |
+                    /               |
+FQP               ASL               BVW---WBP
+  \                 \                       \
+    \                 \                       \
+      CSA               JTY---NAP   WKF---NTB   GRW---YIM
+        \                     |   /       |         /
+          \                   | /         |       /
+      JCX---IFT               DDQ   MXD---APC   FEQ
+        \                           |         /
+          \                         |       /
+            CDB                     YIO   GSP
+          /                         |     |
+        /                           |     |
+      QRF         ETJ---FLF         BBH   ORW               YOC---WAU
+    /               \     \       /     /                           \
+  /                   \     \   /     /                               \
+ZRR---YEC         VRV---PQD   TLY   OZV                           RQV   GGW
+        \       /                     \                           | \   |
+          \   /                         \                         |   \ |
+            ELI                           MOQ                     CXS   ZJI
+                                          |                       |
+                                          |                       |
+                                          RLF                     QYH---FRT   BFF
+                                          |                           /       | \
+                                          |                         /         |   \
+                                    XYA---FPY                     LXI         NZG   WXI---BHT
+                                    |                           /             |           |
+                                    |                         /               |           |
+                                    HEI                     GAZ               HHQ---GHT   XKV
+                                  /                           \                   /       |
+                                /                               \               /         |
+                              DBP                                 VEL   AYB---RSO         DGP
+                                \                                 |   /                 /
+                                  \                               | /                 /
+                                    AVO                           HFL               UXF
+                                    |                                             /
+                                    |                                           /
+                                    OWC---KSD                           WUC---ELT
+                                          |                               \
+                                          |                                 \
+                                          XDR                     PJU---XDX   YHU---ESC
+                                          |                     /       |         /
+                                          |                   /         |       /
+                                          TID               VFV---FRE   SKT   GGF
+                                            \                   /       |       \
+                                              \               /         |         \
+                                                UBN---THJ   DGT---KFN   ZJP   TWW---TCA   FKA
+                                                        \           \     \   |         /   \
+                                                          \           \     \ |       /       \
+                                                            YSS   VFZ   RXL   LST   JMW         EGH
+                                                          /     / |     |           |           |
+                                                        /     /   |     |           |           |
+                                                      PON   ILB   WCD   FBN---ERF   FDF   YVT---AEN
+                                                        \ /       |           |   /       |
+                                                        / \       |           | /         |
+                                                      YXK   IWD---OIR         RFH   LJN---UYG
+                                                        \                             \
+                                                          \                             \
+                                                            NAW---CQZ   VFW---XEW---NKV   ELG
+                                                                  |     |           |     |
+                                                                  |     |           |     |
+                                                            VKP---ZXA   KPW   BZO---BKN   OXJ
+                                                            |           |     |           |
+                                                            |           |     |           |
+                                                            XEB         NAO   TAC   CZX---XQM
+                                                              \       /     /     /
+                                                                \   /     /     /
+                                                                  PPJ   OLW---UUS
+```
+In which direction is the label FQP from the label YOC?

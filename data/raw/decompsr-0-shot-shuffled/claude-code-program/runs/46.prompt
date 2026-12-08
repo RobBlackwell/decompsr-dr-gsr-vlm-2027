@@ -1,0 +1,38 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+NTZ is positioned in the top right corner of JYD.
+VUO is positioned above and to the left of VLL.
+SHV is above and to the left of FMN.
+PCH presents right to SDA.
+The object VLL is upper and slightly to the right of the object GAD.
+The object AEW is positioned directly below the object JWZ.
+YJZ is to the bottom right of VEZ.
+VEZ is above PCH at 2 o'clock.
+ZPY is upper right to RHS.
+GAD presents left to ABB.
+FSU is diagonally right and below BEL.
+TJJ is on the right and OUD is on the left.
+OUD is sitting at the 3:00 position to QZJ.
+TJJ is there and QLS is at the 2 position of a clock face.
+RHS is on the right and YJZ is on the left.
+SDA is to the right and below YGQ at an angle of about 45 degrees.
+SNY is south west of SHV.
+JWZ is to the left and above SNY at an angle of about 45 degrees.
+FMN is on top of XWL.
+JYD is to the left of SPA horizontally.
+XWL is on the right side to QLS.
+AEW and NLX are next to each other with NLX at the bottom AEW on the top.
+GQD is at OJO's 6 o'clock.
+FGH is directly north east of NTZ.
+The object DQT is positioned below and to the left of the object GQD.
+PRY is below ZPY and to the right of ZPY.
+YGQ is on the right side and below DQT.
+OJO is to the right of AQR with a small gap between them.
+BEL is on the right and FGH is on the left.
+QZJ is sitting at the upper right position to VUO.
+ABB is below and to the left of PRY.
+AQR is sitting at the upper right position to FSU.
+
+In which direction is the label NLX from the label SPA?

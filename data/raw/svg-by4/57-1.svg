@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="1460" viewBox="0 0 660 1460">
+  <rect width="660" height="1460" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="480" y1="680" x2="580" y2="580"/>
+    <line x1="80" y1="480" x2="80" y2="380"/>
+    <line x1="280" y1="180" x2="180" y2="80"/>
+    <line x1="380" y1="1380" x2="480" y2="1380"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="JRI">
+      <circle cx="580" cy="580" r="30"/>
+      <text x="580" y="580" fill="#000000">JRI</text>
+    </g>
+    <g id="KZD">
+      <circle cx="480" cy="680" r="30"/>
+      <text x="480" y="680" fill="#000000">KZD</text>
+    </g>
+    <g id="QKM">
+      <circle cx="80" cy="480" r="30"/>
+      <text x="80" y="480" fill="#000000">QKM</text>
+    </g>
+    <g id="IOA">
+      <circle cx="80" cy="380" r="30"/>
+      <text x="80" y="380" fill="#000000">IOA</text>
+    </g>
+    <g id="CVH">
+      <circle cx="180" cy="80" r="30"/>
+      <text x="180" y="80" fill="#000000">CVH</text>
+    </g>
+    <g id="HGI">
+      <circle cx="280" cy="180" r="30"/>
+      <text x="280" y="180" fill="#000000">HGI</text>
+    </g>
+    <g id="SKA">
+      <circle cx="380" cy="1380" r="30"/>
+      <text x="380" y="1380" fill="#000000">SKA</text>
+    </g>
+    <g id="BDD">
+      <circle cx="480" cy="1380" r="30"/>
+      <text x="480" y="1380" fill="#000000">BDD</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,24 @@
+\begin{table*}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrrrrrrrrrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{above} & \multicolumn{2}{c}{upper-right} & \multicolumn{2}{c}{right} & \multicolumn{2}{c}{lower-right} & \multicolumn{2}{c}{below} & \multicolumn{2}{c}{lower-left} & \multicolumn{2}{c}{left} & \multicolumn{2}{c}{upper-left} \\
+\cmidrule(lr){2-3} \cmidrule(lr){4-5} \cmidrule(lr){6-7} \cmidrule(lr){8-9} \cmidrule(lr){10-11} \cmidrule(lr){12-13} \cmidrule(lr){14-15} \cmidrule(lr){16-17}
+model & C & I & C & I & C & I & C & I & C & I & C & I & C & I & C & I \\
+\midrule
+gemini-3.1-pro-preview-high & 877 & -- & 932 & 63k & 603 & \textcolor{gray}{4.0k} & 747 & 63k & 904 & \textcolor{gray}{2.1k} & 779 & 63k & 424 & -- & 979 & 37k \\
+claude-opus-5.5-high & 132 & -- & 334 & 382 & 173 & -- & 306 & 262 & 166 & -- & 330 & 394 & 130 & -- & 338 & 363 \\
+qwen3.7-plus & 1.0k & \textcolor{gray}{1.8k} & 1.1k & 13k & 1.4k & -- & 873 & 8.5k & 1.1k & \textcolor{gray}{17k} & 918 & 20k & 700 & -- & 1.3k & 14k \\
+grok-4.7-high & 1.4k & \textcolor{gray}{12k} & 2.7k & 44k & 1.3k & \textcolor{gray}{27k} & 2.1k & 35k & 4.2k & \textcolor{gray}{5.5k} & 2.4k & 28k & 1.3k & \textcolor{gray}{1.4k} & 3.7k & 30k \\
+mistral-large-4-0-high & 1.4k & \textcolor{gray}{6.5k} & 1.4k & 16k & 706 & \textcolor{gray}{2.1k} & 1.0k & 37k & 3.1k & \textcolor{gray}{452} & 1.0k & 15k & 874 & -- & 1.5k & 17k \\
+gemini-3.8-flash-high & 1.5k & \textcolor{gray}{5.0k} & 1.6k & 37k & 1.4k & -- & 1.7k & 42k & 1.4k & -- & 1.4k & 35k & 569 & -- & 1.8k & 32k \\
+gpt-6-luna-high & 133 & -- & 98 & 2.2k & 50 & \textcolor{gray}{536} & 82 & 9.6k & 67 & \textcolor{gray}{7.3k} & 102 & 11k & 47 & -- & 96 & 10k \\
+deepseek-v4-pro-0813-high & 1.2k & -- & 2.6k & \textcolor{gray}{22k} & 536 & -- & 2.0k & \textcolor{gray}{47k} & 598 & -- & 2.4k & 35k & 466 & -- & 2.2k & \textcolor{gray}{6.1k} \\
+fm & \textcolor{gray}{17} & 23 & 23 & 19 & \textcolor{gray}{19} & 19 & 23 & 19 & 19 & 15 & 23 & 19 & \textcolor{gray}{19} & 11 & 23 & 17 \\
+\bottomrule
+\end{tabular}
+\caption{Median output tokens, reasoning included, of each model's correct (C) and incorrect (I) answers, by the direction of the correct answer, in the DecompSR, Cardinal Directions, PNG, SVG and ASCII experiments together. Medians of fewer than 5 answers are grey; -- marks none.}
+\label{tab:token-medians}
+\end{table*}

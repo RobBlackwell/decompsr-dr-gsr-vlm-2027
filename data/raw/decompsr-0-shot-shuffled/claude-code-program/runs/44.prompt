@@ -1,0 +1,38 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+EXJ is below MJP and to the right of MJP.
+BZH is on the right side and top of HZS.
+CNS is slightly off center to the top left and KOG is slightly off center to the bottom right.
+GTI is to the top right of EBN.
+HZQ and TGQ are parallel, and HZQ is on top of TGQ.
+URV is below MDV and to the right of MDV.
+UZP is sitting at the 9:00 position of SNW.
+XQZ presents left to GDF.
+PUE presents over HZQ.
+ZKQ presents over BZH.
+IOE and SHK are both there with the object IOE above the object SHK.
+ZKQ and EJY are parallel, and EJY on the right of ZKQ.
+EBN is to the top right of MZE.
+VGE is at PUE’s 9 o'clock.
+VOX is below DZJ with a small gap between them.
+HZS is sitting in the right direction of YZD.
+TGQ is placed at the lower left of UZP.
+LRS is positioned up and to the right of VOX.
+MZE is to the right of EXJ.
+HOI and IOE are both there with the object HOI above the object IOE.
+If QWO is the center of a clock face, TCB is located between 10 and 11.
+MJP is placed in the right direction of EJY.
+DZJ is to the top-right of GTI.
+SPY is at a 45 degree angle to QWO, in the upper righthand corner.
+KOG is to the top of URV vertically.
+SHK is sitting at the 12:00 position to YXT.
+GDF presents over VGE.
+YZD and SPY are in a vertical line with YZD on top.
+MDV is on top of HOI.
+SNW is at the 12 o'clock position relative to LRS.
+XZX is positioned above CNS and to the left.
+XZX and TCB are in a horizontal line with TCB on the right.
+
+In which direction is the label XQZ from the label YXT?

@@ -1,0 +1,14 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+MNR is directly below JCZ.
+MHL presents lower left to FHB.
+QQS is positioned down and to the left of STE.
+FHB is below MNR with a small gap between them.
+KDN is positioned in the top right corner of YSX.
+QQS and UKM are horizontal and UKM is to the right of QQS.
+The object JCZ is lower and slightly to the left of the object UKM.
+MHL and YSX are parallel, and YSX on the right of MHL.
+
+In which direction is the label KDN from the label STE?

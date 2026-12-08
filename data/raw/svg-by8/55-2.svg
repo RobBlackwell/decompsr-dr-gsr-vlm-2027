@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1760" height="960" viewBox="0 0 1760 960">
+  <rect width="1760" height="960" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="980" y1="880" x2="880" y2="780"/>
+    <line x1="1580" y1="480" x2="1580" y2="580"/>
+    <line x1="1480" y1="380" x2="1580" y2="480"/>
+    <line x1="180" y1="580" x2="80" y2="480"/>
+    <line x1="1680" y1="80" x2="1580" y2="180"/>
+    <line x1="1580" y1="180" x2="1480" y2="280"/>
+    <line x1="1180" y1="380" x2="1280" y2="380"/>
+    <line x1="1280" y1="280" x2="1380" y2="280"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="XLQ">
+      <circle cx="880" cy="780" r="30"/>
+      <text x="880" y="780" fill="#000000">XLQ</text>
+    </g>
+    <g id="FQV">
+      <circle cx="980" cy="880" r="30"/>
+      <text x="980" y="880" fill="#000000">FQV</text>
+    </g>
+    <g id="JCF">
+      <circle cx="1580" cy="580" r="30"/>
+      <text x="1580" y="580" fill="#000000">JCF</text>
+    </g>
+    <g id="TJA">
+      <circle cx="1580" cy="480" r="30"/>
+      <text x="1580" y="480" fill="#000000">TJA</text>
+    </g>
+    <g id="EUS">
+      <circle cx="1480" cy="380" r="30"/>
+      <text x="1480" y="380" fill="#000000">EUS</text>
+    </g>
+    <g id="UKL">
+      <circle cx="80" cy="480" r="30"/>
+      <text x="80" y="480" fill="#000000">UKL</text>
+    </g>
+    <g id="RWG">
+      <circle cx="180" cy="580" r="30"/>
+      <text x="180" y="580" fill="#000000">RWG</text>
+    </g>
+    <g id="HOG">
+      <circle cx="1580" cy="180" r="30"/>
+      <text x="1580" y="180" fill="#000000">HOG</text>
+    </g>
+    <g id="MHD">
+      <circle cx="1680" cy="80" r="30"/>
+      <text x="1680" y="80" fill="#000000">MHD</text>
+    </g>
+    <g id="XGR">
+      <circle cx="1480" cy="280" r="30"/>
+      <text x="1480" y="280" fill="#000000">XGR</text>
+    </g>
+    <g id="GEF">
+      <circle cx="1280" cy="380" r="30"/>
+      <text x="1280" y="380" fill="#000000">GEF</text>
+    </g>
+    <g id="RVM">
+      <circle cx="1180" cy="380" r="30"/>
+      <text x="1180" y="380" fill="#000000">RVM</text>
+    </g>
+    <g id="YXN">
+      <circle cx="1380" cy="280" r="30"/>
+      <text x="1380" y="280" fill="#000000">YXN</text>
+    </g>
+    <g id="MNB">
+      <circle cx="1280" cy="280" r="30"/>
+      <text x="1280" y="280" fill="#000000">MNB</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="560" viewBox="0 0 460 560">
+  <rect width="460" height="560" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="280" y1="480" x2="180" y2="480"/>
+    <line x1="380" y1="480" x2="280" y2="480"/>
+    <line x1="80" y1="480" x2="80" y2="380"/>
+    <line x1="380" y1="80" x2="280" y2="180"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="PKB">
+      <circle cx="180" cy="480" r="30"/>
+      <text x="180" y="480" fill="#000000">PKB</text>
+    </g>
+    <g id="KBR">
+      <circle cx="280" cy="480" r="30"/>
+      <text x="280" y="480" fill="#000000">KBR</text>
+    </g>
+    <g id="EWF">
+      <circle cx="380" cy="480" r="30"/>
+      <text x="380" y="480" fill="#000000">EWF</text>
+    </g>
+    <g id="BIJ">
+      <circle cx="80" cy="380" r="30"/>
+      <text x="80" y="380" fill="#000000">BIJ</text>
+    </g>
+    <g id="BXY">
+      <circle cx="80" cy="480" r="30"/>
+      <text x="80" y="480" fill="#000000">BXY</text>
+    </g>
+    <g id="DBJ">
+      <circle cx="380" cy="80" r="30"/>
+      <text x="380" y="80" fill="#000000">DBJ</text>
+    </g>
+    <g id="DCX">
+      <circle cx="280" cy="180" r="30"/>
+      <text x="280" y="180" fill="#000000">DCX</text>
+    </g>
+  </g>
+</svg>

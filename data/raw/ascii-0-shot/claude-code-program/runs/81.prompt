@@ -1,0 +1,142 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+                                                                        GUQ         BNC
+                                                                        | \       /   \
+                                                                        |   \   /       \
+                                                                        XUF   DBO         ZWY                                                               GVO---FXO
+                                                                      /                     \                                                               |     |
+                                                                    /                         \                                                             |     |
+                                                                  VCN---HWX---WGO               XGA                                                         UCB   IQQ
+                                                                            /                     \                                                         |       \
+                                                                          /                         \                                                       |         \
+                                                            URR---HXJ   ELC                     LOY---GKY                                                   ODW         BFC
+                                                              \     \     \                     |                                                             \           \
+                                                                \     \     \                   |                                                               \           \
+                                                                  THV   XHF   PDQ               CED                                                         NTV   YWM         WHX
+                                                                    \     \ /                     \                                                       / |     |             \
+                                                                      \   / \                       \                                                   /   |     |               \
+                                                                        FHZ   LDF                     OQB                                             MCC   IKO   KHW         PCE---IXC
+                                                                              |                     /                                               /               \           \
+                                                                              |                   /                                               /                   \           \
+                                                                              HXZ   ISZ---BQT   UBV         HLG---FQZ                     XQZ---CVW         UON         CTT---DLH   GJY
+                                                                              |     |     |       \           \     \                   /                   | \             /         \
+                                                                              |     |     |         \           \     \               /                     |   \         /             \
+                                                                        WRY---PVE   USL   RSO   MMC---WLV         XQV   SOX         XIS         DYT         NAK   YXI---ZKY   XVV         SBK
+                                                                          \           \ /       |               /       |         /           / |           |               /   \         |
+                                                                            \         / \       |             /         |       /           /   |           |             /       \       |
+                                                                  TJD---IRP---COC   ZAO   YBW   QXM         KAL---LFH   VOT   BAL   FEA---QQJ   WOT   SPR   WUK   ROX   UAX         GVT   TUW
+                                                                  |                   \ /     /                   |     |   /         \           \ /   \ /     / |     |             \ /
+                                                                  |                   / \   /                     |     | /             \         / \   / \   /   |     |             / \
+                                                                  QQU         LUL   SAB   QDV               TQR---GGI   RKK   FQE   LCX---OOD   GKB   VJU   DWY   SBQ   PFE   KFR   VNM   JGH   YBR---TPL   CZU
+                                                                  |           | \   |                       |               /   \     \         |                 |     |     | \   |       \ /         \ /   \
+                                                                  |           |   \ |                       |             /       \     \       |                 |     |     |   \ |       / \         / \     \
+                                                                  SEF   MPE---DFG   MGY                     TBF         JZC   YGZ   LNK---CEC   BTR---GWI---CKG   RSR---AHN   PKD   HQL   TIC   QAR   TTU   RXI---CKU
+                                                                /     /                                       \       /     /   \                           |               /           /     /     /
+                                                              /     /                                           \   /     /       \                         |             /           /     /     /
+                                                            OUV   OEW   BQP---OGA         NWK---KYQ---IFS---HBD   IRT   GZI   PZM   VRJ---TIZ               OZC   BZD   LQK   GEW   LGC   HAV   UTV
+                                                              \     \   |     |           |               /           /       | \         |               /     /   \     \ / |       \     \   |
+                                                                \     \ |     |           |             /           /         |   \       |             /     /       \   / \ |         \     \ |
+                                                                  YMD   YXJ   XEQ         QLS---ZIZ   UZZ         RBC---LZL   TCZ   BWC   MDZ         MVJ---QDP   NPH   DVU   GRA   QRV   OFO   HQD
+                                                                    \           \             /     /                 /     /     /         \                   /   \             / |   /
+                                                                      \           \         /     /                 /     /     /             \               /       \         /   | /
+                                                                        GUL---CBC   XJD   CLD   PFR               GPW   VZP   KFG         PHZ   APW         XFI   QMT   IRE   AYA   YYQ
+                                                                            /     /         \     \                 \ /     /             | \   |             \ / |       \ /
+                                                                          /     /             \     \               / \   /               |   \ |             / \ |       / \
+                                                                        MGA   HYF---EMP         JQY   JRS         LAM   EQC               GYI   UFE   JDY---CZH   JNX   SFW   YCX
+                                                                        |             \       /         \           \                     |           |               /         \
+                                                                        |               \   /             \           \                   |           |             /             \
+                                                                        RDF               ZSM         NVS   WOB         MOU---PET   OPV   PLK   SPP---JUI   AEV   UZT---DWU   ZPA---YNA
+                                                                          \                         /   \ /                   |   / |     |       \         | \           \     \
+                                                                            \                     /     / \                   | /   |     |         \       |   \           \     \
+                                                                        DDI---URM   UFJ         CQT   IZG   LGV---HIH   OJX   SDM   UQL   DJF   GQB---YGB   XTN   WRL         TOU   UFX
+                                                                          \         | \       /       |             \ /   \       /     /         \         |       \       /     /
+                                                                            \       |   \   /         |             / \     \   /     /             \       |         \   /     /
+                                                                  AEG---WDM---FJT   WND   JXN   JUW---ABC   STN   QIK---GYF   VWX   KAS         CSV---WHE   PLF   ZJP   LKC   CIP---HNQ
+                                                                /                   |             \         | \                       \         |             \ / |               /
+                                                              /                     |               \       |   \                       \       |             / \ |             /
+                                                            KUR                     TMB   DQR---JFW   CLW   DSJ   RNQ               KFD---SSW   RCT         SLY   EOL   AMU---JIK
+                                                          /                         |     |     |       \   |     |               /             |             \         |
+                                                        /                           |     |     |         \ |     |             /               |               \       |
+                                                      ZTF                     BQI   QSL   LAB   LYO---ULM   AWC   VEW---JCO   TKA---YTC         AHI               GML   OXR   DMB   BEE
+                                                      |                       | \   |     |           |                 |         /             |               /       |   /   \ / |
+                                                      |                       |   \ |     |           |                 |       /               |             /         | /     / \ |
+                                                WNM---YJO                     MKP   TCN   EDS         INO   YQJ---RVF   HVF   EJQ   UQT---BNW   HVY   DAE   SDS         UHW   SGT   IYM
+                                                  \                           |           |             \ /     /         \ /     /         \ /     / |     |                 |
+                                                    \                         |           |             / \   /           / \   /           / \   /   |     |                 |
+                                                      MJP                     XWO---KVF   MIU         OGM   PEF   GST   WSC   AGF         DZD   LXX   TBE---RXV   HFB---YTG---OAT
+                                                        \                             \   |           |         /   \ /                   |                     /
+                                                          \                             \ |           |       /     / \                   |                   /
+                                                INQ         JNW   LEB---BFP---FCY         UJM         SGJ   FLW---KGJ   SKZ   ZCH   WQI---XKQ         GRQ---NVK
+                                              / |             \ /             |                     /                 /     / |   /                   |
+                                            /   |             / \             |                   /                 /     /   | /                     |
+                                          TRK   FAT   NVB---OTQ   OKI   UVH---JZA   PCL   SDR---FCO         GMO   FKW---SST   LWX                     IHE
+                                          |     |   /               \ /           / |     |               /   \                                       |
+                                          |     | /                 / \         /   |     |             /       \                                     |
+                                          LUC   LTY   ROV   YAW---NVT   BSW---QMB   PEK   WWE         LSH         KOJ   QVR   RCH---OZO               OMA         YQU
+                                            \         | \     \                       \ /           /             |   / |       \ /                 /             | \
+                                              \       |   \     \                     / \         /               | /   |       / \               /               |   \
+                                    XDP---WGB   UVB   QMP   VPA   NPJ         WPS   YVK   NQI   UCL         ONM   YZP   QSQ   ITW   HMD   HQE   YRA               KGM   JKZ
+                                      \     \   |       \ /       |         /   \ /     /         \         | \         |     |     |   /   \     \             /       |
+                                        \     \ |       / \       |       /     / \   /             \       |   \       |     |     | /       \     \         /         |
+                                    BRV---ASF   WQP   PAA   XME   OWK---FIG   YTE   GSZ         QFN   DBR   ZYI   MMB   RHE   BYR   XXX         EHJ   LIQ   VTI         CNR
+                                      \             /       |                   \             /   \     \ /     /     /     /                 /         \   |         /
+                                        \         /         |                     \         /       \   / \   /     /     /                 /             \ |       /
+                                          CBQ   DVG         LUT   TJE               ZMJ   VMC---AUO   WMM   LQJ   WJB---XJN               TEH               OYS   JZL
+                                          |     |           |   / |                 |           |                                           \                   /
+                                          |     |           | /   |                 |           |                                             \               /
+                                          LSQ   CVC   GPL   BGK   JGE   JBT---SUD   UYT         XVW---XQX                                       CDQ         SGE
+                                        /         \ /   \         |     |       \ /                 /                                             \           \
+                                      /           / \     \       |     |       / \               /                                                 \           \
+                                    WXM---RNZ---COS   ZDU---PHL   SIB---NWE   KFY   UPS---BHN---GLF                                                   SOV---RHF---PXB
+                                                                              |
+                                                                              |
+                                          NYX---MYQ         LCI---KOL---NAU   KCY   SMC---WFJ
+                                        /       |         /           /         \ /       |
+                                      /         |       /           /           / \       |
+                                    IWI         QYU   CCU   UWG---LPT   UFD   YWA   SYK   EPG
+                                    |           |     |       \         | \ /       |     |
+                                    |           |     |         \       | / \       |     |
+                                    VRY   YFX   VLS---LTL   LKI---NOV   UQR   DOO   CWG---JVJ
+                                    |   / |               /                   |
+                                    | /   |             /                     |
+                                    EHN   HDL   IEN   RLJ---XTT   JUM   UNP---FZI
+                                        /     /   \           \   | \     \
+                                      /     /       \           \ |   \     \
+                                    YWB---HXY         IXX         TXW   WFW   HNO---KUP
+                                                    /                   |         /
+                                                  /                     |       /
+                                          HDS   RMD                     YXF   LHB
+                                        /   \   |                       |     |
+                                      /       \ |                       |     |
+                  KBX---EWL---CUI---OCY         TBJ                     ZRN   CGR
+                  |                                                     |   /
+                  |                                                     | /
+                  ABV                                       IRC   YFB   PHS
+                /                                         / |   / |
+              /                                         /   | /   |
+      UDL   IHP                                       SMI   GIZ   ABW
+    /   \ /                                           |           |
+  /     / \                                           |           |
+SKH---CCJ   JVS               KPE         MVW---AVD   ACN   MDU   JZK
+            |                 | \       /       |   /     /   \ /
+            |                 |   \   /         | /     /     / \
+            UGZ---LUW         TSV   RTD         IVT   OON   SAM   QES
+                    \       /                                 \ /
+                      \   /                                   / \
+                        JEM                                 QWR---UOA
+```
+In which direction is the label IKO from the label OON?

@@ -1,0 +1,14 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+YBT and PPV are next to each other with YBT on the top and PPV at the bottom.
+The object labeled PPV is positioned to the left of the object labeled WBB.
+OHD is over there with NFY below.
+PDF is diagonally above BDU to the right at a 45 degree.
+BDU is directly north west of FNX.
+WZC is positioned above YBT.
+WBB is to the left of OHD horizontally.
+FNX is at WZC's 3 o'clock.
+
+In which direction is the label PDF from the label NFY?

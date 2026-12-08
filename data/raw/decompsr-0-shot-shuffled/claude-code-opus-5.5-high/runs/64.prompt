@@ -1,0 +1,134 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+MFT is diagonally to the bottom right of NWP.
+CQI is above and to the right of LEO.
+ZOL is at the 3 o'clock position relative to MFT.
+JSF is at the 6 o'clock position relative to WTA.
+MBJ and UMX are parallel, and MBJ is on top of UMX.
+The object YHP is lower and slightly to the left of the object FOX.
+The object UMX is upper and slightly to the right of the object ZOL.
+GHM and HXN are parallel, and GHM is on top of HXN.
+VLS and JSJ are side by side with VLS to the right and JSJ to the left.
+MVO is sitting at the lower right position to KRZ.
+TDK is placed at the upper right of LUW.
+TSQ is positioned in the top right corner of PVS.
+SKC is positioned below and to the right of TDK.
+IZH is sitting at the lower position to LBC.
+IHJ and HCM are parallel, and HCM on the right of IHJ.
+NWP is positioned below KRB.
+OEC is over there and CIX is on the top of it.
+YYA is below YZJ with a small gap between them.
+ADZ is above and to the left of KPB.
+Object EEY is above object PBP and to the left of it, too.
+BAN is at the 9 o'clock position relative to UNA.
+PVS is above and to the right of QBR.
+EGE is below FQC at 7 o'clock.
+JQU is on the lower left of DPN.
+VLS is diagonally right and below EIN.
+QOX is positioned in the lower left corner of VET.
+CZW is to the right of ADZ and is on the same horizontal plane.
+YNF and IZF are both there with the object YNF above the object IZF.
+RLV is sitting at the top position to OND.
+The object FQC and CQC are there. The object FQC is below and slightly to the right of the object CQC.
+KXA is positioned in the lower left corner of LRL.
+The object labeled FOX is positioned to the left of the object labeled XVY.
+FUF is to the left of IZH.
+VYL is above LOS and to the left of LOS.
+QBR presents upper right to BSO.
+TTV is directly south west of JQU.
+XVY and EEY are vertical and XVY is above EEY.
+AOG is diagonally to the bottom right of UVI.
+DIC is positioned above CIX and to the left.
+YDN is positioned in the lower right corner of VNX.
+YUL is positioned below YYA and to the right.
+LRL is directly south west of CBF.
+The objects OIG and MXO are over there. The object OIG is above and slightly to the right of the object MXO.
+QLK is sitting at the lower right position to BRY.
+VEM and SBT are next to each other with SBT at the bottom VEM on the top.
+NWT is to the left of CCI horizontally.
+ETG and CWC are side by side with ETG to the right and CWC to the left.
+IOM is at KXL's 3 o'clock.
+JVB presents left to CUK.
+SKC and KEW are in a vertical line with KEW below SKC.
+LUW is sitting in the left direction of KXA.
+UNA is sitting at the upper right position to CZW.
+RZH is to the upper left of BNH.
+AUE is above FUX with a small gap between them.
+IWF is on the same vertical plane directly below LIH.
+CBF is to the bottom right of LFX.
+DBE is over there and VMN is on the right.
+IWF and KFP are both there with the object KFP below the object IWF.
+If PFO is the center of a clock face, HCJ is located between 7 and 8.
+LFX is below TTV and to the left of TTV.
+KRB is placed in the right direction of EGE.
+The object UJW is positioned below and to the right of the object SIK.
+XTE is to the upper left of YWU.
+LIH is at the lower side of MEV.
+HXN is upper right to YUL.
+OEC is on the left side of and below GHM.
+EOB and YNF are parallel, and EOB is on top of YNF.
+Object PKG is above object XTE and to the left of it, too.
+CUK is diagonally to the bottom left of FUF.
+PFO is directly south east of CWC.
+CVM is to the bottom-left of QRY.
+CCI is below and to the left of LFB.
+OTJ is there and ETG is at the 2 position of a clock face.
+NJZ and OEJ are next to each other with NJZ on the top and OEJ at the bottom.
+EZE is upper right to CQI.
+The object HJO is positioned above and to the right of the object KEW.
+LOS is at CXI's 12 o'clock.
+ORG is placed at the lower left of RTA.
+QRY is at a 45 degree angle to NWT, in the lower righthand corner.
+The objects OTJ and IOM are over there. The object OTJ is above and slightly to the right of the object IOM.
+LEO is positioned in the lower right corner of SBT.
+Object ALC is above object AXQ and to the right of it, too.
+KPB and DIC are both there with the object KPB above the object DIC.
+If DPN is the center of a clock face, WJO is located between 4 and 5.
+FUX and TSQ are both there with the object FUX above the object TSQ.
+CVM and EIN are side by side with CVM to the left and EIN to the right.
+The object YZJ is upper and slightly to the right of the object EZE.
+KGJ is placed in the right direction of ALC.
+OEJ is at a 45 degree angle to FKO, in the upper lefthand corner.
+FKO is south west of PKG.
+IYZ is over there and KPF is directly above it.
+KFP is there and SZJ is at the 2 position of a clock face.
+OXG is there and VNX is at the 2 position of a clock face.
+KRZ is to the right of YHP with a small gap between them.
+VEM is positioned down and to the left of MVO.
+UVI is diagonally above NJZ to the right at a 45 degree.
+WTA is below KGJ at 4 o'clock.
+DBE presents lower right to HCJ.
+The object YWU is positioned above and to the left of object QOX.
+QDI presents lower left to QLK.
+SIK is positioned in the lower left corner of OGF.
+CRI is positioned above and to the left of DFK.
+OND is sitting at the 3:00 position to HJO.
+CQC is above JVB at 2 o'clock.
+HHD is on the lower left of VMN.
+IYZ is placed at the lower right of EOB.
+CXI presents lower right to SZJ.
+PBP is positioned up and to the right of AOG.
+ZNL is below UJW and to the right of UJW.
+RZH and VET are parallel, and VET is to the right of RZH.
+ZHH is sitting at the 3:00 position to OIG.
+The object MEV is positioned directly below the object ZHH.
+IHJ is to the right of YDN.
+ALH is positioned above and to the left of CRI.
+If AXQ is the center of a clock face, QDI is located between 10 and 11.
+KPF and KXL are parallel, and KXL is to the right of KPF.
+OGF is positioned in the lower right corner of ORG.
+JSF is over there and MXO is at the bottom of it.
+LFB is diagonally left and above HHD.
+RLV is over there and ABV is on the left of it.
+BSO is to the right of VYL.
+LBC and JSJ are next to each other with JSJ on the right and LBC on the left.
+IZF is diagonally below AUE to the right at a 45 degree angle.
+BNH and HCM are parallel, and BNH is on top of HCM.
+WJO presents right to ZNL.
+BRY is to the right of ALH.
+DFK is above BAN at 10 o'clock.
+OXG is directly north west of ABV.
+
+In which direction is the label MBJ from the label RTA?

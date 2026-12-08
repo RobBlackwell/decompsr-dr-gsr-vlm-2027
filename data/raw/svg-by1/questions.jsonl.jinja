@@ -1,0 +1,41 @@
+{#- A question per walk: where its end lies from its start, asked of the
+    diagram the walk was drawn as, and paired with the answer, and the
+    length the walk was walked at. The id is a sequential number, counting
+    the walks from 1 in the order they are read, which is also how the
+    diagrams are numbered: the n-th walk's is n.svg.
+
+    The answer is read off the walk's end points, y growing upwards: the
+    vertical and horizontal parts of the direction, joined when there are
+    both, as in "upper-right", and named on their own when there is one,
+    as "above" or "right" are.
+
+    Walks longer than 64 steps are left out, as the Makefile's MAXLEN
+    leaves out their diagrams; they are still counted, so a walk's id is
+    the same here as in every other data set drawn from the same walks. -#}
+{% for walk in jsonl("../labelled-walks/walks.jsonl") -%}
+{% if walk.length <= 64 -%}
+{% set dx = walk.end.x - walk.start.x -%}
+{% set dy = walk.end.y - walk.start.y -%}
+{% if dx and dy -%}
+{% set answer = ("upper" if dy > 0 else "lower") ~ "-"
+              ~ ("right" if dx > 0 else "left") -%}
+{% elif dy -%}
+{% set answer = "above" if dy > 0 else "below" -%}
+{% else -%}
+{% set answer = "right" if dx > 0 else "left" -%}
+{% endif -%}
+{% set n = loop.index -%}
+{% set images = [] -%}
+{% for step in range(1, walk.length + 1) -%}
+{% set _ = images.append(n ~ "-" ~ step ~ ".svg") -%}
+{% endfor -%}
+{{ {
+     "id": n,
+     "length": walk.length,
+     "images": images,
+     "question": "In which direction is the label " ~ walk.end.label
+                 ~ " from the label " ~ walk.start.label ~ "?",
+     "answer": answer,
+   } | json }}
+{% endif -%}
+{% endfor -%}

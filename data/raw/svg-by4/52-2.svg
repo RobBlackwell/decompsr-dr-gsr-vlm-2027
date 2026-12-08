@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1460" viewBox="0 0 760 1460">
+  <rect width="760" height="1460" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="280" y1="980" x2="180" y2="1080"/>
+    <line x1="680" y1="1380" x2="580" y2="1280"/>
+    <line x1="80" y1="80" x2="180" y2="180"/>
+    <line x1="180" y1="680" x2="80" y2="680"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="MQY">
+      <circle cx="180" cy="1080" r="30"/>
+      <text x="180" y="1080" fill="#000000">MQY</text>
+    </g>
+    <g id="CVH">
+      <circle cx="280" cy="980" r="30"/>
+      <text x="280" y="980" fill="#000000">CVH</text>
+    </g>
+    <g id="EED">
+      <circle cx="580" cy="1280" r="30"/>
+      <text x="580" y="1280" fill="#000000">EED</text>
+    </g>
+    <g id="PUD">
+      <circle cx="680" cy="1380" r="30"/>
+      <text x="680" y="1380" fill="#000000">PUD</text>
+    </g>
+    <g id="RDE">
+      <circle cx="180" cy="180" r="30"/>
+      <text x="180" y="180" fill="#000000">RDE</text>
+    </g>
+    <g id="CYQ">
+      <circle cx="80" cy="80" r="30"/>
+      <text x="80" y="80" fill="#000000">CYQ</text>
+    </g>
+    <g id="EKZ">
+      <circle cx="80" cy="680" r="30"/>
+      <text x="80" y="680" fill="#000000">EKZ</text>
+    </g>
+    <g id="COO">
+      <circle cx="180" cy="680" r="30"/>
+      <text x="180" y="680" fill="#000000">COO</text>
+    </g>
+  </g>
+</svg>

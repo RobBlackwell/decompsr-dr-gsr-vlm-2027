@@ -1,0 +1,70 @@
+Given a story about spatial relations among objects, answer the relation between two queried objects. Possible relations are: above, below, left, right, upper-left, upper-right, lower-left, and lower-right. If a sentence in the story is describing clock-wise information, then 12 denotes above, 1 and 2 denote upper-right, 3 denotes right, 4 and 5 denote lower-right, 6 denotes below, 7 and 8 denote lower-left, 9 denote left, 10 and 11 denote upper-left. If the sentence is describing cardinal directions, then north denotes above, east denotes right, south denotes below, and west denotes left.
+
+Your answer should be a JSON string only, one of "above", "below", "left", "right", "upper-left", "upper-right", "lower-left", or "lower-right".
+
+SXA and KHB are parallel, and KHB is to the right of SXA.
+XHL is north west of AGP.
+SKH is over there with CTZ below.
+ATD is positioned left to BMK.
+SUC is there and HAZ is at the 2 position of a clock face.
+NXZ is directly above SOW.
+ASF is above OSJ and to the left of OSJ.
+JHX is north west of NNZ.
+LUJ is positioned up and to the right of MPM.
+VUX is positioned right to XZW.
+SXA presents over WKZ.
+WLJ and DWF are next to each other with WLJ on the top and DWF at the bottom.
+EKT is over UZC.
+Object YFS is above object BIV and to the left of it, too.
+SIG is above VUX at 2 o'clock.
+BIV is to the right of JFP.
+PMT is below XHL.
+QAB is positioned in the top left corner of MNA.
+DVJ and CGG are in a horizontal line with CGG on the right.
+BSS presents upper left to ASF.
+The object ZLO and GGM are there. The object GGM is above and slightly to the left of the object ZLO.
+The object PMT and SOW are there. The object SOW is above and slightly to the left of the object PMT.
+ATL is sitting at the lower left position to CGG.
+XZW is below LHY.
+UZC presents upper left to FSA.
+SXD is at the bottom of VSA vertically.
+KJN and FJV are parallel, and KJN is to the left of FJV.
+NNZ is on the left and GIG is on the right.
+GGM is over there and CBY is on the left.
+SUC presents left to ATD.
+JMW is diagonally above NXZ to the right at a 45 degree.
+DVJ is diagonally left and above KJN.
+JFP is diagonally above EKT to the right at a 45 degree.
+GIG is upper right to YFS.
+JMW and TKA are both there with the object TKA below the object JMW.
+If TKA is the center of a clock face, HTT is located between 1 and 2.
+The objects MII and SKH are over there. The object MII is above and slightly to the right of the object SKH.
+CXW presents upper right to LXI.
+LXI is on the right and LUJ is on the left.
+NGV presents over CBY.
+DWF is on the top and GHV is at the bottom.
+VSA is directly south west of JHX.
+QAB and YBN are parallel, and YBN on the right of QAB.
+PZR is sitting at the 9:00 position of SXD.
+GHV is directly south east of MII.
+MPM is sitting at the lower position to MZS.
+IMX is at the bottom and CXW is on the top.
+MNA is above VXH and to the left of VXH.
+FJV is at a 45 degree angle to YBN, in the upper righthand corner.
+FSA presents over NGV.
+BMK is to the left of HJX and is on the same horizontal plane.
+LGA is to the upper left of IEM.
+The object VXH is positioned above and to the left of object KHB.
+AGP and ATL are in a horizontal line with AGP on the left.
+ZLO is to the left of CYR and is on the same horizontal plane.
+LLC is over there with LGA below.
+HJX is above and to the right of HTT.
+The object MZS is lower and slightly to the left of the object PZR.
+WKZ and NTM are side by side with WKZ on the top and NTM at the bottom.
+CYR is sitting at the lower left position to BSS.
+The object labeled CTZ is positioned to the left of the object labeled HAZ.
+IEM is at SIG's 6 o'clock.
+NTM is to the right of LLC.
+OSJ and WLJ are horizontal and OSJ is to the left of WLJ.
+
+In which direction is the label IMX from the label LHY?

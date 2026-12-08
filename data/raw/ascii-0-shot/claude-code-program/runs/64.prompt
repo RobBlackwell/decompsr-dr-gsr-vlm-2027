@@ -1,0 +1,73 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+                                                                                                                  CWC---ETG
+                                                                                                                    \ /
+                                                                                                                    / \
+                                                                                                                  OTJ   PFO
+                                                                                                                /     /
+                                                                                                              /     /
+            ALH---BRY                                                                     EOB   KPF---KXL---IOM   HCJ
+              \     \                                                                     | \   |                   \
+                \     \                                                                   |   \ |                     \
+                  CRI   QLK                                                         AUE   YNF   IYZ               LFB   DBE---VMN
+                    \ /                                                             | \   |                     /   \       /
+                    / \                                                             |   \ |                   /       \   /
+                  QDI   DFK   ALC---KGJ                                             FUX   IZF         NWT---CCI         HHD
+                    \     \ /         \                                             |                   \
+                      \   / \           \                                           |                     \
+                        AXQ   BAN---UNA   WTA                                       TSQ                     QRY
+                                  /       |                                       /                       /
+                                /         |                                     /                       /
+                        ADZ---CZW         JSF   OIG---ZHH                     PVS                     CVM---EIN
+                          \               |   /       |                     /                                 \
+                            \             | /         |                   /                                     \
+      FOX---XVY         RTA   KPB         MXO         MEV               QBR                           LBC---JSJ---VLS
+    /       |         /       |                       |               /                               |
+  /         |       /         |                       |             /                                 |
+YHP---KRZ   EEY   ORG         DIC                     LIH   VYL---BSO                     CQC   FUF---IZH
+        \     \     \           \                     |       \                         /   \ /
+          \     \     \           \                   |         \                     /     / \
+      UVI   MVO   PBP   OGF   YZJ   CIX   GHM         IWF   SZJ   LOS               JVB---CUK   FQC
+    /   \ /     /     /     / |     |   / |           |   /   \   |                           /
+  /     / \   /     /     /   |     | /   |           | /       \ |                         /
+NJZ   VEM   AOG   SIK   EZE   YYA   OEC   HXN         KFP         CXI                     EGE---KRB               MBJ
+|     |             \ /         \       /                                                       |                 |
+|     |             / \           \   /                                                         |                 |
+OEJ   SBT   PKG   CQI   UJW   DPN   YUL                                                         NWP               UMX
+  \     \ /   \ /         \ /   \                                                                 \             /
+    \   / \   / \         / \     \                                                                 \         /
+      FKO   LEO   XTE   JQU   ZNL---WJO                                                               MFT---ZOL
+                    \ /
+                    / \
+                  TTV   YWU   RZH---VET
+                /         \     \ /
+              /             \   / \
+            LFX   VNX         QOX   BNH
+              \ /   \               |
+              / \     \             |
+            OXG   CBF   YDN---IHJ---HCM
+              \ /
+              / \
+      TDK   LRL   ABV---RLV
+    /   \ /             |
+  /     / \             |
+LUW---KXA   SKC   HJO---OND
+            |   /
+            | /
+            KEW
+```
+In which direction is the label MBJ from the label RTA?

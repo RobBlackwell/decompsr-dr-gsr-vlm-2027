@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="860" viewBox="0 0 1160 860">
+  <rect width="1160" height="860" fill="#ffffff"/>
+  <g id="edges" stroke="#ff8c00" stroke-width="2">
+    <line x1="1080" y1="780" x2="980" y2="680"/>
+    <line x1="180" y1="80" x2="80" y2="80"/>
+    <line x1="480" y1="680" x2="380" y2="580"/>
+    <line x1="580" y1="380" x2="480" y2="280"/>
+  </g>
+  <g id="nodes" fill="#ff9f00" font-family="sans-serif" font-size="16" font-weight="bold" text-anchor="middle" dominant-baseline="central">
+    <g id="GTX">
+      <circle cx="980" cy="680" r="30"/>
+      <text x="980" y="680" fill="#000000">GTX</text>
+    </g>
+    <g id="FKB">
+      <circle cx="1080" cy="780" r="30"/>
+      <text x="1080" y="780" fill="#000000">FKB</text>
+    </g>
+    <g id="GZY">
+      <circle cx="80" cy="80" r="30"/>
+      <text x="80" y="80" fill="#000000">GZY</text>
+    </g>
+    <g id="ZEC">
+      <circle cx="180" cy="80" r="30"/>
+      <text x="180" y="80" fill="#000000">ZEC</text>
+    </g>
+    <g id="MHM">
+      <circle cx="380" cy="580" r="30"/>
+      <text x="380" y="580" fill="#000000">MHM</text>
+    </g>
+    <g id="QUK">
+      <circle cx="480" cy="680" r="30"/>
+      <text x="480" y="680" fill="#000000">QUK</text>
+    </g>
+    <g id="OGL">
+      <circle cx="480" cy="280" r="30"/>
+      <text x="480" y="280" fill="#000000">OGL</text>
+    </g>
+    <g id="RKD">
+      <circle cx="580" cy="380" r="30"/>
+      <text x="580" y="380" fill="#000000">RKD</text>
+    </g>
+  </g>
+</svg>

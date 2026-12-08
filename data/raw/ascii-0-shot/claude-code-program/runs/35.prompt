@@ -1,0 +1,40 @@
+Given a diagram, as ASCII art, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+
+```
+QMW   ODA---LKK
+| \   |       \
+|   \ |         \
+QLB   FNO         XSA---GOP
+                      /
+                    /
+                  FBK
+                  |
+                  |
+            TSL   POF
+          /   \   |
+        /       \ |
+      DOG         BXI
+      |
+      |
+HDR---SLF
+|
+|
+GBO   FOO
+|   /
+| /
+QNQ
+```
+In which direction is the label FOO from the label QLB?

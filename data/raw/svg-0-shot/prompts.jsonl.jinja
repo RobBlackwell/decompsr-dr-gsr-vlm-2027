@@ -1,0 +1,34 @@
+{#- A prompt per question: the instructions, then the diagram the
+    question's walk was drawn as, then the question itself, as the text of
+    the one user message of a chat. The id is kept so an answer can be
+    matched back to the question it was asked from.
+
+    The diagram is the SVG the question names, in this directory, read in
+    as it is: being text, it needs no encoding, and goes in the message
+    between the instructions and the question. -#}
+{% set instructions -%}
+Given a diagram, as SVG, showing spatial relationships between objects, determine the spatial relation of one queried object relative to another.
+The possible relations are:
+- above
+- below
+- left
+- right
+- upper-left
+- upper-right
+- lower-left
+- lower-right
+
+Answer the question and provide the final answer as JSON in the form:
+
+{ "relation" : "..." }
+{% endset -%}
+{% for question in jsonl("questions.jsonl") -%}
+{{ {
+     "id": question.id,
+     "messages": [{
+       "role": "user",
+       "content": instructions ~ "\n" ~ text(question.image) ~ "\n"
+                  ~ question.question,
+     }],
+   } | json }}
+{% endfor -%}
